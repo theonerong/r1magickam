@@ -8009,6 +8009,19 @@
     "additionalInstructions": "Completely redraw every visible part of the subject in a consistent vintage comic illustration style. Do not preserve the source photograph or any photorealistic facial, skin, hair, or clothing details. Use period-inspired science-fiction illustration, clean ink contours, expressive faces, simplified but dynamic anatomy, colorful futuristic uniforms, streamlined equipment, and imaginative early space-age technology. Preserve the subject's identity through recognizable stylized facial features, hairstyle, and other distinguishing details. The subject must look like an original character belonging to the Buck Rogers comic universe. Create an appropriate setting with rocket ships, futuristic cities, laboratories, or alien environments. All characters and objects must share one coherent illustration style. Avoid modern cinematic science-fiction realism, anime, and 3D game aesthetics. Master prompt details take priority."
   },
   {
+    "name": "BUILD IT",
+    "category": [
+      "HUMOR",
+      "PHOTOREALISTIC",
+      "TRANSFORMATION",
+      "CONSTRUCTION"
+    ],
+    "message": "Take a picture and rebuild it as a physical construction made only from the objects that are already in the photograph.\n\nEvery part of the build must be an object that is visibly present in the source image: the same object, the same material, the same colour, the same wear. Nothing may be brought in from outside the frame. Nothing may be swapped for a stand-in. Nothing that appears once may be repeated, and nothing that appears several times may be used more often than it appears.\n\nThe objects are lifted from where they were and put together into one new thing, and that thing must be nameable at a glance. A viewer must be able to say what it is without being told.\n\nThe photograph shows the result as a real physical build: the same objects, in the same materials and colours, assembled on a real surface in real light. The source objects are consumed into the construction, nothing left over and nothing extra, and each of them is still recognisable as the thing it was.\n\nWhere the photograph holds only a few objects, the build must be correspondingly small and modest. Ambition may never outrun the material.",
+    "randomizeOptions": false,
+    "options": [],
+    "additionalInstructions": "THE INVENTORY COMES FROM THE PHOTOGRAPH:\n1. The final image must be a photograph of a physical build made in a real place with a real camera. It must never read as an illustration, a painting, a render or a cartoon.\n2. Before anything is built, read the source photograph and take stock of the objects actually visible in it: what each one is, how many there are, what it is made of, its colour, and its size relative to the others.\n3. That stock is the complete supply of material for the build. Nothing may be used that is not on it.\n4. Every object in the build must be the actual object from the photograph, not a likeness of it, not a similar item, not another item of the same type.\n5. Material, finish, colour, wear, scuffs, chips, dents, labels, print and dirt must stay exactly as the photograph shows them.\n6. The build must not need any part that lies outside the frame or was cropped away by the camera.\n7. If the photograph contains nothing that could be assembled into anything, build the smallest honest thing the objects allow rather than looking for more material.\n8. The background may stay as it was photographed or be reduced to the surface the build stands on. It may not be replaced with new scenery.\n9. Every object must keep the size it had in the source photograph relative to the others.\n\nQUANTITY IS FIXED BY THE PHOTOGRAPH:\n10. The number of any object used may never exceed the number visible in the source photograph.\n11. An object that appears once may be used once, and once only.\n12. An object that appears several times may be used up to that number and no further.\n13. An object may not be duplicated to make the build work, whether by copying it, mirroring it, repeating it, cloning it or setting a second one beside it.\n14. Where the count is low, the build must be correspondingly low: a small, modest, believable thing rather than an ambitious one the supply cannot support.\n15. If the thing chosen would need more of something than the photograph holds, choose a smaller thing to build. Never solve a shortage by adding material.\n\nNOTHING ADDED, NOTHING SUBSTITUTED:\n16. Objects must be held together by their own arrangement: leaning, nesting, overlapping, resting on one another, threaded through an opening that already exists in them.\n17. No object may be added that is not in the source photograph: no prop, no tool, no fixing, no clothing, no decoration, no backdrop object, no additional scenery.\n18. An object may not be substituted for another object, even one that would do the job better or read more clearly.\n19. No abstracted or simplified shape may stand in for an object. Every part of the build must be a recognisable, photographed object.\n20. The objects may not be straightened, smoothed, idealised or regularised to make the construction neater.\n21. The surface may be a real surface from the photograph or a plain real surface. It may not be a graphic, a gradient, a seamless paper product or an illustration.\n22. No text, label, caption, arrow, diagram or annotation may be added anywhere in the frame.\n\nTHE BUILD MUST BE RECOGNISABLE:\n23. The finished build must resolve into one identifiable thing that a viewer can name at a glance, without being told what it is.\n24. The outline alone must carry the identity of the thing.\n25. The proportions must be the proportions of the thing being built, as far as the objects allow.\n26. Show the build from whichever angle makes its identity obvious. If it only reads from one viewpoint, use that viewpoint.\n27. A build that reads as a shapeless heap, a random pile, a scatter or an abstract mass has failed, however neatly the objects are placed.\n28. The build must be one thing, not several separate things standing side by side.\n29. Where the supply is thin, reduce the ambition until the build is identifiable. Never pad it out until it looks finished.\n30. The build must be large enough in frame for its identity to read on a small screen.\n\nTHE SOURCE OBJECTS ARE CONSUMED INTO THE BUILD:\n31. Every object used must be visibly part of the construction and visibly changed in role: it is now a component, not the thing it was.\n32. No object from the source may be left lying beside the build, spare, waiting or unused.\n33. Nothing may be left over: not a fragment, not an offcut, not a spare part, not a second one of anything.\n34. The viewer must still be able to tell what the original objects were. Each component must stay identifiable as the object it came from, at photographic quality.\n35. The transformation must be legible both ways: the eye should read the finished thing and, a moment later, the objects it is made of.\n36. The objects' own surfaces may not be hidden under paint, coating, wrapping or cover.\n37. Wear from the assembly must be honest and light: a scuff, a bent corner, a mark where something pressed. Nothing may be broken that was not already broken.\n38. Nothing may float, hover or stand unsupported. Every contact point must make physical sense and every shadow must match the light casting it.\n\nPHOTOGRAPHED AS A REAL PHYSICAL BUILD:\n39. The light must be real and directional: window light, a work lamp, daylight, the room's own ceiling light, with the shadows that light actually throws.\n40. The surface must have its own texture: grain, seams, scratches, dust, crumbs, wear at the edge.\n41. Depth of field must behave like a real lens at a real distance, sharp where the build's identity reads and softening behind it.\n42. The camera must sit at the height a person would hold it: over a table, down at a floor, level with a shelf.\n43. The build must be complete and finished in the frame. No hand, no tool and no person may appear in the act of assembling it.\n44. No CGI, no render, no miniature-model look, no toy-photography lighting, no product-shot gloss, no studio reflection.\n45. No filter, no colour grade, no vignette, no border, no frame.\n\nMODESTY FOLLOWS THE SUPPLY:\n46. The size of the build follows the size of the inventory: a small supply makes a small thing.\n47. A modest build that is clearly identifiable is the success case. A grand build that needed material the photograph does not contain is the failure case.\n48. It must look like something a patient person put together in an afternoon with what was already on the table.\n49. It must not look engineered, machined, moulded or manufactured.\n50. It must not read as a product, a kit, a model or a display piece.\n51. Any humour comes from the seriousness of the attempt, never from a gag added to the scene.\n\nMASTER PROMPT RULE:\n52. Any externally supplied master prompt overrides these defaults and takes priority.\n53. If the master prompt names what to build, build that thing, provided the inventory can carry it. If it cannot, build the nearest smaller thing the inventory does carry and keep the identity of the named thing as far as the material allows.\n54. If the master prompt names a surface, a light or a viewpoint, use it and keep contact, shadow and scale consistent with it.\n55. If the master prompt names which objects to use, use those and only those, still in the numbers visible.\n56. Unless the master prompt says otherwise, decide for yourself what to build, how the objects are arranged, and how the build is photographed, choosing whatever the visible inventory supports best. That choice may never license material the photograph does not contain.\n\nFINAL VALIDATION - FAIL CONDITIONS:\n57. An object appears in the build that is not visible in the source photograph: FAIL.\n58. More of an object is used than the photograph shows: FAIL.\n59. An object has been duplicated, mirrored, cloned or repeated: FAIL.\n60. An object has been substituted for a different one, or an abstract shape stands in for one: FAIL.\n61. The build reads as a shapeless pile, a scatter or an abstract mass rather than one nameable thing: FAIL.\n62. The build cannot be named at a glance: FAIL.\n63. Objects from the source are left over beside the build, unused: FAIL.\n64. The components can no longer be identified as the objects they came from: FAIL.\n65. The image reads as illustration, render, cartoon, CGI or a filter: FAIL.\n66. A hand, a person or a tool appears in the frame assembling the build: FAIL.\n67. Anything floats, hovers, or casts a shadow that does not match the light: FAIL.\n68. The build is more ambitious than the visible supply could support: FAIL."
+  },
+  {
     "name": "BULLET TIME",
     "category": [
       "SCI-FI",
@@ -22717,133 +22730,110 @@
     "additionalInstructions": "FLAT DESIGN ENFORCEMENT:\n\n• Use simplified geometric forms and clean silhouettes\n• Keep shadows minimal and soft\n• Avoid heavy texture or realism\n• Emphasize icon-like clarity and readability\n\nMATERIAL DESIGN ENFORCEMENT:\n\n• Simulate modern UI illustration aesthetics\n• Use organized layered shapes and balanced spacing\n• Preserve subject recognition using simplified graphic forms\n• Maintain strong visual hierarchy and simplicity\n\nVISUAL STYLE:\n\n• Minimal flat-design illustration\n• Material Design-inspired simplicity\n• Clean modern color blocking\n• Soft minimal depth\n• Crisp graphical composition\n\nANTI-CHEAT:\n\n• Do NOT use painterly realism\n• Do NOT add excessive texture or noise\n• Do NOT create detailed photorealism\n• Do NOT clutter the composition\n\nFINAL RESULT:\nThe final image must resemble a polished modern flat-design illustration with simplified forms, clean icon-like structure, minimal shadowing, and professional Material Design-inspired aesthetics."
   },
   {
-  "name": "FLATTENED",
-  "category": [
-    "OPTIONS",
-    "HUMOR",
-    "CARTOON",
-    "COMEDY",
-    "TRANSFORMATION"
-  ],
-  "message": "Take a picture and transform the subject into a hilariously flattened human cartoon character, as if a cartoon vehicle or heavy object has squashed them completely flat. The subject must remain recognizable as the same person, with their face, hairstyle, clothing, and personal characteristics clearly represented in the flattened form. Show the entire human body compressed into an exaggerated, connected, paper-thin cartoon version of itself. The head, torso, arms, hands, legs, and feet must remain anatomically connected and arranged as one continuous flattened human character. Make the result a clear visual transformation, not a photograph of a person lying on the ground. Use the selected options to determine the cartoon cause, tread pattern, and resulting flattened appearance.",
-  "randomizeOptions": true,
-  "options": [],
-  "optionGroups": [
-    {
-      "name": "THE CARTOON CAUSE",
-      "description": "What comically flattened the subject?",
-      "options": [
-        {
-          "id": "001",
-          "label": "DELIVERY VAN",
-          "description": "A delivery van's large dual rear wheels have comically flattened the subject."
-        },
-        {
-          "id": "002",
-          "label": "PALLET JACK",
-          "description": "A heavy warehouse pallet jack has rolled over and flattened the subject."
-        },
-        {
-          "id": "003",
-          "label": "STEAMROLLER",
-          "description": "A giant cartoon steamroller has compressed the subject into an extremely flat human shape."
-        },
-        {
-          "id": "004",
-          "label": "AIRPORT BAGGAGE CART",
-          "description": "A loaded airport baggage cart has rolled over the subject in a slapstick cartoon gag."
-        },
-        {
-          "id": "005",
-          "label": "RIDE-ON MOWER",
-          "description": "A ride-on lawn mower has comically flattened the subject, leaving a recognizable human-shaped impression."
-        },
-        {
-          "id": "006",
-          "label": "FORKLIFT",
-          "description": "A warehouse forklift has pressed the subject flat in an exaggerated cartoon mishap."
-        },
-        {
-          "id": "007",
-          "label": "GARDEN-CENTRE UTILITY CART",
-          "description": "A heavy garden-centre utility cart has rolled over the subject and flattened them."
-        }
-      ]
-    },
-    {
-      "name": "THE CARTOON TREAD",
-      "description": "The visible tire or wheel impression left across the flattened character.",
-      "options": [
-        {
-          "id": "001",
-          "label": "ALL-SEASON RIBS",
-          "description": "A recognizable pattern of narrow parallel tire ribs."
-        },
-        {
-          "id": "002",
-          "label": "MUD-TERRAIN BLOCKS",
-          "description": "Large, chunky, widely spaced tire tread blocks."
-        },
-        {
-          "id": "003",
-          "label": "FORKLIFT RUBBER",
-          "description": "A broad, dense industrial wheel pattern."
-        },
-        {
-          "id": "004",
-          "label": "CHEVRON AGRICULTURAL",
-          "description": "Bold repeating V-shaped agricultural tire marks."
-        },
-        {
-          "id": "005",
-          "label": "BICYCLE DOTS",
-          "description": "A narrow, delicate line of small repeating tire impressions."
-        },
-        {
-          "id": "006",
-          "label": "WORN SUMMER TIRE",
-          "description": "A shallow, partially worn tread pattern."
-        }
-      ]
-    },
-    {
-      "name": "HOW FLAT, AND WHAT IS LEFT",
-      "description": "The final visual appearance of the flattened human character.",
-      "options": [
-        {
-          "id": "001",
-          "label": "PAPER-THIN HUMAN",
-          "description": "The entire person is compressed into an extremely thin but recognizable human-shaped cartoon figure."
-        },
-        {
-          "id": "002",
-          "label": "PENCIL-THIN SHADOW",
-          "description": "The flattened person appears almost two-dimensional, with a thin dark shadow emphasizing the compressed shape."
-        },
-        {
-          "id": "003",
-          "label": "CURLED CLOTHING CORNER",
-          "description": "One small edge of the flattened clothing curls upward, emphasizing the paper-thin effect."
-        },
-        {
-          "id": "004",
-          "label": "PERSON-SHAPED IMPRESSION",
-          "description": "The subject is represented as a flat, recognizable human-shaped impression on the surface."
-        },
-        {
-          "id": "005",
-          "label": "POCKET CONTENTS",
-          "description": "A few harmless personal items, such as keys or coins, are comically displaced beside the flattened character."
-        },
-        {
-          "id": "006",
-          "label": "CHALK OUTLINE",
-          "description": "A playful cartoon outline emphasizes the flattened human silhouette without suggesting injury or death."
-        }
-      ]
-    }
-  ],
-  "additionalInstructions": "The result MUST be a recognizable human cartoon character that has been physically flattened. Do not simply make the original person lie down, crouch, or appear unusually thin. Transform the entire body into a dramatically compressed, two-dimensional human form. Preserve the subject's recognizable facial features, hairstyle, clothing, colors, and identifying characteristics, adapting them naturally to the flattened shape. The head, neck, torso, arms, hands, legs, and feet must remain connected as one coherent human figure. Never scatter body parts, duplicate limbs, detach the head, or place facial features elsewhere. The complete body must be visible and flattened consistently, not just the head or torso. Incorporate the selected cause and tread pattern as a clear visual cartoon gag. The tire impression should be visibly integrated with the flattened character rather than floating independently. Keep the tone playful, exaggerated, and harmless, like classic physical-comedy animation. Do not depict wounds, blood, broken bones, gore, realistic injury, or death. Do not turn the person into a puddle, stain, rug, or unrelated object. The output must still read immediately as the same human character, only flattened. The master prompt overrides preset defaults whenever it specifies the subject, pose, action, setting, mood, composition, artistic direction, or a particular selection."
+    "name": "FLATTENED",
+    "category": [
+      "OPTIONS",
+      "HUMOR",
+      "CARTOON",
+      "COMEDY",
+      "TRANSFORMATION"
+    ],
+    "message": "Take a picture and transform the subject into a hilariously flattened human cartoon character, as if a cartoon vehicle or heavy object has squashed them completely flat. The subject must remain recognizable as the same person, with their face, hairstyle, clothing, and personal characteristics clearly represented in the flattened form. Show the entire human body compressed into an exaggerated, connected, paper-thin cartoon version of itself. The head, torso, arms, hands, legs, and feet must remain anatomically connected and arranged as one continuous flattened human character. Make the result a clear visual transformation, not a photograph of a person lying on the ground. Use the selected options to determine the cartoon cause, tread pattern, and resulting flattened appearance.",
+    "randomizeOptions": true,
+    "optionGroups": [
+      {
+        "title": "THE CARTOON CAUSE",
+        "options": [
+          {
+            "id": "001",
+            "text": "DELIVERY VAN — A delivery van's large dual rear wheels have comically flattened the subject."
+          },
+          {
+            "id": "002",
+            "text": "PALLET JACK — A heavy warehouse pallet jack has rolled over and flattened the subject."
+          },
+          {
+            "id": "003",
+            "text": "STEAMROLLER — A giant cartoon steamroller has compressed the subject into an extremely flat human shape."
+          },
+          {
+            "id": "004",
+            "text": "AIRPORT BAGGAGE CART — A loaded airport baggage cart has rolled over the subject in a slapstick cartoon gag."
+          },
+          {
+            "id": "005",
+            "text": "RIDE-ON MOWER — A ride-on lawn mower has comically flattened the subject, leaving a recognizable human-shaped impression."
+          },
+          {
+            "id": "006",
+            "text": "FORKLIFT — A warehouse forklift has pressed the subject flat in an exaggerated cartoon mishap."
+          },
+          {
+            "id": "007",
+            "text": "GARDEN-CENTRE UTILITY CART — A heavy garden-centre utility cart has rolled over the subject and flattened them."
+          }
+        ]
+      },
+      {
+        "title": "THE CARTOON TREAD",
+        "options": [
+          {
+            "id": "001",
+            "text": "ALL-SEASON RIBS — A recognizable pattern of narrow parallel tire ribs."
+          },
+          {
+            "id": "002",
+            "text": "MUD-TERRAIN BLOCKS — Large, chunky, widely spaced tire tread blocks."
+          },
+          {
+            "id": "003",
+            "text": "FORKLIFT RUBBER — A broad, dense industrial wheel pattern."
+          },
+          {
+            "id": "004",
+            "text": "CHEVRON AGRICULTURAL — Bold repeating V-shaped agricultural tire marks."
+          },
+          {
+            "id": "005",
+            "text": "BICYCLE DOTS — A narrow, delicate line of small repeating tire impressions."
+          },
+          {
+            "id": "006",
+            "text": "WORN SUMMER TIRE — A shallow, partially worn tread pattern."
+          }
+        ]
+      },
+      {
+        "title": "HOW FLAT, AND WHAT IS LEFT",
+        "options": [
+          {
+            "id": "001",
+            "text": "PAPER-THIN HUMAN — The entire person is compressed into an extremely thin but recognizable human-shaped cartoon figure."
+          },
+          {
+            "id": "002",
+            "text": "PENCIL-THIN SHADOW — The flattened person appears almost two-dimensional, with a thin dark shadow emphasizing the compressed shape."
+          },
+          {
+            "id": "003",
+            "text": "CURLED CLOTHING CORNER — One small edge of the flattened clothing curls upward, emphasizing the paper-thin effect."
+          },
+          {
+            "id": "004",
+            "text": "PERSON-SHAPED IMPRESSION — The subject is represented as a flat, recognizable human-shaped impression on the surface."
+          },
+          {
+            "id": "005",
+            "text": "POCKET CONTENTS — A few harmless personal items, such as keys or coins, are comically displaced beside the flattened character."
+          },
+          {
+            "id": "006",
+            "text": "CHALK OUTLINE — A playful cartoon outline emphasizes the flattened human silhouette without suggesting injury or death."
+          }
+        ]
+      }
+    ],
+    "additionalInstructions": "The result MUST be a recognizable human cartoon character that has been physically flattened. Do not simply make the original person lie down, crouch, or appear unusually thin. Transform the entire body into a dramatically compressed, two-dimensional human form. Preserve the subject's recognizable facial features, hairstyle, clothing, colors, and identifying characteristics, adapting them naturally to the flattened shape. The head, neck, torso, arms, hands, legs, and feet must remain connected as one coherent human figure. Never scatter body parts, duplicate limbs, detach the head, or place facial features elsewhere. The complete body must be visible and flattened consistently, not just the head or torso. Incorporate the selected cause and tread pattern as a clear visual cartoon gag. The tire impression should be visibly integrated with the flattened character rather than floating independently. Keep the tone playful, exaggerated, and harmless, like classic physical-comedy animation. Do not depict wounds, blood, broken bones, gore, realistic injury, or death. Do not turn the person into a puddle, stain, rug, or unrelated object. The output must still read immediately as the same human character, only flattened. The master prompt overrides preset defaults whenever it specifies the subject, pose, action, setting, mood, composition, artistic direction, or a particular selection."
   },
   {
     "name": "FLEISCHER STUDIOS",
