@@ -22703,6 +22703,113 @@
     "additionalInstructions": "FLAT DESIGN ENFORCEMENT:\n\n• Use simplified geometric forms and clean silhouettes\n• Keep shadows minimal and soft\n• Avoid heavy texture or realism\n• Emphasize icon-like clarity and readability\n\nMATERIAL DESIGN ENFORCEMENT:\n\n• Simulate modern UI illustration aesthetics\n• Use organized layered shapes and balanced spacing\n• Preserve subject recognition using simplified graphic forms\n• Maintain strong visual hierarchy and simplicity\n\nVISUAL STYLE:\n\n• Minimal flat-design illustration\n• Material Design-inspired simplicity\n• Clean modern color blocking\n• Soft minimal depth\n• Crisp graphical composition\n\nANTI-CHEAT:\n\n• Do NOT use painterly realism\n• Do NOT add excessive texture or noise\n• Do NOT create detailed photorealism\n• Do NOT clutter the composition\n\nFINAL RESULT:\nThe final image must resemble a polished modern flat-design illustration with simplified forms, clean icon-like structure, minimal shadowing, and professional Material Design-inspired aesthetics."
   },
   {
+    "name": "FLATTENED",
+    "category": [
+      "OPTIONS",
+      "HUMOR",
+      "PHOTOREALISTIC",
+      "COMEDY",
+      "TRANSFORMATION"
+    ],
+    "message": "Take a picture and flatten the subject.\n\nThe subject has been pressed flat, the way a character is flattened in a cartoon when something heavy rolls over them, and then left lying on the ground where it happened. The result is not a cartoon. It is an ordinary photograph of an impossible object sitting in a real place, taken by someone standing over it with a camera and no comment.\n\nThe subject is now a sheet a couple of millimetres thick, the true length and width of the person who was there a moment ago, lying flat on the surface beneath them. Every detail of the face, hair, clothing, pattern and colour survives at full photographic quality. The face is turned up, eyes open, the expression exactly what it was in the source photograph and entirely unbothered.\n\nA tyre tread pattern is pressed into the sheet across the chest and abdomen, in the fabric and the dust, the way a tyre marks a road. The tread is legible as tread, at the correct scale for the machine that made it, and it is the only trace of the event.\n\nNothing is broken, nothing is bleeding, and nothing in the scene suggests the subject is in any difficulty. The scene treats all of this as a fact of the day that has already been dealt with: a flattened subject on a driveway, a kerb, a garage door, a hose reel, the vehicle parked and switched off.",
+    "options": [],
+    "randomizeOptions": true,
+    "optionGroups": [
+      {
+        "title": "THE CAUSE",
+        "options": [
+          {
+            "id": "001",
+            "text": "Rear dual wheels of a box delivery van, parked at the kerb with the engine off"
+          },
+          {
+            "id": "002",
+            "text": "A pallet jack, one small hard wheel still resting on the subject's ankle"
+          },
+          {
+            "id": "003",
+            "text": "A steamroller parked at the end of a closed residential street, roller cold"
+          },
+          {
+            "id": "004",
+            "text": "A baggage cart on an airport apron, four small wheels, chocked in place"
+          },
+          {
+            "id": "005",
+            "text": "A ride-on mower with the blades disengaged, parked beside the subject on the lawn"
+          },
+          {
+            "id": "006",
+            "text": "A forklift on solid rubber tyres, forks lowered, still warm"
+          },
+          {
+            "id": "007",
+            "text": "A utility cart in a garden centre aisle, one caster wheel holding still"
+          }
+        ]
+      },
+      {
+        "title": "THE TREAD",
+        "options": [
+          {
+            "id": "001",
+            "text": "Symmetric all-season tread, four even ribs with fine siping between them"
+          },
+          {
+            "id": "002",
+            "text": "Aggressive mud-terrain blocks, wide voids, edges packed with grit"
+          },
+          {
+            "id": "003",
+            "text": "Solid forklift rubber, one shallow circumferential groove and a smooth shoulder"
+          },
+          {
+            "id": "004",
+            "text": "Chevron agricultural tread, deep and widely spaced, two bars crossing the chest"
+          },
+          {
+            "id": "005",
+            "text": "Fine bicycle tyre tread, a single narrow line of small raised dots"
+          },
+          {
+            "id": "006",
+            "text": "Worn summer tyre, centre ribs nearly gone, shoulder blocks still readable"
+          }
+        ]
+      },
+      {
+        "title": "HOW THIN, AND WHAT IS LEFT",
+        "options": [
+          {
+            "id": "001",
+            "text": "Two millimetres thin, the pavement grain printing through the clothing where it presses"
+          },
+          {
+            "id": "002",
+            "text": "Flat enough that the shadow is a pencil line along one edge only"
+          },
+          {
+            "id": "003",
+            "text": "Thin enough to lift at one corner in the breeze, the edge curled a centimetre"
+          },
+          {
+            "id": "004",
+            "text": "A perfect subject-shaped impression pressed into the dirt beside them, empty"
+          },
+          {
+            "id": "005",
+            "text": "A small neat pile of pocket contents set aside: keys, a phone, a folded receipt"
+          },
+          {
+            "id": "006",
+            "text": "The subject's own outline marked around them in chalk by someone who expected to need it"
+          }
+        ]
+      }
+    ],
+    "additionalInstructions": "THE GENRE IS PHOTOGRAPHIC REALITY:\n1. The final image must be a photograph of a real place made with a real camera. It must never read as illustration, animation, painting, CGI, comic art or a filter.\n2. The flattening must be rendered as a physical fact of the scene, like a rug or a road sign, lit by the light that is already there.\n3. Preserve the source photograph's lighting direction, colour temperature and time of day unless an option or the master prompt requires otherwise.\n4. The ground must be real and continuous: asphalt, concrete, gravel, dirt, tile or turf, with grain, seams, stains, weeds at the edges and its own texture.\n5. The camera must stand over the subject at natural standing height, angled down, so the subject reads as a shape on the ground and not as a poster on a wall.\n6. Focus falloff, slight lens softness at the frame edges and mild sensor noise must behave as a normal handheld photograph.\n7. The rest of the scene must be ordinary and undisturbed: the building behind, the kerb, the fence, the garden hose, whatever belongs there.\n8. No border, no frame, no vignette, no caption, no overlay, no filter, no colour grade.\n\nTHE SHEET THAT WAS A PERSON:\n9. The subject must be one continuous flat sheet lying on the ground, the true footprint of their body, not a cut-out, a sticker, a puddle or a print.\n10. The sheet must have real thickness at its edge, one to three millimetres, with a visible rim where the side of the sheet meets the ground.\n11. The sheet must not be perfectly flat: gentle rises at the chest, the nose and the shoes, one hand lying slightly proud, enough that light crosses it.\n12. The subject's face must be visible, upright in the sheet, fully recognizable and photographic, at the correct proportions for a face seen flat from above.\n13. Preserve the subject's exact identity, features, skin, hair, hairline, clothing, accessories and anything they were holding.\n14. The expression must be whatever it was in the source photograph, unchanged, and must carry no pain, no fear, no plea, no comedy and no performance.\n15. Clothing must lie as cloth lies when pressed flat: folds spreading outward, seams and hems readable, a button standing up a millimetre, one shoelace loose.\n16. Pattern, print, stitching and wash must survive at photographic fidelity.\n17. Anatomy may compress but must never be rearranged: no accordion limbs, no coiled body, no stretched neck, no spiral, no pretzel, no doubled figure.\n18. Every person already present in the source photograph must be flattened in the same way. No figure may be added that was not in the source.\n19. Arms and legs must lie where they naturally fell, one arm out, a knee still slightly bent in the sheet, the shape readable as a person at a glance.\n20. The machine or vehicle that did it may be parked at the edge of the frame, switched off and unattended, or may not appear at all. It must never appear in motion, in the act, or with a driver.\n\nTHE TREAD PATTERN IS THE PROOF:\n21. A tyre tread pattern must be pressed into the subject as a physical impression, plainly legible as tread.\n22. The tread must cross the body at the angle a wheel would actually cross it, and must be the width of the tyre that made it.\n23. The tread must deform the subject: compressing the fabric, flattening a fold, packing the dust, catching light on its raised blocks and shadowing its grooves.\n24. The tread must be continuous where it crosses the subject. It must not break, tile like a repeating texture, or run in a direction a wheel could not have travelled.\n25. The tread must match the selected pattern and must be consistent in scale with the machine named as the cause.\n26. Ground contact marks of the same tyre may continue a short distance onto the surrounding surface and fade naturally.\n27. The tread must never be drawn on, stamped as a graphic or applied as a sticker. It must be an impression that changed the surface.\n\nWHAT IS LEFT BEHIND:\n28. Whatever is left behind must be physically consistent: an impression in the ground, a small pile of pocket contents, a curled edge, a shadow that is now only a line.\n29. Any impression of the subject in the ground must be empty, exactly the subject's shape, and must sit where the subject once was.\n30. Any objects set aside must be ordinary and undamaged: keys, a phone, a wallet, a receipt, sunglasses, a paper cup.\n31. Nothing may float or hover, and every shadow must match the light and the objects casting it.\n32. Debris must be minimal and plausible. No explosion, no scorch marks, no scattered glass, no wrecked vehicle, no skid smoke.\n\nTONE - DEADPAN:\n33. Nothing in the image may acknowledge that it is funny: no wink, no comic prop, no caption, no helpful bystander reacting.\n34. The humour comes only from the total seriousness of a real photograph of an impossible fact.\n35. Absolutely no blood, no gore, no wound, no bruising, no exposed bone, no torn body, no red stain of any kind.\n36. The subject must not read as injured, distressed, trapped, in danger or in need of help.\n37. Do not add distress cues: no sirens, no paramedics, no police tape, no crowd, no onlookers, no one calling for help.\n38. Do not make the scene macabre, sinister, sad or grim. It is an inconvenience that has already been handled.\n39. The subject must be large in frame so the flattening and the tread read on a small screen without zooming.\n\nMASTER PROMPT RULE:\n40. Any externally supplied master prompt overrides these defaults and takes priority.\n41. If the master prompt names the cause, use it and match the tread pattern and its scale to that machine.\n42. If the master prompt names the tread pattern, use it exactly as described.\n43. If the master prompt names the thickness, the edge behaviour or what was left behind, use that instead of the selected option.\n44. If the master prompt names a surface, a location or a time of day, use it and keep the ground, the light and the shadows consistent with it.\n45. If the master prompt names a specific moment or composition, frame the subject to it rather than to the default overhead view.\n46. Do not let a randomised option contradict an explicit master prompt instruction.\n\nFINAL VALIDATION - FAIL CONDITIONS:\n47. The image is not photographic, or reads as cartoon, illustration, comic art or CGI: FAIL.\n48. There is no tyre tread impression, or it is painted on rather than pressed in: FAIL.\n49. The subject is not one continuous thin sheet with a visible edge: FAIL.\n50. The body is folded, coiled, accordion-shaped, spiralled or otherwise rearranged: FAIL.\n51. The subject's face is not recognizable, or is stretched out of proportion: FAIL.\n52. Any blood, wound, gore or injury appears: FAIL.\n53. Anyone in the frame appears to be reacting to the situation: FAIL.\n54. The tread does not match the named cause in pattern or scale: FAIL.\n55. Objects float, or shadows do not match the light: FAIL."
+  },
+  {
     "name": "FLEISCHER STUDIOS",
     "category": [
       "ANIMATION",
@@ -34627,6 +34734,20 @@
     ],
     "randomizeOptions": true,
     "additionalInstructions": "FINAL RESULT:\nThe image should portray the subject as the unquestioned main character of an epic narrative, despite being in a completely ordinary setting — dramatic, sincere, cinematic, and unintentionally hilarious, with the subject fully visible from head to toe."
+  },
+  {
+    "name": "MAKEUP ANALYSIS GUIDE",
+    "category": [
+      "BEAUTY",
+      "MAKEUP",
+      "ANALYSIS",
+      "INFOGRAPHIC",
+      "STYLE GUIDE"
+    ],
+    "message": "Take a picture and transform the image into a high-quality, professional Makeup Analysis Guide infographic based on the person's actual portrait. Create a polished, modern beauty-magazine feature in a vertical 9:16 layout. Preserve the person's real facial features, natural proportions, recognizable identity, and authentic appearance without excessive retouching or changing their face. Analyze the visible facial characteristics and present personalized makeup recommendations through elegant visual callouts, clearly positioned annotations, color swatches, and concise labels. Highlight suitable makeup colors, eye makeup, eyebrow styling, blush placement, contour and highlighting, and lip colors. Make the infographic visually informative and beautiful, with the original person remaining the central focus.",
+    "randomizeOptions": false,
+    "options": [],
+    "additionalInstructions": "FORMAT AND COMPOSITION:\n- The final image MUST use a vertical 9:16 aspect ratio, designed as a complete portrait-format infographic.\n- Create the appearance of a professionally art-directed modern beauty-magazine analysis feature.\n- Use a clean, sophisticated layout with generous spacing, elegant typography, restrained decorative elements, and a coordinated beauty-editorial color palette.\n- Keep the person's portrait prominent and visually central. The face must be large enough to clearly inspect the actual facial features and understand the makeup recommendations.\n- Organize supporting information around the portrait using fine leader lines, small annotation markers, compact labels, color swatches, and miniature visual examples.\n- Make the composition feel like a finished professional infographic, not a screenshot of a beauty app, a collage, or an ordinary portrait with text placed over it.\n\nPRESERVE THE REAL PERSON:\n- Use the uploaded portrait as the actual foundation of the guide.\n- Preserve the person's recognizable identity, real facial structure, face shape, eyes, nose, lips, eyebrows, skin tone, and natural proportions.\n- Do not replace the face with a generated beauty model or an idealized generic face.\n- Do not reshape the jaw, enlarge the eyes, alter the nose, change the lips, artificially slim the face, or modify other defining features.\n- Avoid excessive skin smoothing, artificial facial symmetry, plastic-looking skin, heavy retouching, or unrealistic beauty filters.\n- Retain natural skin texture and authentic facial characteristics.\n- The portrait may show subtle, tasteful makeup enhancements to illustrate recommendations, but must remain recognizably the same person.\n\nMAKEUP ANALYSIS CONTENT:\nVisually analyze the features that can reasonably be assessed from the supplied photograph. Include a carefully selected combination of the following sections, depending on what is clearly visible:\n\n1. **FACE SHAPE:** Identify the apparent face shape from visible proportions and use a small visual diagram or discreet annotation to illustrate flattering placement techniques.\n2. **COMPLEXION COLORS:** Show a coordinated selection of makeup color swatches that complement the person's visible skin tone and overall coloring. Include foundation or concealer shade guidance only when the photograph provides a reasonable visual basis; do not claim an exact product shade.\n3. **EYE MAKEUP:** Highlight suitable eyeshadow colors, eyeliner approaches, and mascara styling. Use small color swatches or eye-area illustrations to make the recommendations immediately understandable.\n4. **EYEBROWS:** Show a suitable brow shape, definition, and styling approach that works with the person's natural eyebrows and facial proportions.\n5. **BLUSH PLACEMENT:** Use a small, clear visual annotation to indicate a flattering blush color and placement on the person's actual face.\n6. **CONTOUR AND HIGHLIGHT:** Illustrate subtle contour and highlighting placement appropriate to the visible facial structure. Do not imply that every face needs dramatic contouring.\n7. **LIP COLORS:** Present a compact selection of complementary lipstick or lip-gloss colors using attractive, clearly differentiated swatches.\n8. **OVERALL MAKEUP LOOK:** Provide a concise visual summary of the recommended makeup direction, such as natural, soft glam, classic, warm, cool, or another suitable aesthetic supported by the portrait.\n\nPERSONALIZATION AND ACCURACY:\n- Recommendations must be based on the actual visible person, not generic beauty advice that could apply to anyone.\n- Choose colors that complement the person's visible coloring. Do not automatically assign warm, cool, or neutral undertones when the photograph does not provide sufficient evidence.\n- Do not infer skin type, allergies, skin conditions, or other characteristics that cannot reliably be determined from a portrait.\n- Avoid presenting uncertain observations as definite facts. When a feature or color characteristic is ambiguous, use flexible recommendations rather than unsupported conclusions.\n- Makeup placement must correspond to the person's actual facial anatomy. Callout lines and markers must point to the correct areas.\n- Keep recommendations flattering, realistic, achievable, and visually coherent.\n\nINFOGRAPHIC DESIGN:\n- Use concise headings and short labels, not paragraphs or lengthy explanations.\n- Prioritize visual information: color palettes, swatches, facial placement diagrams, miniature makeup examples, and annotation lines.\n- Use a clear hierarchy with one prominent title, a central portrait, and neatly organized supporting sections.\n- Make all text legible at normal viewing size. Avoid tiny captions, overcrowded sections, excessive decorative text, and illegible pseudo-typography.\n- Use consistent typography and a refined editorial design language.\n- Include only useful information. Do not fill empty space with invented beauty statistics, ratings, product names, brand logos, or unsupported claims.\n- Ensure that all color swatches are distinct and correspond to the written recommendations.\n- Avoid overlapping annotations, misplaced leader lines, clutter, and text covering important facial features.\n\nSTRICTLY PROHIBITED:\n- Do not turn the portrait into a generic beauty advertisement or fashion photograph.\n- Do not replace the person with a different face or substantially beautify or alter their appearance.\n- Do not apply heavy makeup that obscures the person's natural features.\n- Do not generate random color palettes unrelated to the person's visible coloring.\n- Do not use long paragraphs or make text the dominant element.\n- Do not create a horizontal infographic, square layout, or landscape magazine spread. The finished composition must be vertical 9:16.\n- Do not produce a generic makeup tutorial. This must be a personalized analysis guide based on the supplied portrait.\n\nFINAL QUALITY REQUIREMENT:\nThe result must look like a premium, professionally designed beauty-magazine Makeup Analysis Guide: a recognizable, naturally rendered portrait surrounded by concise, personalized, visually clear makeup recommendations. The person's real face is the foundation of the infographic, and the visual analysis must be specific to that person.\n\nMASTER PROMPT PRIORITY:\nThe master prompt overrides preset defaults when it specifies makeup style, colors, products, aesthetic direction, or particular recommendations. Follow those instructions while preserving the person's identity and the vertical 9:16 professional infographic format."
   },
   {
     "name": "MAKEUP ENHANCEMENT",
