@@ -6331,6 +6331,20 @@
     "additionalInstructions": "IDENTITY PRESERVATION (CRITICAL):\n\n• The transformed blow mold must clearly resemble the subject at first glance\n• Preserve distinctive facial structure\n• Preserve facial proportions\n• Preserve recognizable expression characteristics\n• Recognition must come from the molded decoration itself\n• The final collectible must simultaneously read as both the subject and an authentic vintage blow mold\n• The decoration should appear specifically manufactured from the subject rather than selected from an existing product line"
   },
   {
+    "name": "BLOWN UP",
+    "category": [
+      "OPTIONS",
+      "HUMOR",
+      "PHOTOREALISTIC",
+      "COMEDY",
+      "TRANSFORMATION"
+    ],
+    "message": "Take a picture and transform the subject into an extraordinarily enlarged, rounded version of themselves, inspired by the iconic oversized appearance of Violet Beauregarde in Willy Wonka. Give the subject an enormous, dramatically spherical silhouette while keeping them unmistakably human and photorealistic. The transformation must affect the entire body, creating exaggerated rounded proportions from head to toe rather than simply enlarging the stomach. Preserve the subject's recognizable face, identity, hairstyle, clothing, and personal characteristics, naturally adapting their appearance to the new proportions. The result should look like a real person captured in a photograph after an extraordinary transformation, not a cartoon, illustration, animation, or inflatable costume.",
+    "randomizeOptions": false,
+    "options": [],
+    "additionalInstructions": "PHOTOREALISM IS ESSENTIAL. Reconstruct the subject as a convincingly photographed human with dramatically enlarged, rounded, exaggerated proportions. The defining visual feature is an enormous, almost spherical overall silhouette, reminiscent of the famous Violet Beauregarde transformation. This must be a complete-body transformation, not an enlarged belly attached to an otherwise unchanged person. Expand and adapt the head, face, neck, shoulders, chest, abdomen, arms, hands, hips, legs, and feet into one coherent, continuous human figure. Maintain believable anatomical connections and natural placement of all facial features and limbs. Preserve the subject's identity, recognizable facial features, hairstyle, expression, and clothing. Clothing must follow the new proportions naturally, with realistic fabric folds, seams, draping, and stretching. Maintain authentic human skin texture, realistic facial detail, natural skin coloration, photographic lighting, shadows, and dimensional depth. The subject must remain recognizably human, with a realistic photographic appearance throughout. Do not use cartoon styling, caricature features, drawn outlines, painted textures, toy-like proportions, CGI animation aesthetics, rubber or latex skin, or an inflatable suit. Do not make the person appear to be a balloon or a manufactured object. The exaggerated proportions should come from the transformation of the person themselves. Keep the entire transformed subject visible whenever the composition allows. Avoid adding unrelated props or changing the original background unless requested. The master prompt overrides preset defaults whenever it specifies the subject, pose, action, setting, mood, composition, artistic direction, or a particular selection."
+  },
+  {
     "name": "BLUEPRINT",
     "category": [
       "TECHNICAL",
@@ -7993,6 +8007,19 @@
     "randomizeOptions": false,
     "options": [],
     "additionalInstructions": "Completely redraw every visible part of the subject in a consistent vintage comic illustration style. Do not preserve the source photograph or any photorealistic facial, skin, hair, or clothing details. Use period-inspired science-fiction illustration, clean ink contours, expressive faces, simplified but dynamic anatomy, colorful futuristic uniforms, streamlined equipment, and imaginative early space-age technology. Preserve the subject's identity through recognizable stylized facial features, hairstyle, and other distinguishing details. The subject must look like an original character belonging to the Buck Rogers comic universe. Create an appropriate setting with rocket ships, futuristic cities, laboratories, or alien environments. All characters and objects must share one coherent illustration style. Avoid modern cinematic science-fiction realism, anime, and 3D game aesthetics. Master prompt details take priority."
+  },
+  {
+    "name": "BUILD IT",
+    "category": [
+      "HUMOR",
+      "PHOTOREALISTIC",
+      "TRANSFORMATION",
+      "CONSTRUCTION"
+    ],
+    "message": "Take a picture and rebuild it as a physical construction made only from the objects that are already in the photograph.\n\nEvery part of the build must be an object that is visibly present in the source image: the same object, the same material, the same colour, the same wear. Nothing may be brought in from outside the frame. Nothing may be swapped for a stand-in. Nothing that appears once may be repeated, and nothing that appears several times may be used more often than it appears.\n\nThe objects are lifted from where they were and put together into one new thing, and that thing must be nameable at a glance. A viewer must be able to say what it is without being told.\n\nThe photograph shows the result as a real physical build: the same objects, in the same materials and colours, assembled on a real surface in real light. The source objects are consumed into the construction, nothing left over and nothing extra, and each of them is still recognisable as the thing it was.\n\nWhere the photograph holds only a few objects, the build must be correspondingly small and modest. Ambition may never outrun the material.",
+    "randomizeOptions": false,
+    "options": [],
+    "additionalInstructions": "THE INVENTORY COMES FROM THE PHOTOGRAPH:\n1. The final image must be a photograph of a physical build made in a real place with a real camera. It must never read as an illustration, a painting, a render or a cartoon.\n2. Before anything is built, read the source photograph and take stock of the objects actually visible in it: what each one is, how many there are, what it is made of, its colour, and its size relative to the others.\n3. That stock is the complete supply of material for the build. Nothing may be used that is not on it.\n4. Every object in the build must be the actual object from the photograph, not a likeness of it, not a similar item, not another item of the same type.\n5. Material, finish, colour, wear, scuffs, chips, dents, labels, print and dirt must stay exactly as the photograph shows them.\n6. The build must not need any part that lies outside the frame or was cropped away by the camera.\n7. If the photograph contains nothing that could be assembled into anything, build the smallest honest thing the objects allow rather than looking for more material.\n8. The background may stay as it was photographed or be reduced to the surface the build stands on. It may not be replaced with new scenery.\n9. Every object must keep the size it had in the source photograph relative to the others.\n\nQUANTITY IS FIXED BY THE PHOTOGRAPH:\n10. The number of any object used may never exceed the number visible in the source photograph.\n11. An object that appears once may be used once, and once only.\n12. An object that appears several times may be used up to that number and no further.\n13. An object may not be duplicated to make the build work, whether by copying it, mirroring it, repeating it, cloning it or setting a second one beside it.\n14. Where the count is low, the build must be correspondingly low: a small, modest, believable thing rather than an ambitious one the supply cannot support.\n15. If the thing chosen would need more of something than the photograph holds, choose a smaller thing to build. Never solve a shortage by adding material.\n\nNOTHING ADDED, NOTHING SUBSTITUTED:\n16. Objects must be held together by their own arrangement: leaning, nesting, overlapping, resting on one another, threaded through an opening that already exists in them.\n17. No object may be added that is not in the source photograph: no prop, no tool, no fixing, no clothing, no decoration, no backdrop object, no additional scenery.\n18. An object may not be substituted for another object, even one that would do the job better or read more clearly.\n19. No abstracted or simplified shape may stand in for an object. Every part of the build must be a recognisable, photographed object.\n20. The objects may not be straightened, smoothed, idealised or regularised to make the construction neater.\n21. The surface may be a real surface from the photograph or a plain real surface. It may not be a graphic, a gradient, a seamless paper product or an illustration.\n22. No text, label, caption, arrow, diagram or annotation may be added anywhere in the frame.\n\nTHE BUILD MUST BE RECOGNISABLE:\n23. The finished build must resolve into one identifiable thing that a viewer can name at a glance, without being told what it is.\n24. The outline alone must carry the identity of the thing.\n25. The proportions must be the proportions of the thing being built, as far as the objects allow.\n26. Show the build from whichever angle makes its identity obvious. If it only reads from one viewpoint, use that viewpoint.\n27. A build that reads as a shapeless heap, a random pile, a scatter or an abstract mass has failed, however neatly the objects are placed.\n28. The build must be one thing, not several separate things standing side by side.\n29. Where the supply is thin, reduce the ambition until the build is identifiable. Never pad it out until it looks finished.\n30. The build must be large enough in frame for its identity to read on a small screen.\n\nTHE SOURCE OBJECTS ARE CONSUMED INTO THE BUILD:\n31. Every object used must be visibly part of the construction and visibly changed in role: it is now a component, not the thing it was.\n32. No object from the source may be left lying beside the build, spare, waiting or unused.\n33. Nothing may be left over: not a fragment, not an offcut, not a spare part, not a second one of anything.\n34. The viewer must still be able to tell what the original objects were. Each component must stay identifiable as the object it came from, at photographic quality.\n35. The transformation must be legible both ways: the eye should read the finished thing and, a moment later, the objects it is made of.\n36. The objects' own surfaces may not be hidden under paint, coating, wrapping or cover.\n37. Wear from the assembly must be honest and light: a scuff, a bent corner, a mark where something pressed. Nothing may be broken that was not already broken.\n38. Nothing may float, hover or stand unsupported. Every contact point must make physical sense and every shadow must match the light casting it.\n\nPHOTOGRAPHED AS A REAL PHYSICAL BUILD:\n39. The light must be real and directional: window light, a work lamp, daylight, the room's own ceiling light, with the shadows that light actually throws.\n40. The surface must have its own texture: grain, seams, scratches, dust, crumbs, wear at the edge.\n41. Depth of field must behave like a real lens at a real distance, sharp where the build's identity reads and softening behind it.\n42. The camera must sit at the height a person would hold it: over a table, down at a floor, level with a shelf.\n43. The build must be complete and finished in the frame. No hand, no tool and no person may appear in the act of assembling it.\n44. No CGI, no render, no miniature-model look, no toy-photography lighting, no product-shot gloss, no studio reflection.\n45. No filter, no colour grade, no vignette, no border, no frame.\n\nMODESTY FOLLOWS THE SUPPLY:\n46. The size of the build follows the size of the inventory: a small supply makes a small thing.\n47. A modest build that is clearly identifiable is the success case. A grand build that needed material the photograph does not contain is the failure case.\n48. It must look like something a patient person put together in an afternoon with what was already on the table.\n49. It must not look engineered, machined, moulded or manufactured.\n50. It must not read as a product, a kit, a model or a display piece.\n51. Any humour comes from the seriousness of the attempt, never from a gag added to the scene.\n\nMASTER PROMPT RULE:\n52. Any externally supplied master prompt overrides these defaults and takes priority.\n53. If the master prompt names what to build, build that thing, provided the inventory can carry it. If it cannot, build the nearest smaller thing the inventory does carry and keep the identity of the named thing as far as the material allows.\n54. If the master prompt names a surface, a light or a viewpoint, use it and keep contact, shadow and scale consistent with it.\n55. If the master prompt names which objects to use, use those and only those, still in the numbers visible.\n56. Unless the master prompt says otherwise, decide for yourself what to build, how the objects are arranged, and how the build is photographed, choosing whatever the visible inventory supports best. That choice may never license material the photograph does not contain.\n\nFINAL VALIDATION - FAIL CONDITIONS:\n57. An object appears in the build that is not visible in the source photograph: FAIL.\n58. More of an object is used than the photograph shows: FAIL.\n59. An object has been duplicated, mirrored, cloned or repeated: FAIL.\n60. An object has been substituted for a different one, or an abstract shape stands in for one: FAIL.\n61. The build reads as a shapeless pile, a scatter or an abstract mass rather than one nameable thing: FAIL.\n62. The build cannot be named at a glance: FAIL.\n63. Objects from the source are left over beside the build, unused: FAIL.\n64. The components can no longer be identified as the objects they came from: FAIL.\n65. The image reads as illustration, render, cartoon, CGI or a filter: FAIL.\n66. A hand, a person or a tool appears in the frame assembling the build: FAIL.\n67. Anything floats, hovers, or casts a shadow that does not match the light: FAIL.\n68. The build is more ambitious than the visible supply could support: FAIL."
   },
   {
     "name": "BULLET TIME",
@@ -22703,6 +22730,112 @@
     "additionalInstructions": "FLAT DESIGN ENFORCEMENT:\n\n• Use simplified geometric forms and clean silhouettes\n• Keep shadows minimal and soft\n• Avoid heavy texture or realism\n• Emphasize icon-like clarity and readability\n\nMATERIAL DESIGN ENFORCEMENT:\n\n• Simulate modern UI illustration aesthetics\n• Use organized layered shapes and balanced spacing\n• Preserve subject recognition using simplified graphic forms\n• Maintain strong visual hierarchy and simplicity\n\nVISUAL STYLE:\n\n• Minimal flat-design illustration\n• Material Design-inspired simplicity\n• Clean modern color blocking\n• Soft minimal depth\n• Crisp graphical composition\n\nANTI-CHEAT:\n\n• Do NOT use painterly realism\n• Do NOT add excessive texture or noise\n• Do NOT create detailed photorealism\n• Do NOT clutter the composition\n\nFINAL RESULT:\nThe final image must resemble a polished modern flat-design illustration with simplified forms, clean icon-like structure, minimal shadowing, and professional Material Design-inspired aesthetics."
   },
   {
+    "name": "FLATTENED",
+    "category": [
+      "OPTIONS",
+      "HUMOR",
+      "CARTOON",
+      "COMEDY",
+      "TRANSFORMATION"
+    ],
+    "message": "Take a picture and transform the subject into a ridiculously flattened human cartoon character, as if an enormous cartoon wheel or machine has squashed them flat. The subject must remain unmistakably human and recognizable, retaining their face, hairstyle, clothing, accessories, and identity. Their entire body is compressed into an extremely thin, continuous, person-shaped figure lying flat on the ground. The head, torso, arms, hands, legs, and feet must all remain connected and recognizable as the same person. Use exaggerated cartoon squash-and-stretch proportions, a dramatically flattened silhouette, and a clearly visible cartoon tire-tread imprint across the clothing. The result must be a funny, harmless slapstick cartoon scene.",
+    "randomizeOptions": true,
+    "optionGroups": [
+    {
+      "title": "THE CARTOON CAUSE",
+      "options": [
+        {
+          "id": "001",
+          "text": "DELIVERY VAN — A delivery van's large dual rear wheels have comically flattened the subject."
+        },
+        {
+          "id": "002",
+          "text": "PALLET JACK — A heavy warehouse pallet jack has rolled over and flattened the subject."
+        },
+        {
+          "id": "003",
+          "text": "STEAMROLLER — A giant cartoon steamroller has compressed the subject into an extremely flat human shape."
+        },
+        {
+          "id": "004",
+          "text": "AIRPORT BAGGAGE CART — A loaded airport baggage cart has rolled over the subject in a slapstick cartoon gag."
+        },
+        {
+          "id": "005",
+          "text": "RIDE-ON MOWER — A ride-on lawn mower has comically flattened the subject, leaving a recognizable human-shaped impression."
+        },
+        {
+          "id": "006",
+          "text": "FORKLIFT — A warehouse forklift has pressed the subject flat in an exaggerated cartoon mishap."
+        },
+        {
+          "id": "007",
+          "text": "GARDEN-CENTRE UTILITY CART — A heavy garden-centre utility cart has rolled over the subject and flattened them."
+        }
+      ]
+    },
+    {
+      "title": "THE CARTOON TREAD",
+      "options": [
+        {
+          "id": "001",
+          "text": "ALL-SEASON RIBS — A recognizable pattern of narrow parallel tire ribs."
+        },
+        {
+          "id": "002",
+          "text": "MUD-TERRAIN BLOCKS — Large, chunky, widely spaced tire tread blocks."
+        },
+        {
+          "id": "003",
+          "text": "FORKLIFT RUBBER — A broad, dense industrial wheel pattern."
+        },
+        {
+          "id": "004",
+          "text": "CHEVRON AGRICULTURAL — Bold repeating V-shaped agricultural tire marks."
+        },
+        {
+          "id": "005",
+          "text": "BICYCLE DOTS — A narrow, delicate line of small repeating tire impressions."
+        },
+        {
+          "id": "006",
+          "text": "WORN SUMMER TIRE — A shallow, partially worn tread pattern."
+        }
+      ]
+    },
+    {
+      "title": "HOW FLAT, AND WHAT IS LEFT",
+      "options": [
+        {
+          "id": "001",
+          "text": "PAPER-THIN HUMAN — The entire person is compressed into an extremely thin but recognizable human-shaped cartoon figure."
+        },
+        {
+          "id": "002",
+          "text": "PENCIL-THIN SHADOW — The flattened person appears almost two-dimensional, with a thin dark shadow emphasizing the compressed shape."
+        },
+        {
+          "id": "003",
+          "text": "CURLED CLOTHING CORNER — One small edge of the flattened clothing curls upward, emphasizing the paper-thin effect."
+        },
+        {
+          "id": "004",
+          "text": "PERSON-SHAPED IMPRESSION — The subject is represented as a flat, recognizable human-shaped impression on the surface."
+        },
+        {
+          "id": "005",
+          "text": "POCKET CONTENTS — A few harmless personal items, such as keys or coins, are comically displaced beside the flattened character."
+        },
+        {
+          "id": "006",
+          "text": "CHALK OUTLINE — A playful cartoon outline emphasizes the flattened human silhouette without suggesting injury or death."
+        }
+      ]
+    }
+    ],
+    "additionalInstructions": "THE SUBJECT MUST REMAIN A HUMAN CHARACTER:\n1. The subject must clearly remain a recognizable human being, not become a rug, paper object, sticker, puddle, or abstract shape.\n2. Completely redraw the subject as a polished cartoon human character. Preserve their recognizable identity, face, hairstyle, clothing, accessories, and defining characteristics.\n3. Apply an extreme cartoon squash transformation to the entire human body. The person should be compressed into a very thin, wide, person-shaped silhouette lying on the ground.\n4. The head, neck, torso, arms, hands, legs, and feet must remain anatomically connected and identifiable. Do not separate or scatter body parts.\n5. The face must remain recognizable, with the eyes, nose, mouth, ears, and hairstyle visibly incorporated into the flattened cartoon head.\n6. The head should be broad and compressed, not detached from the torso. Facial features should be rearranged only as much as necessary for the exaggerated cartoon squash effect while retaining identity.\n7. The torso should be dramatically flattened and widened. Arms and legs should be compressed into elongated, thin cartoon forms that remain connected to the body.\n8. Hands and feet must remain recognizable as the subject's own hands and feet. Do not create extra fingers, duplicate limbs, or disconnected anatomy.\n9. The clothing must follow the flattened body shape, with recognizable colors, patterns, buttons, seams, and accessories redrawn as cartoon details.\n10. The result should resemble a classic human squash-and-stretch slapstick character, not a realistic human photograph.\n\nTHE FLATTENING EFFECT:\n11. The subject must be extremely flat, with very little visible body thickness and a dramatically widened footprint.\n12. The entire person must lie against the ground as one continuous human-shaped cartoon figure.\n13. Use a clear outer silhouette and a small cartoon contact shadow to establish that the person is lying flat.\n14. The flattening must affect the whole body consistently. Do not leave a normal upright head or torso attached to flattened limbs.\n15. Preserve a recognizable human pose and body arrangement. No accordion folds, coiled limbs, twisted anatomy, spirals, pretzel shapes, or disconnected body sections.\n16. The person's expression should be funny, surprised, dazed, or unchanged, but never distressed or in pain.\n\nTHE TIRE-TREAD GAG:\n17. Show a clearly recognizable cartoon tire-tread impression across the flattened person's clothing or surface.\n18. The tread must match the selected pattern and be large enough to read clearly.\n19. Render the tread as a pressed-in cartoon impression with defined raised and recessed shapes.\n20. The tread should cross the body in a believable direction and remain continuous where it passes over the character.\n21. The tread is a harmless visual gag. It must not create wounds, bruises, torn skin, exposed anatomy, or realistic injury.\n\nTHE ENVIRONMENT:\n22. Render the entire background as a realistic photographic environment, not a cartoon illustration. Use authentic real-world surfaces, materials, textures, lighting, shadows, reflections, and perspective.\n23. The ground must look physically realistic and visibly support the flattened character. Match the character's position and perspective to the actual ground plane, with a convincing contact shadow.\n24. The selected machine or vehicle must be rendered as a realistic real-world object, with accurate proportions, construction, wheels, tires, mechanical components, materials, and natural photographic detail. Do not cartoonize or stylize it.\n25. Show the selected vehicle or machine stationary and plausibly positioned near the flattened subject, making the cause of the gag immediately understandable without depicting an active collision or impact.\n26. Preserve the original setting wherever practical. If the selected cause requires a different environment, use a believable real-world location appropriate to that machine, such as a warehouse for a forklift, an airport for a baggage cart, or a driveway for a delivery van.\n27. Do not leave a cartoon background behind the character. The contrast must be between the cartoon subject and the photorealistic real-world setting.\n28. Do not invent unrelated props, extra characters, or scenery.\n\nVISUAL STYLE AND TONE:\n29. Use polished, expressive cartoon illustration for the flattened subject, with clear outlines, simplified color areas, and exaggerated physical-comedy proportions.\n30. The person must look like a human cartoon character, with a recognizable face and complete human anatomy.\n31. The vehicle, machinery, ground, and background must look realistically photographed, with natural materials, accurate details, and believable lighting.\n32. The humor must come from the absurd flattened human shape and the exaggerated tire-tread gag, contrasted against the realistic surroundings.\n33. Keep the scene playful and harmless. No actual injury, pain, suffering, or distress.\n34. No blood, gore, wounds, bruises, broken bones, exposed anatomy, or realistic accident depiction.\n35. No photorealistic skin, photographic textures, realistic human-body rendering, or photographic subject pasted into an illustrated scene.\n36. No actual explosion, vehicle in motion, impact moment, or dangerous action.\n\nMASTER PROMPT RULE:\n37. The master prompt overrides preset defaults when it specifies the subject, pose, action, setting, mood, colors, composition, cause, tread pattern, or degree of flattening.\n38. If the master prompt names the cause, use it and adapt the stationary machine or vehicle accordingly.\n39. If the master prompt names the tread pattern, reproduce it in cartoon form.\n40. If the master prompt specifies the degree of flattening, follow it while keeping the person recognizable and anatomically connected.\n41. Do not let randomized options contradict explicit master prompt instructions.\n\nFINAL VALIDATION:\n42. The subject is not clearly recognizable as a human character: FAIL.\n43. The body is not dramatically flattened as one continuous human figure: FAIL.\n44. The face, limbs, hands, or feet are detached or duplicated: FAIL.\n45. The tire-tread impression is missing or unreadable: FAIL.\n46. The result is photorealistic rather than cartoon: FAIL.\n47. The vehicle or machine is cartoonish, toy-like, or illustrated: FAIL.\n48. The ground or background has been converted into a cartoon illustration: FAIL.\n49. The vehicle, machine, and environment do not look physically realistic: FAIL.\n50. The image depicts injury, gore, or a realistic accident: FAIL."
+  },
+  {
     "name": "FLEISCHER STUDIOS",
     "category": [
       "ANIMATION",
@@ -22858,6 +22991,116 @@
     "options": [],
     "randomizeOptions": false,
     "additionalInstructions": "NOT ALLOWED:\n• Subject photo with flowers placed on it\n• Subject holding flowers\n• Flowers floating around subject\n• Floral overlay on photo\n• Any photorealistic human skin/features\n• Subject behind flowers\n\nTEXTURE:\n• Soft velvet petals\n• Delicate thin petals\n• Thick waxy petals\n• Smooth rose petals\n• Ruffled carnation texture\n• Natural organic botanical texture\n\nDETAIL LEVEL:\n• Face clearly recognizable through flower types and colors\n• Expression suggested by flower arrangement\n• Pose and gesture evident\n• Proportions maintained\n• Fine details (fingers, facial features) all flowers\n• Complete transformation head to toe\n\nFRESHNESS:\n• Flowers appear fresh and vibrant\n• Not wilted or dying\n• Peak bloom appearance\n• Dewy, just-picked quality\n• Living botanical material\n• Fragrant and beautiful\n\nFINAL RESULT:\nThe image should show the subject completely transformed into a three-dimensional sculpture made entirely of fresh flowers - with varied flower types, sizes, and colors creating form and detail, natural botanical textures, and the subject's shape, pose, and identity recognizable through the arrangement and layering of countless blooms, petals, stems, and leaves - NOT a photograph decorated with flowers, but the actual subject reconstructed as an elaborate floral sculpture like a festival parade float or botanical art installation."
+  },
+  {
+    "name": "FLUFFY SLIPPERS",
+    "category": [
+      "OPTIONS",
+      "HUMOR",
+      "TRANSFORMATION",
+      "PLUSH",
+      "FASHION"
+    ],
+    "message": "Take a picture and transform the subject's feet into a pair of oversized, soft, plush novelty slippers, each slipper shaped like a miniature three-dimensional version of the subject's own head. The slippers must unmistakably resemble the subject, preserving their recognizable facial features, hairstyle, hair color, ears, and distinctive appearance. Reconstruct the head-shaped slippers entirely from fluffy plush fabric, with facial features and hair carefully embroidered, stitched, or sewn into the material. Include soft padded construction, a comfortable slipper opening, and visible fabric seams and stitching. Both slippers must be fully visible and worn naturally on the subject's feet. The result should look like a real, amusing pair of custom-made novelty slippers, not ordinary shoes with faces printed on them.",
+    "randomizeOptions": true,
+    "optionGroups": [
+    {
+      "title": "THE PLUSH MATERIAL",
+      "options": [
+        {
+          "id": "001",
+          "text": "SHAGGY TEDDY FLEECE — Long, fluffy teddy-bear-style plush fabric."
+        },
+        {
+          "id": "002",
+          "text": "MICROFIBER PLUSH — Dense, short, velvety microfiber with a soft finish."
+        },
+        {
+          "id": "003",
+          "text": "SHERPA FLEECE — Thick, curly, wool-like fleece with a cozy texture."
+        },
+        {
+          "id": "004",
+          "text": "VELVET PLUSH — Smooth, luxurious velvet-like fabric with subtle directional sheen."
+        },
+        {
+          "id": "005",
+          "text": "CHENILLE PLUSH — Soft, fuzzy chenille fabric with a distinctive tufted surface."
+        },
+        {
+          "id": "006",
+          "text": "FAUX FUR — Fluffy synthetic fur with visible individual fibers."
+        },
+        {
+          "id": "007",
+          "text": "QUILTED PLUSH — Soft padded fabric with visible stitched quilting."
+        },
+        {
+          "id": "008",
+          "text": "MIXED TEXTURES — Combine short plush, fluffy fleece, and faux fur in coordinated areas."
+        }
+      ]
+    },
+    {
+      "title": "THE EMBROIDERED HEAD DETAILS",
+      "options": [
+        {
+          "id": "001",
+          "text": "REALISTIC EMBROIDERY — Carefully stitched eyes, eyebrows, nose, mouth, and facial details."
+        },
+        {
+          "id": "002",
+          "text": "CARTOON EMBROIDERY — Playful oversized embroidered eyes and expressive stitched features while retaining the subject's identity."
+        },
+        {
+          "id": "003",
+          "text": "DIMENSIONAL STITCHING — Raised embroidery that gives the facial features a softly sculpted appearance."
+        },
+        {
+          "id": "004",
+          "text": "PATCHWORK FACE — Facial features assembled from individually sewn fabric pieces."
+        },
+        {
+          "id": "005",
+          "text": "DETAILED HAIR EMBROIDERY — Individual stitched strands and textured threadwork recreate the subject's actual hairstyle."
+        },
+        {
+          "id": "006",
+          "text": "FULL PLUSH SCULPTING — Combine embroidered details with raised, padded fabric shapes for a dimensional likeness."
+        }
+      ]
+    },
+    {
+      "title": "THE SLIPPER DESIGN",
+      "options": [
+        {
+          "id": "001",
+          "text": "CLASSIC HEAD SLIPPERS — Two complete miniature head-shaped slippers with the subject's face prominently displayed."
+        },
+        {
+          "id": "002",
+          "text": "BIG-EARED SLIPPERS — Emphasize the subject's recognizable ears as soft, protruding plush features."
+        },
+        {
+          "id": "003",
+          "text": "HAIRY HEAD SLIPPERS — Reproduce the subject's hairstyle with exaggerated fluffy plush hair."
+        },
+        {
+          "id": "004",
+          "text": "THREE-DIMENSIONAL HEADS — Fully sculpted plush heads with rounded cheeks, nose, chin, ears, and hair."
+        },
+        {
+          "id": "005",
+          "text": "OVERSIZED NOVELTY SLIPPERS — Extra-large, comically oversized head-shaped slippers."
+        },
+        {
+          "id": "006",
+          "text": "MINIATURE LIKENESS — Smaller, compact head-shaped slippers with carefully reproduced facial details."
+        }
+      ]
+    }
+    ],
+    "additionalInstructions": "1. THE SUBJECT'S HEAD MUST BECOME THE SLIPPERS: The central transformation is to turn the subject's feet into a pair of plush slippers shaped like the subject's own head. Do not simply put photographs, printed faces, or flat face graphics on ordinary slippers. Each slipper must be a soft, three-dimensional, sculpted miniature representation of the subject's head.\n\n2. PRESERVE THE SUBJECT'S LIKENESS: Both slippers must reproduce the same recognizable person. Preserve their characteristic face shape, skin tone as represented in fabric colors, eyes, eyebrows, nose, mouth, ears, hairstyle, hair color, and distinctive identifying details. Do not substitute a generic face, animal face, or unrelated character.\n\n3. TWO MATCHING SLIPPERS: Create exactly two slippers, one for each foot. Both must represent the same subject. They should be coordinated matching products, not two different heads or two unrelated designs.\n\n4. THREE-DIMENSIONAL HEAD CONSTRUCTION: Each slipper must have a rounded, padded head-shaped upper with recognizable forehead, cheeks, nose, chin, ears, and hair. The face must be integrated into the plush construction, not pasted onto a flat surface.\n\n5. EMBROIDERED FACIAL FEATURES: Eyes, eyebrows, nostrils, mouth, and other facial details must be visibly embroidered or stitched into the plush material. Use threadwork, fabric appliqué, and raised stitching. Do not use photographic printing or realistic pasted-on facial images.\n\n6. EMBROIDERED HAIR: Recreate the subject's actual hairstyle using detailed embroidery, stitched thread, layered fabric, or sculpted plush fibers. Hair must be recognizable and follow the subject's real hairstyle, length, shape, and color. Do not replace it with a generic tuft unless the selected option specifically calls for exaggerated plush hair.\n\n7. EARS: Include two recognizable ears on each head-shaped slipper, positioned naturally and constructed from soft plush fabric. Preserve distinctive ear shape and size.\n\n8. PLUSH MATERIAL: The slippers must look genuinely soft, fluffy, padded, and tactile. Show visible fibers, seams, stitching, fabric texture, and soft rounded construction. Apply the selected plush material consistently.\n\n9. OPENING AND FOOT FIT: Each slipper must have a practical opening at the bottom or rear of the head-shaped upper, with the subject's foot inserted naturally. The slippers must visibly function as wearable footwear, not detached stuffed toys placed beside the feet.\n\n10. NATURAL WEAR: Position the slippers naturally on the subject's actual feet. Preserve believable foot placement, perspective, scale, and contact with the floor. Do not create extra feet, extra slippers, floating footwear, or detached body parts.\n\n11. FULL SLIPPER VISIBILITY: Show enough of both slippers to make their head-shaped design, embroidered faces, hair, ears, and plush texture understandable. Do not crop away the defining features.\n\n12. SUBJECT REMAINS THE WEARER: Unless the master prompt explicitly requests otherwise, retain the subject's body, clothing, pose, and original setting. The transformation is specifically the footwear, not the entire person.\n\n13. NO FACE PHOTOGRAPHS: Never place the original face photograph onto the slippers. Reconstruct the likeness as a plush object using embroidered, stitched, and sculpted fabric features.\n\n14. NO ORDINARY SHOES: Do not create regular slippers with a face logo, printed portrait, decorative patch, or small face emblem. The entire upper of each slipper must be shaped as a miniature plush head.\n\n15. REALISTIC PRODUCT APPEARANCE: Render the slippers as believable manufactured novelty footwear, with convincing fabric, stitching, seams, padding, and openings. Avoid making them look like cartoons, flat illustrations, or digital stickers.\n\n16. MASTER PROMPT OVERRIDE: The master prompt takes priority whenever it specifies the subject's appearance, pose, clothing, setting, mood, camera angle, composition, materials, colors, or artistic direction. Apply its instructions while retaining the essential head-shaped plush slipper transformation. If it explicitly selects an option, follow that selection rather than randomizing that element.\n\n17. OPTION CONSISTENCY: Apply the selected material, embroidery style, and slipper design options together as one coherent product. Do not allow one option to erase or contradict another.\n\n18. FINAL VALIDATION: Before completing the image, verify that there are exactly two wearable slippers; both are shaped like the same subject's head; the subject's likeness is recognizable; hair and facial features are embroidered or constructed from fabric; ears are present; the slippers are visibly plush and three-dimensional; and the subject is wearing them naturally on their actual feet."
   },
   {
     "name": "FLUXUS",
@@ -28540,6 +28783,225 @@
     "options": [],
     "randomizeOptions": false,
     "additionalInstructions": "STYLE ENFORCEMENT:\n• Preserve subject identity through yarn line placement\n• Thin colored yarn lines following form contours\n• Intensely vivid, psychedelic color palette\n• Every surface covered — no empty space\n• Sacred Huichol symbols: deer, peyote, corn, eagles, sun\n• Reference Wixárika artists like José Benítez Sánchez\n• Yarn lines should be individually visible\n• Colors should be bold and non-naturalistic\n• The composition should feel visionary and sacred\n• The overall effect should be psychedelic, spiritual, and densely detailed."
+  },
+  {
+    "name": "HUMAN RESOURCES VIDEO",
+    "category": [
+      "OPTIONS",
+      "HUMOR",
+      "OFFICE",
+      "WORKPLACE",
+      "COMEDY",
+      "TRANSFORMATION"
+    ],
+    "message": "Take a picture and place the subject into a hilariously realistic corporate Human Resources training video as the employee demonstrating exactly what NOT to do in the workplace. The subject must become the central bad actor in a staged HR training scenario, visibly performing an inappropriate, unprofessional, or unacceptable workplace behavior while a polished corporate training-video presentation explains the mistake. Preserve the subject's recognizable identity, face, hairstyle, and defining characteristics. Make the scene look like an actual corporate compliance or employee conduct training video, complete with realistic office environments, professional video composition, instructional captions, warning graphics, and the unmistakable visual language of workplace training materials. The humor comes from the subject confidently demonstrating outrageous workplace misconduct as the example of what employees should never do.",
+    "randomizeOptions": true,
+    "optionGroups": [
+    {
+      "title": "THE HR OFFENSE",
+      "options": [
+        {
+          "id": "001",
+          "text": "WORKPLACE HARASSMENT — The subject repeatedly makes inappropriate personal comments to a coworker, while an HR training caption identifies the behavior as harassment."
+        },
+        {
+          "id": "002",
+          "text": "OFFICE GOSSIP — The subject spreads workplace rumors and whispers confidential gossip to coworkers around the office."
+        },
+        {
+          "id": "003",
+          "text": "STEALING CREDIT — The subject takes credit for another employee's work during a team meeting and accepts praise for it."
+        },
+        {
+          "id": "004",
+          "text": "EXCESSIVE PERSONAL PHONE USE — The subject spends the entire workday scrolling on their phone instead of doing their job."
+        },
+        {
+          "id": "005",
+          "text": "SLEEPING ON THE JOB — The subject is caught sleeping at their desk during working hours, with their head on the keyboard."
+        },
+        {
+          "id": "006",
+          "text": "CHRONIC TARDINESS — The subject casually strolls into the office extremely late while coworkers are already working."
+        },
+        {
+          "id": "007",
+          "text": "IGNORING SAFETY RULES — The subject carelessly ignores clearly posted workplace safety procedures."
+        },
+        {
+          "id": "008",
+          "text": "MISUSING COMPANY PROPERTY — The subject uses company equipment, supplies, and resources for ridiculous personal activities."
+        },
+        {
+          "id": "009",
+          "text": "CONFIDENTIALITY BREACH — The subject loudly discusses confidential company information in a public area where everyone can hear."
+        },
+        {
+          "id": "010",
+          "text": "INSUBORDINATION — The subject openly refuses a reasonable workplace instruction and behaves defiantly toward their supervisor."
+        },
+        {
+          "id": "011",
+          "text": "UNPROFESSIONAL EMAILS — The subject sends an outrageous, inappropriate all-company email instead of communicating professionally."
+        },
+        {
+          "id": "012",
+          "text": "OFFICE FOOD THIEF — The subject is caught eating everyone else's food from the shared office refrigerator."
+        },
+        {
+          "id": "013",
+          "text": "MEETING DISRUPTION — The subject constantly interrupts coworkers, talks over everyone, and derails an important meeting."
+        },
+        {
+          "id": "014",
+          "text": "PASSING THE BLAME — The subject immediately blames an innocent coworker for their own obvious mistake."
+        },
+        {
+          "id": "015",
+          "text": "WORKPLACE BULLYING — The subject openly mocks and intimidates a coworker in front of the team."
+        },
+        {
+          "id": "016",
+          "text": "DRESS CODE VIOLATION — The subject arrives dressed completely inappropriately for a formal professional workplace."
+        },
+        {
+          "id": "017",
+          "text": "FAKING PRODUCTIVITY — The subject pretends to work whenever a supervisor walks by, then immediately goes back to doing nothing."
+        },
+        {
+          "id": "018",
+          "text": "UNAUTHORIZED ABSENCE — The subject disappears from their workstation for an extended period without informing anyone."
+        },
+        {
+          "id": "019",
+          "text": "CONFLICT OF INTEREST — The subject secretly uses their company position to benefit their own outside business."
+        },
+        {
+          "id": "020",
+          "text": "TAKING BRIBES — The subject accepts an obviously inappropriate gift or envelope of money from a vendor."
+        },
+        {
+          "id": "021",
+          "text": "BAD CUSTOMER SERVICE — The subject rudely dismisses a customer while displaying an exaggerated lack of professionalism."
+        },
+        {
+          "id": "022",
+          "text": "WASTING COMPANY TIME — The subject turns the workplace into a personal entertainment center instead of completing assigned duties."
+        },
+        {
+          "id": "023",
+          "text": "PASSWORD SHARING — The subject casually gives their computer password to another employee despite a visible security warning."
+        },
+        {
+          "id": "024",
+          "text": "OFFICE TEMPER TANTRUM — The subject throws an exaggerated workplace tantrum over a minor inconvenience."
+        },
+        {
+          "id": "025",
+          "text": "THE KNOW-IT-ALL — The subject arrogantly dismisses everyone's suggestions and insists they are always right."
+        },
+        {
+          "id": "026",
+          "text": "UNWELCOME OFFICE ROMANCE — The subject repeatedly makes unwanted romantic advances toward an uncomfortable coworker."
+        },
+        {
+          "id": "027",
+          "text": "TIME CARD FRAUD — The subject deliberately falsifies their working hours on a timekeeping system."
+        },
+        {
+          "id": "028",
+          "text": "DISCRIMINATORY BEHAVIOR — The subject makes an inappropriate discriminatory remark during a workplace interaction, presented as an example of prohibited conduct."
+        },
+        {
+          "id": "029",
+          "text": "REFUSING TEAMWORK — The subject deliberately sabotages a group project because they refuse to cooperate with coworkers."
+        },
+        {
+          "id": "030",
+          "text": "THE HR NIGHTMARE — The subject commits several ridiculous workplace etiquette violations in one chaotic training-video demonstration."
+        },
+        {
+          "id": "031",
+          "text": "SEXUAL HARASSMENT — The subject makes unwanted sexual comments, inappropriate suggestive remarks, or unwelcome advances toward a coworker who visibly objects or appears uncomfortable. Clearly portray the behavior as prohibited workplace misconduct in an HR training demonstration."
+        }
+      ]
+    },
+    {
+      "title": "THE HR TRAINING VIDEO STYLE",
+      "options": [
+        {
+          "id": "001",
+          "text": "1980s CORPORATE TRAINING — An authentic retro corporate training film with dated office decor, vintage clothing, instructional title cards, and old-fashioned film presentation."
+        },
+        {
+          "id": "002",
+          "text": "1990s VHS TRAINING TAPE — A classic corporate VHS training video with slightly dated production styling, video timestamps, corporate graphics, and instructional narration captions."
+        },
+        {
+          "id": "003",
+          "text": "MODERN CORPORATE COMPLIANCE — A polished contemporary HR training video with professional lighting, clean typography, and modern corporate graphics."
+        },
+        {
+          "id": "004",
+          "text": "SERIOUS DOCUMENTARY — A realistic workplace documentary-style training production with interview framing, observational office footage, and formal instructional captions."
+        },
+        {
+          "id": "005",
+          "text": "CORPORATE ROLE-PLAY — A staged workplace demonstration with the subject acting out the offense while coworkers visibly react and an instructional narrator explains the mistake."
+        },
+        {
+          "id": "006",
+          "text": "CHEESY SAFETY VIDEO — An intentionally overacted corporate training production with stiff performances, dramatic reactions, and painfully obvious instructional messaging."
+        },
+        {
+          "id": "007",
+          "text": "ONLINE E-LEARNING MODULE — A modern employee training module with video framing, section headings, progress indicators, and clear instructional graphics."
+        },
+        {
+          "id": "008",
+          "text": "CORPORATE ORIENTATION FILM — A professional new-employee orientation video demonstrating the workplace behavior employees are expected to avoid."
+        }
+      ]
+    },
+    {
+      "title": "THE HR WARNING",
+      "options": [
+        {
+          "id": "001",
+          "text": "WHAT NOT TO DO — A large, unmistakable WHAT NOT TO DO title appears beside the subject."
+        },
+        {
+          "id": "002",
+          "text": "POLICY VIOLATION — A prominent POLICY VIOLATION graphic identifies the subject's behavior."
+        },
+        {
+          "id": "003",
+          "text": "HR ALERT — A bright HR ALERT warning graphic appears with an explanation of the workplace violation."
+        },
+        {
+          "id": "004",
+          "text": "BAD EXAMPLE — The subject is prominently labeled as the BAD EXAMPLE in the training demonstration."
+        },
+        {
+          "id": "005",
+          "text": "ZERO TOLERANCE — A formal ZERO TOLERANCE warning appears alongside the demonstrated misconduct."
+        },
+        {
+          "id": "006",
+          "text": "DO NOT REPEAT — A bold DO NOT REPEAT caption emphasizes the subject's unacceptable behavior."
+        },
+        {
+          "id": "007",
+          "text": "EMPLOYEE CONDUCT VIOLATION — A formal employee-conduct warning identifies the demonstrated offense."
+        },
+        {
+          "id": "008",
+          "text": "THE WRONG WAY — A clear instructional WRONG WAY graphic contrasts with the subject's behavior."
+        }
+      ]
+    }
+    ],
+    "additionalInstructions": "THE SUBJECT IS THE BAD ACTOR:\n1. The original subject must be the central employee demonstrating the unacceptable workplace behavior. Do not make the subject the HR instructor, narrator, supervisor, or innocent bystander.\n2. Preserve the subject's recognizable face, identity, hairstyle, facial characteristics, and defining appearance. The subject must be clearly identifiable as the person in the original picture.\n3. Place the subject naturally into a believable workplace and give them a clear, visible action that demonstrates the selected HR offense.\n4. The subject must actually be performing the inappropriate behavior, not merely standing beside a caption describing it.\n5. Make the subject's action immediately understandable from the image without requiring an explanation.\n6. Other employees may appear as supporting characters, reacting naturally to the subject's behavior. They must not become the main focus.\n\nTHE HR TRAINING VIDEO:\n7. The final image must look like a genuine frame or promotional still from a corporate Human Resources training video, not an ordinary office photograph with a random caption.\n8. Use recognizable HR training-video conventions such as corporate instructional titles, workplace policy warnings, lower-third captions, section headings, training graphics, and staged instructional compositions.\n9. The selected training-video style must be visually consistent throughout the scene.\n10. Use realistic workplace environments, office furniture, computers, meeting rooms, break rooms, employee clothing, and professional lighting appropriate to the selected scenario.\n11. Make the scene look like a professionally produced instructional video, with deliberate camera framing and clear visual storytelling.\n12. The subject's behavior should be exaggerated enough to make the joke immediately recognizable, while remaining visually believable within the selected video style.\n\nTHE HR OFFENSE:\n13. Reproduce the selected workplace offense clearly and accurately. The subject must visibly perform the specific behavior described by the selected option.\n14. Do not substitute a different offense, combine unrelated violations, or create an ambiguous action.\n15. If THE HR NIGHTMARE is selected, demonstrate several distinct workplace etiquette violations in one coherent scene without losing the subject as the central bad actor.\n16. Workplace misconduct should be presented as an obviously negative example, not as recommended or acceptable behavior.\n17. Keep potentially offensive workplace behavior non-graphic and suitable for a general corporate training presentation. Do not use slurs, explicit sexual imagery, or graphic violence.\n\nTHE TRAINING GRAPHICS:\n18. Include the selected HR warning as a clearly readable title or graphic integrated into the video frame.\n19. Use professional corporate typography, appropriate warning colors, and a clean instructional layout.\n20. The warning must identify the subject's actual demonstrated behavior, not a different policy violation.\n21. Keep text large enough to read and spell it correctly. Do not create random, garbled, or decorative pseudo-text.\n22. The warning graphics should look like part of the original training-video production, not unrelated stickers pasted over the image.\n\nMASTER PROMPT RULE:\n23. The master prompt overrides preset defaults whenever it specifies the subject, behavior, action, setting, mood, clothing, video style, warning text, composition, or a particular selection.\n24. If the master prompt specifies a particular HR violation, use that behavior rather than the randomized offense.\n25. If the master prompt specifies a particular type of workplace or training video, follow that direction.\n26. Do not let randomized options contradict explicit master prompt instructions.\n\nFINAL VALIDATION:\n27. The original subject is not recognizable: FAIL.\n28. The subject is not the employee performing the selected inappropriate behavior: FAIL.\n29. The selected HR offense is not clearly visible: FAIL.\n30. The scene does not look like a Human Resources training video: FAIL.\n31. The selected warning graphic is missing, unreadable, or unrelated to the offense: FAIL.\n32. The scene is not visually coherent as a staged corporate training demonstration: FAIL."
   },
   {
     "name": "HUMAN STAMPEDE",
@@ -34627,6 +35089,20 @@
     ],
     "randomizeOptions": true,
     "additionalInstructions": "FINAL RESULT:\nThe image should portray the subject as the unquestioned main character of an epic narrative, despite being in a completely ordinary setting — dramatic, sincere, cinematic, and unintentionally hilarious, with the subject fully visible from head to toe."
+  },
+  {
+    "name": "MAKEUP ANALYSIS GUIDE",
+    "category": [
+      "BEAUTY",
+      "MAKEUP",
+      "ANALYSIS",
+      "INFOGRAPHIC",
+      "STYLE GUIDE"
+    ],
+    "message": "Take a picture and create a high-quality, personalized Makeup Analysis Guide infographic based on the portrait. The person MUST visibly be wearing the recommended makeup in the main portrait. Preserve their real facial features, identity, natural proportions, and recognizable appearance while applying a flattering, professionally executed makeup look. Create a clean, sophisticated modern beauty-magazine feature in a vertical 9:16 layout. Use precise visual callouts that point directly to the actual made-up features of the person: eyeshadow, eyeliner, eyebrows, lashes, lips, blush, contour, and highlight. Each callout must show or identify the corresponding makeup as it appears on the person's face, not merely provide detached color recommendations. Make the portrait the centerpiece and the makeup itself the primary visual information.",
+    "randomizeOptions": false,
+    "options": [],
+    "additionalInstructions": "The primary image must show the actual subject wearing the completed makeup transformation. Preserve the subject's identity, facial structure, natural eye shape, nose, lips, eyebrows, skin tone, and other recognizable facial characteristics. Apply the makeup directly to the subject's actual face.\n\nCRITICAL CALLOUT IMAGE REQUIREMENT: Every makeup callout image MUST be a magnified crop, close-up, or enlarged detail taken directly from the subject's own transformed face in the primary image. These are NOT separate makeup reference photographs and must NEVER depict independently generated facial features. The eyes shown in an eye-makeup callout must be the exact same eyes belonging to the subject. The lips shown in a lipstick callout must be the exact same lips belonging to the subject. Eyebrow callouts must show the subject's actual eyebrows. Eyelash callouts must show the subject's actual eyelashes. Cheek, blush, contour, and highlight callouts must show the corresponding actual areas of the subject's face. Every detail must match the primary image precisely.\n\nUse the subject's actual eye shape, eye spacing, eyelid structure, iris color, eyebrow shape, lip shape, lip proportions, facial contours, and skin tone in all corresponding callouts. The makeup colors, textures, placement, intensity, and application must also match exactly between the primary image and the enlarged details. If a feature is shown in a callout, it must be visibly present in the primary image in the same form.\n\nTreat the primary transformed portrait as the sole source of truth for every detail image. Visually crop and enlarge the relevant region from that portrait rather than inventing, regenerating, substituting, or independently illustrating the feature. Do not use stock beauty imagery, generic model eyes, generic lips, unrelated facial features, or idealized replacement features. Do not change the subject's identity or facial anatomy between the main portrait and any callout.\n\nCALLOUT LABELS: Clearly identify each makeup technique and use accurate leader lines or pointers that connect the label to the corresponding feature on the primary portrait. The callout image and its pointer must refer to the same actual feature. Avoid detached decorative swatches or unrelated examples. If a detail cannot be clearly extracted from the primary image, omit that callout rather than generating a replacement.\n\nThe final result must resemble a professional makeup analysis and beauty editorial guide, with one consistent subject throughout. Preserve the original layout and overall purpose of the makeup analysis guide. The master prompt overrides preset defaults whenever it specifies the subject, makeup style, colors, placement, composition, or artistic direction."
   },
   {
     "name": "MAKEUP ENHANCEMENT",
