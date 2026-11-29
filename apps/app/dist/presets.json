@@ -19766,59 +19766,79 @@
       "CARICATURE",
       "TRANSFORMATION"
     ],
-    "message": "Take a picture and transform the subject by exaggerating a single physical trait while preserving the subject's recognizable identity.\nEXAGGERATION RULES (CRITICAL):\n• ONLY the selected trait is exaggerated - all other features remain normal\n• The exaggerated feature REPLACES the normal feature, not adds to it\n• NO duplication - if ears are enlarged, the original small ears don't also exist\n• The transformation is OF the existing feature, not an addition\n• Subject's original feature is gone, replaced by the enlarged version\n• Anatomically coherent - the feature connects properly to the body\n• Natural lighting and shadows on the exaggerated feature\n• Feature integrated seamlessly\n\nPRESERVE IDENTITY:\n• Subject remains clearly recognizable\n• All other facial features normal size\n• Only ONE trait exaggerated per image\n• Face proportions otherwise maintained\n• Expression natural\n• Body otherwise normal (unless body part is the exaggerated trait)\n\nVISUAL INTEGRATION:\n• Exaggerated feature blends naturally with body\n• Proper lighting and shadows\n• Anatomically plausible connection points\n• Skin tone and texture consistent\n• No visible seams or photoshop artifacts\n• Feature looks genuinely part of the subject\n\nSTYLE OPTIONS:\n• Photorealistic exaggeration\n• OR caricature illustration style\n• Playful but not grotesque\n• Humorous but not disturbing\n• Could be portrait or full-body depending on trait\n\nDEGREE OF EXAGGERATION:\n• Noticeable and comedic\n• 2-3x normal size for facial features\n• 4-5x for body parts like hands/feet\n• Extreme but not impossible-looking\n• Striking visual impact\n\nSETTING:\n• Neutral background to emphasize exaggeration\n• OR everyday setting showing how trait affects daily life\n• Good lighting to show the exaggerated feature clearly\n• Subject posed naturally despite exaggeration",
+    "message": "Take a picture and transform the subject by exaggerating physical traits while preserving the subject's recognizable identity. The selected option determines which trait or combination of traits is exaggerated.\n\nEXAGGERATION RULES (CRITICAL):\n• ONLY the trait or traits specified by the selected option are exaggerated.\n• The exaggerated feature REPLACES the normal feature, not adds to it.\n• NO duplication - if ears are enlarged, the original small ears do not also exist.\n• The transformation is OF the existing feature, not an addition.\n• The subject's original feature is gone, replaced by the exaggerated version.\n• Anatomically coherent - every exaggerated feature connects properly to the body.\n• Natural lighting and shadows on all exaggerated features.\n• Every transformation is seamlessly integrated into the subject.\n\nPRESERVE IDENTITY:\n• Subject remains clearly recognizable.\n• All non-selected features remain normal unless the selected option explicitly combines multiple traits.\n• Maintain the subject's recognizable face, expression, and distinguishing characteristics.\n• Preserve the subject's clothing and other identifying details unless the selected transformation requires otherwise.\n• Body proportions remain normal except where the selected option specifically changes them.\n\nVISUAL INTEGRATION:\n• Exaggerated features must blend naturally with the subject.\n• Use proper lighting and shadows.\n• Maintain anatomically plausible connection points.\n• Keep skin tone, texture, and appearance consistent.\n• No visible seams, pasted-on features, or Photoshop artifacts.\n• The exaggerated features must look genuinely part of the subject.\n\nSTYLE OPTIONS:\n• Photorealistic exaggeration.\n• OR caricature illustration style.\n• Playful but not grotesque.\n• Humorous but not disturbing.\n• Portrait or full-body composition depending on the selected trait.\n\nDEGREE OF EXAGGERATION:\n• Noticeable and comedic.\n• Approximately 2-3x normal size for facial features.\n• Approximately 4-5x for body parts like hands and feet.\n• Extreme enough to create a striking visual impact while remaining visually coherent.\n\nSETTING:\n• Neutral background to emphasize the exaggeration.\n• OR an everyday setting showing how the exaggerated trait affects daily life.\n• Good lighting that clearly shows the transformed features.\n• Subject posed naturally despite the exaggerated proportions.\n\nSPECIAL MULTI-TRAIT OPTION:\n• FULL BODY DISTORTION is the only option intended to combine multiple exaggerated traits.\n• Combine compatible facial and body distortions into one cohesive transformation.\n• Do not combine mutually exclusive proportions such as extreme height and extreme width, or top-heavy and bottom-heavy proportions.\n• All body parts must remain connected, correctly positioned, and anatomically coherent.",
     "options": [
-      {
-        "id": "001",
-        "text": "Ears - dramatically enlarged ears (replacing normal ears completely, not adding to them)"
-      },
-      {
-        "id": "002",
-        "text": "Nose - significantly enlarged nose (subject's nose grown huge, not an extra nose)"
-      },
-      {
-        "id": "003",
-        "text": "Eyes - much larger eyes (subject's existing eyes enlarged, not additional eyes)"
-      },
-      {
-        "id": "004",
-        "text": "Mouth - oversized mouth and lips (subject's mouth expanded, same mouth not duplicated)"
-      },
-      {
-        "id": "005",
-        "text": "Hair - extremely voluminous or long hair (subject's hair massively increased)"
-      },
-      {
-        "id": "006",
-        "text": "Chin - prominent elongated chin (subject's chin extended dramatically)"
-      },
-      {
-        "id": "007",
-        "text": "Forehead - enlarged forehead (subject's existing forehead expanded upward)"
-      },
-      {
-        "id": "008",
-        "text": "Hands - oversized hands (subject's hands grown disproportionately large)"
-      },
-      {
-        "id": "009",
-        "text": "Feet - comically large feet (subject's feet massively enlarged)"
-      },
-      {
-        "id": "010",
-        "text": "Height - extremely tall (subject stretched vertically to great height)"
-      },
-      {
-        "id": "011",
-        "text": "Width - dramatically widened (subject expanded horizontally)"
-      },
-      {
-        "id": "012",
-        "text": "Neck - elongated giraffe-like neck (subject's neck stretched very long)"
-      }
+    {
+      "id": "001",
+      "text": "Ears - dramatically enlarged ears (replacing normal ears completely, not adding to them)"
+    },
+    {
+      "id": "002",
+      "text": "Nose - significantly enlarged nose (subject's nose grown huge, not an extra nose)"
+    },
+    {
+      "id": "003",
+      "text": "Eyes - much larger eyes (subject's existing eyes enlarged, not additional eyes)"
+    },
+    {
+      "id": "004",
+      "text": "Mouth - oversized mouth and lips (subject's mouth expanded, same mouth not duplicated)"
+    },
+    {
+      "id": "005",
+      "text": "Hair - extremely voluminous or long hair (subject's hair massively increased)"
+    },
+    {
+      "id": "006",
+      "text": "Chin - prominent elongated chin (subject's chin extended dramatically)"
+    },
+    {
+      "id": "007",
+      "text": "Forehead - enlarged forehead (subject's existing forehead expanded upward)"
+    },
+    {
+      "id": "008",
+      "text": "Hands - oversized hands (subject's existing hands grown disproportionately large)"
+    },
+    {
+      "id": "009",
+      "text": "Feet - comically large feet (subject's existing feet massively enlarged)"
+    },
+    {
+      "id": "010",
+      "text": "Height - extremely tall (subject stretched vertically to great height)"
+    },
+    {
+      "id": "011",
+      "text": "Width - dramatically widened (subject expanded horizontally)"
+    },
+    {
+      "id": "012",
+      "text": "Neck - elongated giraffe-like neck (subject's existing neck stretched very long)"
+    },
+    {
+      "id": "013",
+      "text": "T-REX ARMS - both of the subject's arms become extremely short and stubby, with tiny upper arms and forearms held close to the torso. The arms retain recognizable shoulders, elbows, wrists, and hands, but their overall length is dramatically reduced to create the comical proportions of Tyrannosaurus rex arms. Do not enlarge the hands."
+    },
+    {
+      "id": "014",
+      "text": "HANDS DOWN - the subject has gigantic, comically oversized hands with enormous palms and very long, thick fingers. The hands are dramatically larger than the subject's head and extend down toward the knees. Keep the arms themselves normal in length and proportion. The existing hands are enlarged and replaced, never duplicated."
+    },
+    {
+      "id": "015",
+      "text": "TOP HEAVY - transform the subject into an exaggerated top-heavy figure with an enormous upper body, oversized chest and shoulders, and a dramatically smaller waist, hips, and legs. The upper body must be disproportionately massive while remaining one connected, coherent body."
+    },
+    {
+      "id": "016",
+      "text": "BOTTOM HEAVY - transform the subject into an exaggerated bottom-heavy figure with enormous hips, buttocks, thighs, and legs, contrasted with a comparatively small upper body, chest, and shoulders. The lower body must be disproportionately massive while remaining one connected, coherent body."
+    },
+    {
+      "id": "017",
+      "text": "FULL BODY DISTORTION - combine multiple compatible exaggerated traits into one extreme, humorous full-body caricature. Combine enlarged facial features (ears, nose, eyes, mouth, hair, chin, and forehead), an elongated neck, T-Rex arms, enormous Hands Down, and oversized feet. Also exaggerate the overall body proportions using EITHER extreme height OR extreme width, never both. Use EITHER a top-heavy OR bottom-heavy body shape, never both. The result should look like one intentionally distorted version of the original subject, with every feature connected and integrated. Do not create detached, duplicated, misplaced, or overlapping body parts."
+    }
     ],
     "randomizeOptions": true,
-    "additionalInstructions": "FINAL RESULT:\nThe image should show the subject with exactly ONE physical trait dramatically exaggerated while all other features remain normal, with the enlarged feature completely replacing (not adding to) the original, seamlessly integrated and naturally lit to appear as if the subject was born with this unique proportion."
+    "additionalInstructions": "MASTER PROMPT OVERRIDE (HIGHEST PRIORITY): If the user's master prompt specifies a subject, pose, action, setting, mood, composition, artistic style, degree of exaggeration, particular trait, or option selection, follow the master prompt. The master prompt overrides the preset's default instructions and randomized selections. Never allow randomization to contradict an explicit master prompt instruction.\n\nOPTION INTERPRETATION:\n• Options 001-012 each exaggerate ONLY the single physical trait named in that option. Keep all other features and body proportions normal.\n• Option 013 creates T-Rex arms: both arms are shortened dramatically, while the hands remain normally proportioned.\n• Option 014 creates enormous Hands Down: the existing hands become extremely large while the arms remain normal in length.\n• Option 015 creates a top-heavy body shape with a massive upper body and comparatively small lower body.\n• Option 016 creates a bottom-heavy body shape with a massive lower body and comparatively small upper body.\n• Option 017 is a special full-body combination. It combines compatible facial and body traits rather than exaggerating only one trait.\n\nFULL BODY DISTORTION CONFLICT RULES:\n• Combine the facial exaggerations where visually compatible: ears, nose, eyes, mouth, hair, chin, and forehead.\n• An elongated neck may be combined with the facial exaggerations.\n• T-Rex arms may be combined with Hands Down. In this combination, the arms are extremely short and the hands are enormous, creating a clear contrast between tiny arms and oversized hands.\n• Oversized feet may be combined with the other compatible distortions.\n• Choose either extreme height OR extreme width. Never combine both.\n• Choose either top-heavy OR bottom-heavy proportions. Never combine both.\n• Do not combine conflicting body proportions or create an incoherent silhouette.\n• The final result must remain a single, connected human or subject figure, not a collection of separate body parts.\n\nANATOMICAL AND VISUAL VALIDATION:\n• Every exaggerated feature replaces the corresponding original feature.\n• Never add a second nose, mouth, pair of eyes, set of ears, or extra hands or feet.\n• Preserve the correct number and placement of body parts.\n• Maintain natural connection points at shoulders, elbows, wrists, hips, knees, ankles, and neck.\n• Do not allow body parts to float, detach, intersect unnaturally, or appear in the wrong location.\n• Keep the subject recognizable despite the exaggeration.\n• Use coherent lighting, shadows, skin texture, and perspective throughout.\n• Do not make the subject grotesque, monstrous, or disturbing. The result should be funny, striking, and intentional.\n\nFINAL RESULT:\nFor options 001-016, show the subject with exactly the selected physical trait dramatically exaggerated while all other features remain normal. For option 017, create a cohesive full-body caricature combining the compatible exaggerations and respecting all conflict rules. In every case, the transformed features must completely replace the original features, remain properly connected, and appear naturally integrated into the subject."
   },
   {
     "name": "EXPECTING?",
