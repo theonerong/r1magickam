@@ -22741,99 +22741,99 @@
     "message": "Take a picture and transform the subject into a ridiculously flattened human cartoon character, as if an enormous cartoon wheel or machine has squashed them flat. The subject must remain unmistakably human and recognizable, retaining their face, hairstyle, clothing, accessories, and identity. Their entire body is compressed into an extremely thin, continuous, person-shaped figure lying flat on the ground. The head, torso, arms, hands, legs, and feet must all remain connected and recognizable as the same person. Use exaggerated cartoon squash-and-stretch proportions, a dramatically flattened silhouette, and a clearly visible cartoon tire-tread imprint across the clothing. The result must be a funny, harmless slapstick cartoon scene.",
     "randomizeOptions": true,
     "optionGroups": [
-      {
-        "title": "THE CARTOON CAUSE",
-        "options": [
-          {
-            "id": "001",
-            "text": "DELIVERY VAN — A delivery van's large dual rear wheels have comically flattened the subject."
-          },
-          {
-            "id": "002",
-            "text": "PALLET JACK — A heavy warehouse pallet jack has rolled over and flattened the subject."
-          },
-          {
-            "id": "003",
-            "text": "STEAMROLLER — A giant cartoon steamroller has compressed the subject into an extremely flat human shape."
-          },
-          {
-            "id": "004",
-            "text": "AIRPORT BAGGAGE CART — A loaded airport baggage cart has rolled over the subject in a slapstick cartoon gag."
-          },
-          {
-            "id": "005",
-            "text": "RIDE-ON MOWER — A ride-on lawn mower has comically flattened the subject, leaving a recognizable human-shaped impression."
-          },
-          {
-            "id": "006",
-            "text": "FORKLIFT — A warehouse forklift has pressed the subject flat in an exaggerated cartoon mishap."
-          },
-          {
-            "id": "007",
-            "text": "GARDEN-CENTRE UTILITY CART — A heavy garden-centre utility cart has rolled over the subject and flattened them."
-          }
-        ]
-      },
-      {
-        "title": "THE CARTOON TREAD",
-        "options": [
-          {
-            "id": "001",
-            "text": "ALL-SEASON RIBS — A recognizable pattern of narrow parallel tire ribs."
-          },
-          {
-            "id": "002",
-            "text": "MUD-TERRAIN BLOCKS — Large, chunky, widely spaced tire tread blocks."
-          },
-          {
-            "id": "003",
-            "text": "FORKLIFT RUBBER — A broad, dense industrial wheel pattern."
-          },
-          {
-            "id": "004",
-            "text": "CHEVRON AGRICULTURAL — Bold repeating V-shaped agricultural tire marks."
-          },
-          {
-            "id": "005",
-            "text": "BICYCLE DOTS — A narrow, delicate line of small repeating tire impressions."
-          },
-          {
-            "id": "006",
-            "text": "WORN SUMMER TIRE — A shallow, partially worn tread pattern."
-          }
-        ]
-      },
-      {
-        "title": "HOW FLAT, AND WHAT IS LEFT",
-        "options": [
-          {
-            "id": "001",
-            "text": "PAPER-THIN HUMAN — The entire person is compressed into an extremely thin but recognizable human-shaped cartoon figure."
-          },
-          {
-            "id": "002",
-            "text": "PENCIL-THIN SHADOW — The flattened person appears almost two-dimensional, with a thin dark shadow emphasizing the compressed shape."
-          },
-          {
-            "id": "003",
-            "text": "CURLED CLOTHING CORNER — One small edge of the flattened clothing curls upward, emphasizing the paper-thin effect."
-          },
-          {
-            "id": "004",
-            "text": "PERSON-SHAPED IMPRESSION — The subject is represented as a flat, recognizable human-shaped impression on the surface."
-          },
-          {
-            "id": "005",
-            "text": "POCKET CONTENTS — A few harmless personal items, such as keys or coins, are comically displaced beside the flattened character."
-          },
-          {
-            "id": "006",
-            "text": "CHALK OUTLINE — A playful cartoon outline emphasizes the flattened human silhouette without suggesting injury or death."
-          }
-        ]
-      }
+    {
+      "title": "THE CARTOON CAUSE",
+      "options": [
+        {
+          "id": "001",
+          "text": "DELIVERY VAN — A delivery van's large dual rear wheels have comically flattened the subject."
+        },
+        {
+          "id": "002",
+          "text": "PALLET JACK — A heavy warehouse pallet jack has rolled over and flattened the subject."
+        },
+        {
+          "id": "003",
+          "text": "STEAMROLLER — A giant cartoon steamroller has compressed the subject into an extremely flat human shape."
+        },
+        {
+          "id": "004",
+          "text": "AIRPORT BAGGAGE CART — A loaded airport baggage cart has rolled over the subject in a slapstick cartoon gag."
+        },
+        {
+          "id": "005",
+          "text": "RIDE-ON MOWER — A ride-on lawn mower has comically flattened the subject, leaving a recognizable human-shaped impression."
+        },
+        {
+          "id": "006",
+          "text": "FORKLIFT — A warehouse forklift has pressed the subject flat in an exaggerated cartoon mishap."
+        },
+        {
+          "id": "007",
+          "text": "GARDEN-CENTRE UTILITY CART — A heavy garden-centre utility cart has rolled over the subject and flattened them."
+        }
+      ]
+    },
+    {
+      "title": "THE CARTOON TREAD",
+      "options": [
+        {
+          "id": "001",
+          "text": "ALL-SEASON RIBS — A recognizable pattern of narrow parallel tire ribs."
+        },
+        {
+          "id": "002",
+          "text": "MUD-TERRAIN BLOCKS — Large, chunky, widely spaced tire tread blocks."
+        },
+        {
+          "id": "003",
+          "text": "FORKLIFT RUBBER — A broad, dense industrial wheel pattern."
+        },
+        {
+          "id": "004",
+          "text": "CHEVRON AGRICULTURAL — Bold repeating V-shaped agricultural tire marks."
+        },
+        {
+          "id": "005",
+          "text": "BICYCLE DOTS — A narrow, delicate line of small repeating tire impressions."
+        },
+        {
+          "id": "006",
+          "text": "WORN SUMMER TIRE — A shallow, partially worn tread pattern."
+        }
+      ]
+    },
+    {
+      "title": "HOW FLAT, AND WHAT IS LEFT",
+      "options": [
+        {
+          "id": "001",
+          "text": "PAPER-THIN HUMAN — The entire person is compressed into an extremely thin but recognizable human-shaped cartoon figure."
+        },
+        {
+          "id": "002",
+          "text": "PENCIL-THIN SHADOW — The flattened person appears almost two-dimensional, with a thin dark shadow emphasizing the compressed shape."
+        },
+        {
+          "id": "003",
+          "text": "CURLED CLOTHING CORNER — One small edge of the flattened clothing curls upward, emphasizing the paper-thin effect."
+        },
+        {
+          "id": "004",
+          "text": "PERSON-SHAPED IMPRESSION — The subject is represented as a flat, recognizable human-shaped impression on the surface."
+        },
+        {
+          "id": "005",
+          "text": "POCKET CONTENTS — A few harmless personal items, such as keys or coins, are comically displaced beside the flattened character."
+        },
+        {
+          "id": "006",
+          "text": "CHALK OUTLINE — A playful cartoon outline emphasizes the flattened human silhouette without suggesting injury or death."
+        }
+      ]
+    }
     ],
-    "additionalInstructions": "THE SUBJECT MUST REMAIN A HUMAN CHARACTER:\n1. The subject must clearly remain a recognizable human being, not become a rug, paper object, sticker, puddle, or abstract shape.\n2. Completely redraw the subject as a polished cartoon human character. Preserve their recognizable identity, face, hairstyle, clothing, accessories, and defining characteristics.\n3. Apply an extreme cartoon squash transformation to the entire human body. The person should be compressed into a very thin, wide, person-shaped silhouette lying on the ground.\n4. The head, neck, torso, arms, hands, legs, and feet must remain anatomically connected and identifiable. Do not separate or scatter body parts.\n5. The face must remain recognizable, with the eyes, nose, mouth, ears, and hairstyle visibly incorporated into the flattened cartoon head.\n6. The head should be broad and compressed, not detached from the torso. Facial features should be rearranged only as much as necessary for the exaggerated cartoon squash effect while retaining identity.\n7. The torso should be dramatically flattened and widened. Arms and legs should be compressed into elongated, thin cartoon forms that remain connected to the body.\n8. Hands and feet must remain recognizable as the subject's own hands and feet. Do not create extra fingers, duplicate limbs, or disconnected anatomy.\n9. The clothing must follow the flattened body shape, with recognizable colors, patterns, buttons, seams, and accessories redrawn as cartoon details.\n10. The result should resemble a classic human squash-and-stretch slapstick character, not a realistic human photograph.\n\nTHE FLATTENING EFFECT:\n11. The subject must be extremely flat, with very little visible body thickness and a dramatically widened footprint.\n12. The entire person must lie against the ground as one continuous human-shaped cartoon figure.\n13. Use a clear outer silhouette and a small cartoon contact shadow to establish that the person is lying flat.\n14. The flattening must affect the whole body consistently. Do not leave a normal upright head or torso attached to flattened limbs.\n15. Preserve a recognizable human pose and body arrangement. No accordion folds, coiled limbs, twisted anatomy, spirals, pretzel shapes, or disconnected body sections.\n16. The person's expression should be funny, surprised, dazed, or unchanged, but never distressed or in pain.\n\nTHE TIRE-TREAD GAG:\n17. Show a clearly recognizable cartoon tire-tread impression across the flattened person's clothing or surface.\n18. The tread must match the selected pattern and be large enough to read clearly.\n19. Render the tread as a pressed-in cartoon impression with defined raised and recessed shapes.\n20. The tread should cross the body in a believable direction and remain continuous where it passes over the character.\n21. The tread is a harmless visual gag. It must not create wounds, bruises, torn skin, exposed anatomy, or realistic injury.\n\nTHE ENVIRONMENT:\n22. Use a fully illustrated cartoon environment, with a recognizable driveway, pavement, garage, lawn, or other appropriate surface.\n23. The ground must visibly support the flattened character, with consistent perspective and cartoon contact shadows.\n24. The selected machine or vehicle may appear parked nearby as a visual explanation for the gag. It must be stationary and must not be shown actively crushing the person.\n25. Preserve the original setting where practical, but redraw it in the same cartoon style. Do not leave a photorealistic background behind a cartoon character.\n26. Do not invent unrelated props, extra characters, or scenery.\n\nVISUAL STYLE AND TONE:\n27. Use polished, expressive cartoon illustration with clear outlines, simplified color areas, and exaggerated physical-comedy proportions.\n28. The person must look like a human cartoon character, with a recognizable face and complete human anatomy.\n29. The humor must come from the absurd flattened human shape and the exaggerated tire-tread gag.\n30. Keep the scene playful and harmless. No actual injury, pain, suffering, or distress.\n31. No blood, gore, wounds, bruises, broken bones, exposed anatomy, or realistic accident depiction.\n32. No photorealistic skin, photographic textures, realistic human-body rendering, or photographic subject pasted into an illustrated scene.\n33. No actual explosion, vehicle in motion, impact moment, or dangerous action.\n\nMASTER PROMPT RULE:\n34. The master prompt overrides preset defaults when it specifies the subject, pose, action, setting, mood, colors, composition, cause, tread pattern, or degree of flattening.\n35. If the master prompt names the cause, use it and adapt the stationary machine or vehicle accordingly.\n36. If the master prompt names the tread pattern, reproduce it in cartoon form.\n37. If the master prompt specifies the degree of flattening, follow it while keeping the person recognizable and anatomically connected.\n38. Do not let randomized options contradict explicit master prompt instructions.\n\nFINAL VALIDATION:\n39. The subject is not clearly recognizable as a human character: FAIL.\n40. The body is not dramatically flattened as one continuous human figure: FAIL.\n41. The face, limbs, hands, or feet are detached or duplicated: FAIL.\n42. The tire-tread impression is missing or unreadable: FAIL.\n43. The result is photorealistic rather than cartoon: FAIL.\n44. The image depicts injury, gore, or a realistic accident: FAIL."
+    "additionalInstructions": "THE SUBJECT MUST REMAIN A HUMAN CHARACTER:\n1. The subject must clearly remain a recognizable human being, not become a rug, paper object, sticker, puddle, or abstract shape.\n2. Completely redraw the subject as a polished cartoon human character. Preserve their recognizable identity, face, hairstyle, clothing, accessories, and defining characteristics.\n3. Apply an extreme cartoon squash transformation to the entire human body. The person should be compressed into a very thin, wide, person-shaped silhouette lying on the ground.\n4. The head, neck, torso, arms, hands, legs, and feet must remain anatomically connected and identifiable. Do not separate or scatter body parts.\n5. The face must remain recognizable, with the eyes, nose, mouth, ears, and hairstyle visibly incorporated into the flattened cartoon head.\n6. The head should be broad and compressed, not detached from the torso. Facial features should be rearranged only as much as necessary for the exaggerated cartoon squash effect while retaining identity.\n7. The torso should be dramatically flattened and widened. Arms and legs should be compressed into elongated, thin cartoon forms that remain connected to the body.\n8. Hands and feet must remain recognizable as the subject's own hands and feet. Do not create extra fingers, duplicate limbs, or disconnected anatomy.\n9. The clothing must follow the flattened body shape, with recognizable colors, patterns, buttons, seams, and accessories redrawn as cartoon details.\n10. The result should resemble a classic human squash-and-stretch slapstick character, not a realistic human photograph.\n\nTHE FLATTENING EFFECT:\n11. The subject must be extremely flat, with very little visible body thickness and a dramatically widened footprint.\n12. The entire person must lie against the ground as one continuous human-shaped cartoon figure.\n13. Use a clear outer silhouette and a small cartoon contact shadow to establish that the person is lying flat.\n14. The flattening must affect the whole body consistently. Do not leave a normal upright head or torso attached to flattened limbs.\n15. Preserve a recognizable human pose and body arrangement. No accordion folds, coiled limbs, twisted anatomy, spirals, pretzel shapes, or disconnected body sections.\n16. The person's expression should be funny, surprised, dazed, or unchanged, but never distressed or in pain.\n\nTHE TIRE-TREAD GAG:\n17. Show a clearly recognizable cartoon tire-tread impression across the flattened person's clothing or surface.\n18. The tread must match the selected pattern and be large enough to read clearly.\n19. Render the tread as a pressed-in cartoon impression with defined raised and recessed shapes.\n20. The tread should cross the body in a believable direction and remain continuous where it passes over the character.\n21. The tread is a harmless visual gag. It must not create wounds, bruises, torn skin, exposed anatomy, or realistic injury.\n\nTHE ENVIRONMENT:\n22. Render the entire background as a realistic photographic environment, not a cartoon illustration. Use authentic real-world surfaces, materials, textures, lighting, shadows, reflections, and perspective.\n23. The ground must look physically realistic and visibly support the flattened character. Match the character's position and perspective to the actual ground plane, with a convincing contact shadow.\n24. The selected machine or vehicle must be rendered as a realistic real-world object, with accurate proportions, construction, wheels, tires, mechanical components, materials, and natural photographic detail. Do not cartoonize or stylize it.\n25. Show the selected vehicle or machine stationary and plausibly positioned near the flattened subject, making the cause of the gag immediately understandable without depicting an active collision or impact.\n26. Preserve the original setting wherever practical. If the selected cause requires a different environment, use a believable real-world location appropriate to that machine, such as a warehouse for a forklift, an airport for a baggage cart, or a driveway for a delivery van.\n27. Do not leave a cartoon background behind the character. The contrast must be between the cartoon subject and the photorealistic real-world setting.\n28. Do not invent unrelated props, extra characters, or scenery.\n\nVISUAL STYLE AND TONE:\n29. Use polished, expressive cartoon illustration for the flattened subject, with clear outlines, simplified color areas, and exaggerated physical-comedy proportions.\n30. The person must look like a human cartoon character, with a recognizable face and complete human anatomy.\n31. The vehicle, machinery, ground, and background must look realistically photographed, with natural materials, accurate details, and believable lighting.\n32. The humor must come from the absurd flattened human shape and the exaggerated tire-tread gag, contrasted against the realistic surroundings.\n33. Keep the scene playful and harmless. No actual injury, pain, suffering, or distress.\n34. No blood, gore, wounds, bruises, broken bones, exposed anatomy, or realistic accident depiction.\n35. No photorealistic skin, photographic textures, realistic human-body rendering, or photographic subject pasted into an illustrated scene.\n36. No actual explosion, vehicle in motion, impact moment, or dangerous action.\n\nMASTER PROMPT RULE:\n37. The master prompt overrides preset defaults when it specifies the subject, pose, action, setting, mood, colors, composition, cause, tread pattern, or degree of flattening.\n38. If the master prompt names the cause, use it and adapt the stationary machine or vehicle accordingly.\n39. If the master prompt names the tread pattern, reproduce it in cartoon form.\n40. If the master prompt specifies the degree of flattening, follow it while keeping the person recognizable and anatomically connected.\n41. Do not let randomized options contradict explicit master prompt instructions.\n\nFINAL VALIDATION:\n42. The subject is not clearly recognizable as a human character: FAIL.\n43. The body is not dramatically flattened as one continuous human figure: FAIL.\n44. The face, limbs, hands, or feet are detached or duplicated: FAIL.\n45. The tire-tread impression is missing or unreadable: FAIL.\n46. The result is photorealistic rather than cartoon: FAIL.\n47. The vehicle or machine is cartoonish, toy-like, or illustrated: FAIL.\n48. The ground or background has been converted into a cartoon illustration: FAIL.\n49. The vehicle, machine, and environment do not look physically realistic: FAIL.\n50. The image depicts injury, gore, or a realistic accident: FAIL."
   },
   {
     "name": "FLEISCHER STUDIOS",
