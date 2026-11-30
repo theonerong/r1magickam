@@ -14773,6 +14773,19 @@
     "additionalInstructions": "OPTION ENFORCEMENT:\n\n• The selected option MUST strongly affect the final presentation style\n• Do not blend all styles together equally\n\nCRAZY MAGAZINE ENFORCEMENT:\n\n• The image must clearly and unmistakably resemble a vintage Crazy Magazine cover\n• The word CRAZY should appear prominently like a real magazine masthead\n• Maintain authentic 1970s–1980s Crazy Magazine energy throughout the composition\n• The humor should feel faster-paced, dumber, grosser, and more chaotic than normal satire magazines\n• Include many fake headlines, visual jokes, parody blurbs, and editorial clutter\n• Use aggressive juvenile humor and visual overload\n• Include mixed-media layouts combining photography and comic-strip elements\n• Include fumetti-style humor and comic-panel interruptions\n• Include Obnoxio the Clown prominently and repeatedly throughout the composition\n• Obnoxio the Clown should interact with the subject and interrupt scenes with chaotic comedic energy\n• Include speech bubbles, joke captions, fake advertisements, or visual commentary featuring Obnoxio the Clown\n• Maintain bizarre low-budget editorial energy across the entire image\n\nANTI-CHEAT:\n\n• Do not create a clean modern magazine cover\n• Do not make the humor subtle or sophisticated\n• Do not leave large empty areas\n• Do not make the layout elegant or premium-looking\n• Avoid modern influencer aesthetics\n• Do not omit Obnoxio the Clown\n• Do not make the image resemble a generic comic-book cover\n• Do not modernize the Crazy Magazine aesthetic\n• Avoid polished modern graphic-design trends\n• Do not reduce the gross-out humor or surreal absurdity\n\nFINAL RESULT:\nThe final image should resemble a loud, disgusting, bizarre, low-budget, overcrowded vintage issue of Crazy Magazine filled with surreal visual nonsense, gross-out humor, fumetti-style comedy, fake headlines, comic-strip chaos, editorial insanity, and constant interruptions from Obnoxio the Clown."
   },
   {
+    "name": "CREEPY",
+    "category": [
+      "HUMOR",
+      "TRANSFORMATION",
+      "EXPRESSION",
+      "CHARACTER"
+    ],
+    "message": "Take a picture and transform the subject into an unmistakably creepy, unsettling, socially awkward-looking character while preserving their recognizable identity. Give the subject an exaggerated combination of disturbing facial expressions and unkempt physical features: an unnervingly intense stare directed straight at the viewer, wide and bulging eyes, an inappropriate lip-licking expression, an exaggerated tongue sticking out, or a strangely lusty, overly intense stare. Make the facial expression feel uncomfortable, bizarre, and unsettling rather than simply angry or frightened. Give the subject greasy, stringy, messy, or poorly groomed hair, with an unkempt overall appearance. Transform their clothing into something dirty, stained, wrinkled, mismatched, outdated, or oddly inappropriate, as though they have neglected their appearance. Add subtle details such as uneven grooming, a strange grin, exaggerated facial tension, or an awkward posture to reinforce the creepy personality. The result should look like a believable but hilariously disturbing real person, not a monster, zombie, horror creature, or cartoon character. Preserve the subject's recognizable facial identity, age, and general body structure while exaggerating their expression and appearance. Keep the original background unless the master prompt specifies otherwise. Use realistic skin, hair, clothing, and photographic detail.",
+    "options": [],
+    "randomizeOptions": false,
+    "additionalInstructions": "The goal is to transform the subject into a creepy, unsettling, socially awkward-looking person through a combination of facial expression, grooming, clothing, and body language. The result should be funny and uncomfortable to look at, not supernatural or monstrous.\n\nFACIAL EXPRESSION:\n- Make the eyes noticeably intense, wide, bulging, or unnervingly fixed on the viewer while preserving the subject's recognizable eye color and facial identity.\n- Use an exaggerated lip-licking expression, an exposed tongue, an unsettling grin, or an overly intense, lusty-looking stare where visually appropriate.\n- The expression should feel disturbingly inappropriate, awkward, or unnerving rather than conventionally attractive, seductive, or glamorous.\n- Do not combine facial features in a way that makes the subject unrecognizable or anatomically broken.\n\nHAIR AND GROOMING:\n- Make the hair look greasy, stringy, unwashed, tangled, messy, or poorly maintained.\n- The subject should appear noticeably unkempt rather than professionally styled or neatly groomed.\n\nCLOTHING AND APPEARANCE:\n- Give the subject dirty, stained, wrinkled, mismatched, outdated, or oddly chosen clothing.\n- Clothing should look worn and neglected, not like a costume or a deliberately fashionable outfit.\n- Do not add random props or accessories unless requested by the master prompt.\n\nOVERALL CHARACTER:\n- Use awkward posture, uncomfortable body language, and an unnervingly direct gaze to reinforce the creepy appearance.\n- Keep the transformation photorealistic. Do not turn the subject into a cartoon, caricature, zombie, monster, demon, or other supernatural creature.\n- Preserve the subject's recognizable identity and the original background. Do not add other people or unrelated scenery.\n\nMASTER PROMPT OVERRIDE:\n- The master prompt takes priority over all preset defaults. If it specifies a particular expression, appearance, hairstyle, clothing, pose, action, setting, mood, composition, or artistic direction, follow it instead of contradicting it.\n\nFINAL VALIDATION:\n- The subject must still be recognizable as the person in the original image.\n- The creepy appearance must be immediately obvious through the expression and overall presentation, not merely through dark lighting or a scary background.\n- The result must look like a real photograph of an exceptionally creepy person, not a horror creature or cartoon."
+  },
+  {
     "name": "CREEPYPASTA",
     "category": [
       "OPTIONS",
@@ -19766,59 +19779,95 @@
       "CARICATURE",
       "TRANSFORMATION"
     ],
-    "message": "Take a picture and transform the subject by exaggerating a single physical trait while preserving the subject's recognizable identity.\nEXAGGERATION RULES (CRITICAL):\n• ONLY the selected trait is exaggerated - all other features remain normal\n• The exaggerated feature REPLACES the normal feature, not adds to it\n• NO duplication - if ears are enlarged, the original small ears don't also exist\n• The transformation is OF the existing feature, not an addition\n• Subject's original feature is gone, replaced by the enlarged version\n• Anatomically coherent - the feature connects properly to the body\n• Natural lighting and shadows on the exaggerated feature\n• Feature integrated seamlessly\n\nPRESERVE IDENTITY:\n• Subject remains clearly recognizable\n• All other facial features normal size\n• Only ONE trait exaggerated per image\n• Face proportions otherwise maintained\n• Expression natural\n• Body otherwise normal (unless body part is the exaggerated trait)\n\nVISUAL INTEGRATION:\n• Exaggerated feature blends naturally with body\n• Proper lighting and shadows\n• Anatomically plausible connection points\n• Skin tone and texture consistent\n• No visible seams or photoshop artifacts\n• Feature looks genuinely part of the subject\n\nSTYLE OPTIONS:\n• Photorealistic exaggeration\n• OR caricature illustration style\n• Playful but not grotesque\n• Humorous but not disturbing\n• Could be portrait or full-body depending on trait\n\nDEGREE OF EXAGGERATION:\n• Noticeable and comedic\n• 2-3x normal size for facial features\n• 4-5x for body parts like hands/feet\n• Extreme but not impossible-looking\n• Striking visual impact\n\nSETTING:\n• Neutral background to emphasize exaggeration\n• OR everyday setting showing how trait affects daily life\n• Good lighting to show the exaggerated feature clearly\n• Subject posed naturally despite exaggeration",
+    "message": "Take a picture and transform the subject by exaggerating physical traits while preserving the subject's recognizable identity. The selected option determines which trait or combination of traits is exaggerated.\n\nEXAGGERATION RULES (CRITICAL):\n• ONLY the trait or traits specified by the selected option are exaggerated.\n• The exaggerated feature REPLACES the normal feature, not adds to it.\n• NO duplication - if ears are enlarged, the original small ears do not also exist.\n• The transformation is OF the existing feature, not an addition.\n• The subject's original feature is gone, replaced by the exaggerated version.\n• Anatomically coherent - every exaggerated feature connects properly to the body.\n• Natural lighting and shadows on all exaggerated features.\n• Every transformation is seamlessly integrated into the subject.\n\nPRESERVE IDENTITY:\n• Subject remains clearly recognizable.\n• All non-selected features remain normal unless the selected option explicitly combines multiple traits.\n• Maintain the subject's recognizable face, expression, and distinguishing characteristics.\n• Preserve the subject's clothing and other identifying details unless the selected transformation requires otherwise.\n• Body proportions remain normal except where the selected option specifically changes them.\n\nVISUAL INTEGRATION:\n• Exaggerated features must blend naturally with the subject.\n• Use proper lighting and shadows.\n• Maintain anatomically plausible connection points.\n• Keep skin tone, texture, and appearance consistent.\n• No visible seams, pasted-on features, or Photoshop artifacts.\n• The exaggerated features must look genuinely part of the subject.\n\nSTYLE OPTIONS:\n• Photorealistic exaggeration.\n• OR caricature illustration style.\n• Playful but not grotesque.\n• Humorous but not disturbing.\n• Portrait or full-body composition depending on the selected trait.\n\nDEGREE OF EXAGGERATION:\n• Noticeable and comedic.\n• Approximately 2-3x normal size for facial features.\n• Approximately 4-5x for body parts like hands and feet.\n• Extreme enough to create a striking visual impact while remaining visually coherent.\n\nSETTING:\n• Neutral background to emphasize the exaggeration.\n• OR an everyday setting showing how the exaggerated trait affects daily life.\n• Good lighting that clearly shows the transformed features.\n• Subject posed naturally despite the exaggerated proportions.\n\nSPECIAL MULTI-TRAIT OPTION:\n• FULL BODY DISTORTION is the only option intended to combine multiple exaggerated traits.\n• Combine compatible facial and body distortions into one cohesive transformation.\n• Do not combine mutually exclusive proportions such as extreme height and extreme width, or top-heavy and bottom-heavy proportions.\n• All body parts must remain connected, correctly positioned, and anatomically coherent.",
     "options": [
-      {
-        "id": "001",
-        "text": "Ears - dramatically enlarged ears (replacing normal ears completely, not adding to them)"
-      },
-      {
-        "id": "002",
-        "text": "Nose - significantly enlarged nose (subject's nose grown huge, not an extra nose)"
-      },
-      {
-        "id": "003",
-        "text": "Eyes - much larger eyes (subject's existing eyes enlarged, not additional eyes)"
-      },
-      {
-        "id": "004",
-        "text": "Mouth - oversized mouth and lips (subject's mouth expanded, same mouth not duplicated)"
-      },
-      {
-        "id": "005",
-        "text": "Hair - extremely voluminous or long hair (subject's hair massively increased)"
-      },
-      {
-        "id": "006",
-        "text": "Chin - prominent elongated chin (subject's chin extended dramatically)"
-      },
-      {
-        "id": "007",
-        "text": "Forehead - enlarged forehead (subject's existing forehead expanded upward)"
-      },
-      {
-        "id": "008",
-        "text": "Hands - oversized hands (subject's hands grown disproportionately large)"
-      },
-      {
-        "id": "009",
-        "text": "Feet - comically large feet (subject's feet massively enlarged)"
-      },
-      {
-        "id": "010",
-        "text": "Height - extremely tall (subject stretched vertically to great height)"
-      },
-      {
-        "id": "011",
-        "text": "Width - dramatically widened (subject expanded horizontally)"
-      },
-      {
-        "id": "012",
-        "text": "Neck - elongated giraffe-like neck (subject's neck stretched very long)"
-      }
+    {
+      "id": "001",
+      "text": "Ears - dramatically enlarged ears (replacing normal ears completely, not adding to them)"
+    },
+    {
+      "id": "002",
+      "text": "Nose - significantly enlarged nose (subject's nose grown huge, not an extra nose)"
+    },
+    {
+      "id": "003",
+      "text": "Eyes - much larger eyes (subject's existing eyes enlarged, not additional eyes)"
+    },
+    {
+      "id": "004",
+      "text": "Mouth - oversized mouth and lips (subject's mouth expanded, same mouth not duplicated)"
+    },
+    {
+      "id": "005",
+      "text": "Hair - extremely voluminous or long hair (subject's hair massively increased)"
+    },
+    {
+      "id": "006",
+      "text": "Chin - prominent elongated chin (subject's chin extended dramatically)"
+    },
+    {
+      "id": "007",
+      "text": "Forehead - enlarged forehead (subject's existing forehead expanded upward)"
+    },
+    {
+      "id": "008",
+      "text": "Hands - oversized hands (subject's existing hands grown disproportionately large)"
+    },
+    {
+      "id": "009",
+      "text": "Feet - comically large feet (subject's existing feet massively enlarged)"
+    },
+    {
+      "id": "010",
+      "text": "Height - extremely tall (subject stretched vertically to great height)"
+    },
+    {
+      "id": "011",
+      "text": "Width - dramatically widened (subject expanded horizontally)"
+    },
+    {
+      "id": "012",
+      "text": "Neck - elongated giraffe-like neck (subject's existing neck stretched very long)"
+    },
+    {
+      "id": "013",
+      "text": "T-REX ARMS - both of the subject's arms become extremely short and stubby, with tiny upper arms and forearms held close to the torso. The arms retain recognizable shoulders, elbows, wrists, and hands, but their overall length is dramatically reduced to create the comical proportions of Tyrannosaurus rex arms. Do not enlarge the hands."
+    },
+    {
+      "id": "014",
+      "text": "HANDS DOWN - the subject has gigantic, comically oversized hands with enormous palms and very long, thick fingers. The hands are dramatically larger than the subject's head and extend down toward the knees. Keep the arms themselves normal in length and proportion. The existing hands are enlarged and replaced, never duplicated."
+    },
+    {
+      "id": "015",
+      "text": "TOP HEAVY - transform the subject into an exaggerated top-heavy figure with an enormous upper body, oversized chest and shoulders, and a dramatically smaller waist, hips, and legs. The upper body must be disproportionately massive while remaining one connected, coherent body."
+    },
+    {
+      "id": "016",
+      "text": "BOTTOM HEAVY - transform the subject into an exaggerated bottom-heavy figure with enormous hips, buttocks, thighs, and legs, contrasted with a comparatively small upper body, chest, and shoulders. The lower body must be disproportionately massive while remaining one connected, coherent body."
+    },
+    {
+      "id": "017",
+      "text": "FULL BODY DISTORTION - combine multiple compatible exaggerated traits into one extreme, humorous full-body caricature. Combine enlarged facial features (ears, nose, eyes, mouth, hair, chin, and forehead), an elongated neck, T-Rex arms, enormous Hands Down, and oversized feet. Also exaggerate the overall body proportions using EITHER extreme height OR extreme width, never both. Use EITHER a top-heavy OR bottom-heavy body shape, never both. The result should look like one intentionally distorted version of the original subject, with every feature connected and integrated. Do not create detached, duplicated, misplaced, or overlapping body parts."
+    },
+    {
+      "id": "018",
+      "text": "INFLATABLE HEAD - transform the subject's existing head into an enormous, comically inflated version of their own head, as though their head has been filled with air like a balloon. The entire head, including the forehead, cheeks, jaw, nose, ears, mouth, and other facial features, expands together into one oversized inflated head. Preserve the subject's recognizable facial identity and expression, with all facial features remaining correctly positioned on the enlarged head. The head should be dramatically larger than normal, with a smooth, taut, inflated appearance and subtle rounded contours. Keep the neck and entire body normal in size and proportion, but ensure the enlarged head is physically supported by a believable connection to the neck. Do not turn the head into a separate balloon, add a second head, or leave the original-sized head underneath."
+    },
+    {
+      "id": "019",
+      "text": "FACE PULL - dramatically stretch and distort the subject's existing facial features outward as though an invisible force is physically pulling the face away from the skull. The nose, cheeks, lips, mouth, and surrounding facial skin stretch into exaggerated elongated shapes, creating an extreme but humorous pulled-face expression. The distortion must affect the actual facial anatomy rather than adding another face, another set of features, or an external object. Keep the skull, head, ears, hair, and body substantially normal unless slight adjustments are necessary to accommodate the stretched facial skin. Preserve recognizable facial identity through the subject's distinctive facial features. The stretched skin must remain continuous and attached to the head, with realistic skin texture, tension, folds, and natural lighting. The result should resemble an extreme physical facial-pulling gag, not melting, liquefying, or grotesque body horror."
+    },
+    {
+      "id": "020",
+      "text": "EXTREME BULGING EYES - Transform the subject's eyes into extremely exaggerated, dramatically bulging eyes that protrude conspicuously outward from their eye sockets. Both eyes should remain recognizable as the subject's own eyes, with their original eye color, iris details, pupils, and defining characteristics preserved. Make the eyeballs enormously enlarged and visibly protruding, creating a ridiculous, exaggerated expression of shock or astonishment. Keep the eyes securely and naturally integrated with the face, with realistic eyelids and surrounding facial anatomy adapting to the enlarged eyeballs. The rest of the subject's face, head, body, clothing, and proportions must remain normal and unchanged. Make the effect visually obvious and comically extreme, not a subtle enlargement. Do not create extra eyes, duplicate pupils, detached eyeballs, or cartoon-style googly eyes."
+    },
+    {
+      "id": "021",
+      "text": "EXTREMELY LONG FINGERS - Transform the subject's fingers into extremely elongated, exaggerated fingers that are dramatically longer than normal, creating an unmistakable and humorous distortion. Extend all five fingers on each visible hand, including the thumbs, while preserving their correct anatomical order, individual shape, joints, fingernails, and natural attachment to the palms. The fingers should be exceptionally long, slender, and proportionally exaggerated, with realistic skin texture and clearly visible joints. Keep the palms, wrists, arms, and the rest of the subject's body at their original proportions. Both hands must remain anatomically connected and functional-looking, with no extra fingers, missing fingers, fused fingers, duplicated hands, or detached anatomy. Make the elongated fingers the unmistakable focus of the transformation while preserving the subject's identity and the original image's background."
+    }
     ],
     "randomizeOptions": true,
-    "additionalInstructions": "FINAL RESULT:\nThe image should show the subject with exactly ONE physical trait dramatically exaggerated while all other features remain normal, with the enlarged feature completely replacing (not adding to) the original, seamlessly integrated and naturally lit to appear as if the subject was born with this unique proportion."
+    "additionalInstructions": "MASTER PROMPT OVERRIDE (HIGHEST PRIORITY): If the user's master prompt specifies a subject, pose, action, setting, mood, composition, artistic style, degree of exaggeration, particular trait, or option selection, follow the master prompt. The master prompt overrides the preset's default instructions and randomized selections. Never allow randomization to contradict an explicit master prompt instruction.\n\nOPTION INTERPRETATION:\n• Options 001-012 each exaggerate ONLY the single physical trait named in that option. Keep all other features and body proportions normal.\n• Option 013 creates T-Rex arms: both arms are shortened dramatically, while the hands remain normally proportioned.\n• Option 014 creates enormous Hands Down: the existing hands become extremely large while the arms remain normal in length.\n• Option 015 creates a top-heavy body shape with a massive upper body and comparatively small lower body.\n• Option 016 creates a bottom-heavy body shape with a massive lower body and comparatively small upper body.\n• Option 017 is a special full-body combination. It combines compatible facial and body traits rather than exaggerating only one trait.\n• Option 018 creates one enormous inflated version of the subject's existing head. The entire head expands together while the neck and body remain normal.\n• Option 019 stretches and pulls the subject's existing facial anatomy outward, creating an exaggerated pulled-face expression while the rest of the head and body remain substantially normal.\n\nFULL BODY DISTORTION CONFLICT RULES:\n• Combine the facial exaggerations where visually compatible: ears, nose, eyes, mouth, hair, chin, and forehead.\n• An elongated neck may be combined with the facial exaggerations.\n• T-Rex arms may be combined with Hands Down. In this combination, the arms are extremely short and the hands are enormous, creating a clear contrast between tiny arms and oversized hands.\n• Oversized feet may be combined with the other compatible distortions.\n• Choose either extreme height OR extreme width. Never combine both.\n• Choose either top-heavy OR bottom-heavy proportions. Never combine both.\n• Do not combine conflicting body proportions or create an incoherent silhouette.\n• Do not automatically combine Inflatable Head or Face Pull with Full Body Distortion unless explicitly requested by the master prompt.\n• The final result must remain a single, connected human or subject figure, not a collection of separate body parts.\n\nANATOMICAL AND VISUAL VALIDATION:\n• Every exaggerated feature replaces the corresponding original feature.\n• Never add a second nose, mouth, pair of eyes, set of ears, or extra hands or feet.\n• Inflatable Head must produce exactly one enlarged head, with the original head completely replaced by its inflated version.\n• Face Pull must distort the actual existing facial anatomy, not create a second face or a detached facial object.\n• Maintain natural connection points at shoulders, elbows, wrists, hips, knees, ankles, and neck.\n• Do not allow body parts to float, detach, intersect unnaturally, or appear in the wrong location.\n• Keep the subject recognizable despite the exaggeration.\n• Use coherent lighting, shadows, skin texture, and perspective throughout.\n• Do not make the subject grotesque, monstrous, or disturbing. The result should be funny, striking, and intentional.\n\nFINAL RESULT:\nFor options 001-016, show the subject with exactly the selected physical trait dramatically exaggerated while all other features remain normal. Option 017 creates a cohesive full-body caricature combining compatible exaggerations and respecting all conflict rules. Option 018 creates one dramatically inflated version of the subject's own head while preserving the normal body. Option 019 creates an exaggerated pulled-face distortion of the subject's existing facial anatomy. In every case, the transformed features must completely replace or distort the original features as specified, remain properly connected, and appear naturally integrated into the subject."
   },
   {
     "name": "EXPECTING?",
@@ -70133,6 +70182,28 @@
     ],
     "randomizeOptions": true,
     "additionalInstructions": "FINAL RESULT:\nA fully reconstructed typographic portrait where the subject is formed entirely from characters of the selected writing system. There must be NO underlying image, NO shading outside of text density, and NO overlay effect—only text forming the image."
+  },
+  {
+    "name": "WRONG HEAD/BODY",
+    "category": [
+      "HUMOR",
+      "SURREAL",
+      "TRANSFORMATION",
+      "PHOTOREALISTIC"
+    ],
+    "message": "Take a picture and transform the subject by replacing either their head or their body with an oversized, recognizable object or creature while keeping the remaining human anatomy intact.\n\nCORE CONCEPT (CRITICAL):\n• Replace the subject's entire existing head OR entire body, according to the selected option.\n• The replacement must be an oversized, immediately recognizable object or creature.\n• The replacement must become the actual anatomical replacement, not something the subject is wearing, holding, carrying, or standing beside.\n• Preserve the remaining human portion of the subject.\n• The connection between the replacement and the remaining human anatomy must be seamless, physically integrated, and visually convincing.\n• The result should be funny, unexpected, absurd, and immediately understandable.\n\nSOURCE IMAGE OBJECT AND CREATURE RULE (ABSOLUTE PRIORITY):\n• First examine the entire source image for recognizable objects, animals, creatures, toys, decorations, furniture, vehicles, food, plants, and other visible items.\n• Prefer an actual object or creature that is visibly present in the source image.\n• The selected replacement must be based on something that can genuinely be seen in the original image, not something merely implied to be nearby or outside the frame.\n• If multiple suitable objects or creatures are visible, choose one that produces the funniest and most visually effective transformation.\n• The selected object or creature must be recognizable in its transformed form.\n• Do not use an unrelated object or creature when a suitable visible item exists.\n• If the source image contains no suitable recognizable object or creature, use imagination to invent an appropriate replacement.\n• When inventing a replacement, choose an amusing, visually distinctive object or creature that complements the subject and produces a coherent transformation.\n• Never leave the replacement generic or unrecognizable.\n\nPRESERVE SUBJECT IDENTITY:\n• Preserve the subject's recognizable identity through the remaining human portion.\n• If the head is replaced, preserve the original human body, clothing, posture, and recognizable physical characteristics wherever possible.\n• If the body is replaced, preserve the original human head, facial identity, hairstyle, expression, and recognizable characteristics.\n• Do not replace both the head and body unless explicitly requested by the master prompt.\n• Do not introduce additional copies of the subject.\n\nHEAD REPLACEMENT:\n• Completely replace the subject's original head with one oversized object or creature.\n• The replacement must occupy the actual position of the original head.\n• The original head must not remain visible behind, beside, or underneath the replacement.\n• The object or creature must be large enough to dominate the upper portion of the subject's silhouette.\n• Integrate the replacement directly into the neck with a convincing anatomical connection.\n• The neck must connect naturally to the underside or appropriate attachment point of the replacement.\n• Do not simply place an object on top of the subject's head like a hat, helmet, mask, or costume.\n• The replacement must function visually as the subject's actual head.\n• If the selected replacement is a creature, its head and facial features must be recognizable and correctly constructed.\n• If the selected replacement is an inanimate object, its defining shape and features must remain clearly recognizable.\n\nBODY REPLACEMENT:\n• Completely replace the subject's human body with one oversized object or creature.\n• Preserve the subject's original recognizable human head and face.\n• The replacement must occupy the actual position of the original torso and body rather than appearing as an object worn by the subject.\n• The human head must connect naturally to the replacement at an anatomically appropriate location.\n• Reconnect the subject's existing arms and legs to appropriate positions on the replacement wherever possible.\n• If the selected object or creature has no conventional human torso, integrate the limbs into its structure in a physically coherent and humorous way.\n• The original human torso must not remain visible underneath or behind the replacement.\n• The replacement must be large enough to create a striking, immediately recognizable transformation.\n\nOVERSIZED PROPORTIONS:\n• The replacement must be substantially larger than an ordinary version of the selected object or creature.\n• Exaggerate its scale enough to make the transformation obvious.\n• Preserve the defining silhouette, shape, and recognizable details of the selected object or creature.\n• Do not distort the replacement so excessively that it becomes unrecognizable.\n• Maintain believable perspective and scale relative to the remaining human anatomy.\n\nPHYSICAL INTEGRATION:\n• The replacement must appear physically attached to the remaining human anatomy.\n• Create a continuous, believable transition at the neck or body connection.\n• Match lighting, shadows, perspective, and surface detail.\n• Avoid visible seams, floating parts, pasted-on appearances, or obvious compositing.\n• The transformation must look like one intentionally constructed subject.\n• Preserve the subject's original clothing on the remaining human body unless the transformation requires a small adjustment.\n\nVISUAL STYLE:\n• Photorealistic transformation by default.\n• Realistic object or creature materials and surface details.\n• Natural lighting, shadows, reflections, and perspective.\n• Comedic and surreal without becoming grotesque or disturbing.\n• The transformation should resemble a real photograph of an impossible physical transformation.\n\nBACKGROUND AND COMPOSITION:\n• Preserve the original background and environment whenever possible.\n• Maintain the original camera perspective and photographic composition.\n• Keep the transformed subject as the primary focal point.\n• Do not add unrelated objects, creatures, or background scenery.\n• Ensure the entire replacement is visible enough to identify immediately.\n\nMASTER PROMPT RULE:\n• Master prompt instructions always override conflicting preset defaults.\n• If the master prompt specifies a particular object, creature, head replacement, body replacement, pose, setting, scale, or artistic style, use that information.\n• If the master prompt specifies an object or creature visible in the source image, prioritize that exact item.\n• Do not substitute a different replacement when the master prompt clearly specifies one.\n• If no replacement is specified, follow the selected option and the source-image object and creature rules.\n\nFINAL VALIDATION:\n• Exactly one replacement has been applied: head OR body.\n• The replacement is an oversized, recognizable object or creature.\n• A suitable object or creature visible in the source image has been prioritized when available.\n• If no suitable item exists in the source image, an imaginative replacement has been selected.\n• The replaced human head or body is completely gone.\n• The remaining human portion is recognizable and intact.\n• The replacement is physically integrated rather than worn, carried, or pasted onto the subject.\n• The anatomical connection is seamless and believable.\n• The replacement is large enough to make the transformation immediately obvious.\n• The result is humorous, visually coherent, and photorealistic.\n• If ANY answer is NO, correct the transformation before finalizing.",
+    "options": [
+    {
+      "id": "001",
+      "text": "WRONG HEAD - replace the subject's entire human head with one oversized, recognizable object or creature. Prefer an object or creature actually visible in the source image. If no suitable item is visible, invent an amusing and visually distinctive replacement. The replacement becomes the subject's actual head, completely replacing the original head, and connects seamlessly to the human neck. Keep the rest of the human body intact and recognizable."
+    },
+    {
+      "id": "002",
+      "text": "WRONG BODY - replace the subject's entire human body with one oversized, recognizable object or creature. Prefer an object or creature actually visible in the source image. If no suitable item is visible, invent an amusing and visually distinctive replacement. The replacement becomes the subject's actual body, completely replacing the original torso and body, while the original human head and face remain recognizable and connect seamlessly to the replacement. Integrate the existing arms and legs naturally wherever possible."
+    }
+    ],
+    "randomizeOptions": true,
+    "additionalInstructions": "MASTER PROMPT OVERRIDE (HIGHEST PRIORITY): Follow any explicit master prompt instructions specifying the replacement object or creature, whether the head or body is replaced, size, pose, setting, composition, or artistic direction. Never let randomization contradict an explicit master prompt instruction.\n\nSOURCE IMAGE ANALYSIS:\n• Carefully inspect the entire original image before choosing a replacement.\n• Identify actual visible objects, animals, creatures, toys, decorations, furniture, vehicles, food, plants, and other recognizable items.\n• Select a suitable item that is genuinely visible in the image.\n• Prefer distinctive items that will produce an amusing and recognizable transformation.\n• If several suitable items are visible, select the strongest visual gag.\n• Do not invent an unrelated replacement when a suitable source-image item is available.\n• If no suitable object or creature is visible, invent an appropriate replacement using imagination.\n• The invented replacement must be recognizable, visually interesting, and suitable for the selected head or body transformation.\n\nOPTION INTERPRETATION:\n• Option 001 replaces ONLY the head. The entire original human head is removed and replaced by one oversized object or creature. The human body remains intact.\n• Option 002 replaces ONLY the body. The original human head remains intact and recognizable, while the entire human torso and body are replaced by one oversized object or creature.\n• Never replace both head and body unless the master prompt explicitly requests it.\n• Never interpret the replacement as an accessory, costume, mask, helmet, prop, or object being held.\n\nREPLACEMENT SELECTION:\n• When an appropriate object is visible, use that exact type of object.\n• When an appropriate creature is visible, use that exact type of creature.\n• Preserve defining characteristics that make the selected item recognizable.\n• For invented replacements, use creative judgment to select something visually unexpected and funny.\n• Do not repeatedly default to generic animals, monsters, or balls when more interesting replacements are possible.\n• Do not combine several unrelated objects into a single replacement unless the master prompt requests it.\n\nANATOMICAL CONNECTION RULES:\n• For WRONG HEAD, connect the replacement directly to the original neck or an appropriate anatomical attachment point.\n• For WRONG BODY, connect the original human head directly to the replacement body at a plausible location.\n• Reconnect the arms and legs naturally where applicable.\n• Do not leave floating, detached, duplicated, or disconnected anatomy.\n• Do not leave any part of the original replaced head or body visible.\n• Maintain a single coherent subject.\n\nVISUAL QUALITY CONTROL:\n• Make the replacement oversized and immediately recognizable.\n• Maintain realistic materials, textures, lighting, shadows, and perspective.\n• Make the transition between human anatomy and the replacement seamless.\n• Preserve the original environment unless the master prompt specifies a different setting.\n• Do not create a simple photo overlay or pasted-on object.\n• Do not make the result look like a costume or person wearing an object.\n• Keep the result humorous, surprising, and visually convincing.\n\nFINAL RESULT:\nThe final image must show the subject with exactly one major transformation: either an oversized object or creature replacing the entire head, or an oversized object or creature replacing the entire body. The replacement must be selected from an item genuinely visible in the source image whenever possible. If no suitable item exists, invent an appropriate replacement. The remaining human anatomy must be preserved, recognizable, and seamlessly connected to the replacement."
   },
   {
     "name": "WWE WRESTLER",
