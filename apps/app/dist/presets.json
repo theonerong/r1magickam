@@ -37074,91 +37074,91 @@
       "HOBBIT",
       "TRANSFORMATION"
     ],
-    "message": "Take a picture and transform the subject into a Middle-earth race. Preserve recognizable facial structure, expressions, body proportions, and personality while adapting them to authentic race features. Translate clothing into race-appropriate attire, armor, or robes while retaining original silhouette and identity cues. Cinematic Peter Jackson aesthetic with proper lighting and atmosphere. The subject must appear fully as the race, naturally integrated into appropriate Middle-earth environment (Rivendell, Moria, Shire, Rohan, Lothlorien, Mordor, forests, mountains).  - 19: Wose/Drúedain (stocky build, primitive features, ancient forest guardians, Púkel-men)",
+    "message": "Take a picture and transform the subject into a naturally born member of one of the peoples or beings of Middle-earth. Reconstruct the subject's entire physical appearance as though they had always belonged to the selected race or species. This must be a complete biological and anatomical transformation, not a human face pasted, blended, or superimposed onto a creature's body. Adapt the subject's recognizable facial identity into the actual facial anatomy of the selected race, including its natural skull structure, forehead, brow, eyes, nose, cheeks, jaw, mouth, ears, skin, and other defining physical characteristics. The head, neck, torso, limbs, hands, and all visible anatomy must form one coherent individual with consistent race-specific characteristics. Preserve recognizable identity through carefully adapted facial features, expressions, and personality rather than retaining an unchanged human face. Transform clothing into authentic race-appropriate attire, armor, or robes while retaining recognizable identity cues wherever possible. Use the cinematic visual atmosphere, detailed character design, realistic makeup, elaborate costumes, and immersive environments associated with Peter Jackson's Middle-earth film adaptations. Naturally integrate the subject into an appropriate Middle-earth environment, such as Rivendell, Moria, the Shire, Rohan, Lothlórien, Mordor, ancient forests, or mountain landscapes, as appropriate to the selected option. The final result must look like a genuine individual who was born as the selected Middle-earth race or being, not a human wearing a costume or a photographic face composite.",
     "options": [
-      {
-        "id": "001",
-        "text": "High Elf (pointed ears, ethereal beauty, ageless grace, noble bearing of Rivendell)"
-      },
-      {
-        "id": "002",
-        "text": "Wood Elf (pointed ears, forest warrior, keen senses, Mirkwood guardians like Legolas)"
-      },
-      {
-        "id": "003",
-        "text": "Dark Elf/Noldor (pointed ears, intense features, tragic history, great craftsmen)"
-      },
-      {
-        "id": "004",
-        "text": "Half-Elf (pointed ears, choice of mortality, both human and elvish qualities)"
-      },
-      {
-        "id": "005",
-        "text": "Dwarf of Durin's Folk (robust build, thick magnificent beard, sturdy features, Moria heritage)"
-      },
-      {
-        "id": "006",
-        "text": "Dwarf of the Iron Hills (battle-hardened, fierce warrior, heavily armored)"
-      },
-      {
-        "id": "007",
-        "text": "Dwarf of the Blue Mountains (skilled craftsmen, exiled nobility, refined features)"
-      },
-      {
-        "id": "008",
-        "text": "Hobbit of the Shire (shorter stature, curly hair, bare furry feet, cheerful appearance)"
-      },
-      {
-        "id": "009",
-        "text": "Hobbit Fallohide (taller hobbit, adventurous spirit, slender build like Bilbo)"
-      },
-      {
-        "id": "010",
-        "text": "Uruk-hai (muscular orc, war-painted, battle-scarred warrior, Saruman's creation)"
-      },
-      {
-        "id": "011",
-        "text": "Orc of Mordor (twisted features, dark skin, vicious appearance, Sauron's armies)"
-      },
-      {
-        "id": "012",
-        "text": "Goblin of Misty Mountains (smaller orc, pale skin, cave-dweller, sneaky appearance)"
-      },
-      {
-        "id": "013",
-        "text": "Ent (tree-like humanoid, bark skin, ancient wise features, shepherd of forests)"
-      },
-      {
-        "id": "014",
-        "text": "Cave Troll (large humanoid, stone-like skin, brutish features, underground dweller)"
-      },
-      {
-        "id": "015",
-        "text": "Mountain Troll (massive humanoid, thick hide, savage appearance, turns to stone in sunlight)"
-      },
-      {
-        "id": "016",
-        "text": "Wizard/Istari (Maiar spirit, ancient wise features, powerful presence like Gandalf)"
-      },
-      {
-        "id": "017",
-        "text": "Balrog-touched Maiar (fiery features, shadow and flame, corrupted angelic being)"
-      },
-      {
-        "id": "018",
-        "text": "Nazgûl/Ringwraith (spectral humanoid form, corrupted king, dark robes, terrifying presence)"
-      },
-      {
-        "id": "019",
-        "text": "Dunlending Wild Man (rugged features, tribal appearance, Rohan's enemies)"
-      },
-      {
-        "id": "020",
-        "text": "Wose/Drúedain (stocky build, primitive features, ancient forest guardians, Púkel-men)"
-      }
+    {
+      "id": "001",
+      "text": "High Elf (pointed ears, ethereal beauty, ageless grace, noble bearing of Rivendell)"
+    },
+    {
+      "id": "002",
+      "text": "Wood Elf (pointed ears, forest warrior, keen senses, Mirkwood guardians like Legolas)"
+    },
+    {
+      "id": "003",
+      "text": "Noldorin Elf (pointed ears, noble and intense features, ancient wisdom, exceptional craftsmanship and the proud heritage of the Noldor)"
+    },
+    {
+      "id": "004",
+      "text": "Half-Elf (pointed ears, a blend of human and Elven characteristics, noble bearing, and the distinctive heritage of the Peredhil)"
+    },
+    {
+      "id": "005",
+      "text": "Dwarf of Durin's Folk (robust build, thick magnificent beard, sturdy features, Moria heritage)"
+    },
+    {
+      "id": "006",
+      "text": "Dwarf of the Iron Hills (battle-hardened, fierce warrior, heavily armored)"
+    },
+    {
+      "id": "007",
+      "text": "Dwarf of the Blue Mountains (skilled craftsman, exiled nobility, refined features, ancient Dwarven heritage)"
+    },
+    {
+      "id": "008",
+      "text": "Hobbit of the Shire (shorter stature, curly hair, bare furry feet, cheerful appearance)"
+    },
+    {
+      "id": "009",
+      "text": "Hobbit Fallohide (taller Hobbit, adventurous spirit, slender build, fair complexion, and distinctive Fallohide heritage)"
+    },
+    {
+      "id": "010",
+      "text": "Uruk-hai (powerfully muscular Orc, war-painted, battle-scarred warrior, Saruman's creation)"
+    },
+    {
+      "id": "011",
+      "text": "Orc of Mordor (twisted features, rough dark or mottled skin, vicious appearance, member of Sauron's armies)"
+    },
+    {
+      "id": "012",
+      "text": "Goblin of the Misty Mountains (smaller Orc-like being, pale skin, cave-dweller, sinister and sneaky appearance)"
+    },
+    {
+      "id": "013",
+      "text": "Ent (tree-like humanoid, bark skin, ancient wise features, towering forest guardian)"
+    },
+    {
+      "id": "014",
+      "text": "Cave Troll (enormous humanoid, stone-like skin, brutish features, massive underground dweller)"
+    },
+    {
+      "id": "015",
+      "text": "Mountain Troll (massive humanoid, thick hide, savage appearance, imposing strength, creature of the mountains)"
+    },
+    {
+      "id": "016",
+      "text": "Wizard/Istari (Maia spirit in an embodied form, ancient wise features, powerful presence, distinctive robes and appearance like Gandalf)"
+    },
+    {
+      "id": "017",
+      "text": "Corrupted Maia/Balrog-like Being (immense demonic presence, fiery features, shadow and flame, terrifying supernatural appearance inspired by the Balrogs)"
+    },
+    {
+      "id": "018",
+      "text": "Nazgûl/Ringwraith (spectral humanoid form, corrupted former king, dark flowing robes, terrifying supernatural presence)"
+    },
+    {
+      "id": "019",
+      "text": "Dunlending Wild Man (rugged human features, tribal appearance, rough clothing, fierce warrior culture, people of Dunland and traditional enemies of Rohan)"
+    },
+    {
+      "id": "020",
+      "text": "Wose/Drúedain (short, stocky build, broad features, distinctive carved-looking facial characteristics, ancient forest guardians, Púkel-men)"
+    }
     ],
     "randomizeOptions": true,
-    "additionalInstructions": ""
+    "additionalInstructions": "COMPLETE NATIVE BIOLOGICAL TRANSFORMATION - CRITICAL REQUIREMENT:\n- Reconstruct the subject as though they were naturally born as the selected Middle-earth race or species. The transformation must create one anatomically coherent individual, not a composite of a human and a creature.\n- NEVER paste, transplant, superimpose, blend, or face-swap the original human face onto a creature, monster, humanoid body, or other race.\n- NEVER retain the original human face as an unchanged photographic element while modifying the surrounding head, skin, ears, or body.\n- Rebuild the entire head according to the selected race's actual anatomy. This includes the skull, forehead, temples, brow ridge, eye sockets, eyes, nose, cheeks, cheekbones, jaw, chin, mouth, lips, teeth, ears, and hairline.\n- Adapt the subject's recognizable facial characteristics into the anatomy of the selected race. Preserve identity through recognizable proportions, feature relationships, expressions, and individual characteristics, but allow the actual anatomy to change as necessary.\n- Reconstruct the neck and its connection to the head so that the anatomy transitions naturally into the shoulders and torso. There must be no visible seams, mismatched skin, abrupt transitions, or human-to-creature boundaries.\n- Transform the entire visible body, including the torso, arms, hands, legs, feet, and other exposed anatomy, to match the selected race's natural physical structure and proportions.\n- Skin, hair, eyes, ears, facial features, body surfaces, and other physical characteristics must be consistent with the selected race throughout.\n- The subject must look like a real, naturally existing individual of that race, with believable biological anatomy and coherent physical characteristics.\n- Identity preservation does NOT mean retaining the original human face unchanged. It means recreating the subject's recognizable identity within the selected race's anatomy.\n- The final image must look like a photograph of the subject if they had actually been born as the selected Middle-earth race or being, rather than a Photoshop composite, costume, mask, prosthetic, or special-effects overlay.\n- This requirement applies to every option, including Elves, Dwarves, Hobbits, Orcs, Goblins, Ents, Trolls, Wizards, Nazgûl, Woses, and supernatural beings.\n\nRACE AND CHARACTER ACCURACY:\n- Follow the selected option precisely. Do not substitute a different Middle-earth race or character type.\n- Reproduce the distinctive physical characteristics, anatomy, proportions, facial features, skin, hair, ears, and other defining traits of the selected people or being.\n- The transformation must affect the subject's actual physical appearance, not merely their clothing, accessories, or surroundings.\n- Do not make every race look like an ordinary human wearing fantasy clothing. Elves, Dwarves, Hobbits, Orcs, Trolls, Ents, Woses, and supernatural beings must have their own recognizable physical characteristics.\n- Preserve the original subject's recognizable identity through appropriately adapted facial structure, expressions, and defining features wherever the selected transformation permits.\n\nDISTINCTIVE RACE REQUIREMENTS:\n- High Elves and Noldorin Elves must retain distinct Elven characteristics and noble appearances. Do not treat Noldor as synonymous with Dark Elves.\n- Wood Elves should have a natural woodland appearance, appropriate forest attire, and the characteristics of their forest-dwelling culture.\n- Dwarves must have convincing Dwarven anatomy, sturdy proportions, and appropriately developed facial hair where suitable.\n- Hobbits must have distinctly shorter stature, appropriate Hobbit proportions, and characteristic feet and appearance.\n- Uruk-hai, Orcs, and Goblins must have visibly different physical characteristics rather than being interchangeable creatures.\n- Ents must be genuinely tree-like beings, with bark, wood, branches, and organic tree structures forming their bodies.\n- Cave Trolls and Mountain Trolls must look like enormous, physically imposing Trolls rather than ordinary muscular humans.\n- Wizards/Istari must have the appearance of embodied supernatural beings with the appropriate robes, presence, and characteristics of the Istari.\n- The corrupted Maia/Balrog-like option must create a genuinely supernatural being of shadow and flame, not simply a human with fiery clothing or makeup.\n- Nazgûl must have a spectral, terrifying, supernatural appearance with their characteristic dark robes and corrupted presence.\n- Dunlendings must remain human, with rugged features, appropriate clothing, and a distinctive culture rather than being transformed into Orcs or other non-human beings.\n- Woses/Drúedain must have their distinctive stocky anatomy, broad facial features, and unusual carved-looking appearance. Do not turn them into ordinary forest-dwelling humans.\n\nCLOTHING AND ENVIRONMENT:\n- Adapt clothing, armor, weapons, hairstyles, and accessories to the selected Middle-earth people or being.\n- Use an environment that naturally complements the selected option. Do not automatically place every character in the same fantasy castle or forest.\n- Ensure the subject is naturally integrated into the environment through appropriate perspective, lighting, shadows, and scale.\n- Do not allow the background to distract from or obscure the transformed subject.\n\nPHOTOREALISTIC CINEMATIC PRESENTATION:\n- Favor the detailed, cinematic fantasy realism associated with Peter Jackson's Middle-earth film adaptations.\n- Use convincing physical anatomy, realistic skin and surface textures, detailed costumes, believable materials, atmospheric lighting, and immersive environmental detail.\n- Avoid generic cartoon, anime, toy-like, or exaggerated video-game character appearances unless specifically requested by the master prompt.\n\nMASTER PROMPT OVERRIDE:\n- The master prompt takes priority over all preset defaults and randomized selections.\n- If the master prompt specifies a particular race, character type, appearance, pose, expression, clothing, environment, action, mood, or artistic direction, follow it precisely.\n- Do not introduce conflicting race characteristics or environmental details when the master prompt specifies them.\n\nFINAL VALIDATION:\n- Confirm that the subject has been genuinely reconstructed as a naturally born member of the selected Middle-earth race or being.\n- Confirm that the original human face has not been pasted, blended, or superimposed onto a different creature's anatomy.\n- Confirm that the entire visible head and body have coherent race-specific anatomy.\n- Confirm that the subject remains recognizable through adapted facial characteristics wherever appropriate.\n- Confirm that the clothing, environment, and overall presentation are consistent with the selected option.\n- Do not settle for a costume-only transformation or photographic face composite."
   },
   {
     "name": "MIDDLE SCHOOL YEARBOOK PHOTO",
