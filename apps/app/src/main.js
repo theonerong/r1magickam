@@ -9953,6 +9953,7 @@ const TOUR_STEPS = [
   { section: 'Uploading Images', title: '📥 Importing External Images', body: 'In the gallery, you may also bring any image from the web into the gallery using a QR code. Upload the image to catbox.moe, copy the direct link, and generate a QR code at qr-code-generator.com.' },
   { section: 'Uploading Images', title: '📷 Scanning the QR Code', body: 'In the gallery, press Import then Scan QR Code. Point your R1 camera at the QR code and wait. The image will be automatically saved to your gallery.' },
   { section: 'Uploading Images', title: '⚠️ Verify Your Link First ⚠️', body: 'Before making the QR code, paste the link into a browser. If it shows only the image with nothing around it, it will work. If it shows a blank page or a webpage with the image embedded, it will not work.' },
+  { section: 'Uploading Images', title: '📥 Importing Several Photos', body: 'One QR code can hold several image links. Put each direct link on its own line in the QR code generator, using the Text type. Scan it once and every photo is saved to your gallery. Keep it to about 10 links per QR code so the R1 camera can read it.' },
   { section: 'Gallery', title: '☑️ Batch Operations', body: 'Tap the Select button to enter batch mode. Select multiple images, then apply one preset to all of them, export them, or delete them in bulk. If only two are selected, you may also combine them. Always tap DONE when finished.' },
   { section: 'Gallery', title: '📁+ New Folder', body: 'Create a new folder to organize your saved images. Name the folder and save. Long press edits name. Images may be moved by selecting image(s) then long pressing the last image.' },
   { section: 'Gallery', title: '🖼️🖼️ Combine Images', body: 'Tap the Select button to enter batch mode. Select two images, then click Combine to create one image. You can apply presets to create combined subjects into one final image using existing presets.' }, 
@@ -20619,7 +20620,7 @@ async function batchExportImages() {
 
   try {
     for (const img of photos) {
-      showGalleryStatusMessage(`Uploading ${uploaded + 1} of ${photos.length}...`, 'info', 15000);
+      showGalleryStatusMessage(`Uploading ${uploaded + 1} of ${photos.length}...`, 'info', 60000);
 
       // Turn the saved photo into a file
       const parts = img.imageBase64.split(',');
@@ -21155,17 +21156,17 @@ function showGalleryStatusMessage(message, type = 'info', duration = 3000) {
   
   statusElement.style.display = 'block';
   
-  // Auto-hide after duration
-  setTimeout(() => {
-    statusElement.style.display = 'none';
-  }, duration);
-}
-
-function startQRDetection() {
-  if (qrDetectionActive) return;
+  // Cancel the hide timer from any earlier message, so a new message
+  // stays steady on screen instead of blinking off and back on
+  if (window._galleryStatusHideTimer) {
+    clearTimeout(window._galleryStatusHideTimer);
+  }
   
-  qrDetectionActive = true;
-  qrDetectionInterval = setInterval(detectQRCode, QR_DETECTION_INTERVAL);
+  // Auto-hide after duration
+  window._galleryStatusHideTimer = setTimeout(() => {
+    statusElement.style.display = 'none';
+    window._galleryStatusHideTimer = null;
+  }, duration);
 }
 
 // Stop QR code detection
@@ -21335,7 +21336,8 @@ async function blobLooksLikeImage(blob) {
   } catch (e) { return false; }
 }
 
-// Import image from QR code
+// Import image(s) from QR code.
+// The QR code may hold ONE image link, or SEVERAL links (one per line).
 async function importFromQRCode() {
   if (!lastDetectedQR) {
     closeQRScannerModal();
@@ -21343,121 +21345,141 @@ async function importFromQRCode() {
     return;
   }
 
-  try {
-    updateQRScannerStatus('Downloading image...', '');
+  // Pull every web link out of the scanned text (duplicates removed)
+  const imageUrls = [...new Set(lastDetectedQR.match(/https?:\/\/[^\s,;"'<>]+/g) || [])];
+  lastDetectedQR = null;
 
-    const imageUrl = lastDetectedQR.trim();
+  if (imageUrls.length === 0) {
+    closeQRScannerModal();
+    showGalleryStatusMessage('Invalid QR code - must be a valid URL', 'error', 4000);
+    return;
+  }
 
-    // Try direct fetch first (fastest, works when server allows it),
-    // then fall back to image-specific and generic CORS proxies
-    const proxies = [
-      '',                                          // Direct fetch first
-      'https://wsrv.nl/?url=',                     // Image-specific proxy (best)
-      'https://corsproxy.io/?',                    // Generic CORS proxy
-      'https://api.allorigins.win/raw?url=',       // Generic CORS proxy
-      'https://api.codetabs.com/v1/proxy?quest='   // Generic CORS proxy
-    ];
+  const total = imageUrls.length;
+  let imported = 0;
+  let lastError = '';
 
-    let blob = null;
-    const verdicts = [];
+  for (let n = 0; n < total; n++) {
+    const imageUrl = imageUrls[n];
+    // Shown before every status line when importing more than one photo
+    const prefix = total > 1 ? `Photo ${n + 1} of ${total}: ` : '';
 
-    for (let i = 0; i < proxies.length; i++) {
-      try {
-        const fetchUrl = proxies[i]
-          ? proxies[i] + encodeURIComponent(imageUrl)
-          : imageUrl;
+    try {
+      updateQRScannerStatus(prefix + 'Downloading image...', '');
 
-        updateQRScannerStatus(`Trying method ${i + 1}/${proxies.length}...`, '');
+      // Try direct fetch first (fastest, works when server allows it),
+      // then fall back to image-specific and generic CORS proxies
+      const proxies = [
+        '',                                          // Direct fetch first
+        'https://wsrv.nl/?url=',                     // Image-specific proxy (best)
+        'https://corsproxy.io/?',                    // Generic CORS proxy
+        'https://api.allorigins.win/raw?url=',       // Generic CORS proxy
+        'https://api.codetabs.com/v1/proxy?quest='   // Generic CORS proxy
+      ];
 
-        const controller = new AbortController();
-        const timeoutId = setTimeout(() => controller.abort(), 20000);
+      let blob = null;
+      const verdicts = [];
 
-        const res = await fetch(fetchUrl, { signal: controller.signal });
-        clearTimeout(timeoutId);
+      for (let i = 0; i < proxies.length; i++) {
+        try {
+          const fetchUrl = proxies[i]
+            ? proxies[i] + encodeURIComponent(imageUrl)
+            : imageUrl;
 
-        if (res.ok) {
-          // "200 OK" is not proof of success: free proxies often answer OK
-          // with an HTML or JSON error page. Only accept real image bytes —
-          // otherwise keep climbing the ladder to the next method.
-          const candidate = await res.blob();
-          if (await blobLooksLikeImage(candidate)) {
-            blob = candidate;
-            updateQRScannerStatus('Download successful!', 'success');
-            break;
+          updateQRScannerStatus(prefix + `Trying method ${i + 1}/${proxies.length}...`, '');
+
+          const controller = new AbortController();
+          const timeoutId = setTimeout(() => controller.abort(), 20000);
+
+          const res = await fetch(fetchUrl, { signal: controller.signal });
+          clearTimeout(timeoutId);
+
+          if (res.ok) {
+            // Only accept real image bytes - free proxies sometimes answer
+            // "OK" with an error web page instead of the picture
+            const candidate = await res.blob();
+            if (await blobLooksLikeImage(candidate)) {
+              blob = candidate;
+              break;
+            }
+            let kind = 'notimg';
+            try {
+              const b0 = new Uint8Array(await candidate.slice(0, 1).arrayBuffer())[0];
+              if (candidate.size === 0) kind = 'empty';
+              else if (b0 === 0x3C) kind = 'html';
+              else if (b0 === 0x7B || b0 === 0x5B) kind = 'json';
+            } catch (e) {}
+            verdicts.push((i + 1) + ':' + kind + Math.round(candidate.size / 1024) + 'KB');
+          } else {
+            verdicts.push((i + 1) + ':http' + res.status);
           }
-          // Record what this method actually returned, for the failure toast
-          let kind = 'notimg';
-          try {
-            const b0 = new Uint8Array(await candidate.slice(0, 1).arrayBuffer())[0];
-            if (candidate.size === 0) kind = 'empty';
-            else if (b0 === 0x3C) kind = 'html';
-            else if (b0 === 0x7B || b0 === 0x5B) kind = 'json';
-          } catch (e) {}
-          verdicts.push((i + 1) + ':' + kind + Math.round(candidate.size / 1024) + 'KB');
-        } else {
-          verdicts.push((i + 1) + ':http' + res.status);
+        } catch (error) {
+          verdicts.push((i + 1) + ':' + (error && error.name === 'AbortError' ? 'timeout' : 'net'));
+          continue; // Try next proxy
         }
-      } catch (error) {
-        verdicts.push((i + 1) + ':' + (error && error.name === 'AbortError' ? 'timeout' : 'net'));
-        continue; // Try next proxy
       }
+
+      if (!blob) {
+        throw new Error('All download methods failed — the link may be expired, or the download services are unavailable. [' + verdicts.join(' ') + ']');
+      }
+
+      updateQRScannerStatus(prefix + 'Optimizing image...', '');
+      const importRes = IMPORT_RESOLUTION_OPTIONS[currentImportResolutionIndex];
+      const importResizeResult = await resizeAndCompressImage(blob, importRes.width, importRes.height, 0.85);
+      blob = importResizeResult.blob;
+      const importedWidth = importResizeResult.width;
+      const importedHeight = importResizeResult.height;
+
+      const base64Data = await new Promise((resolve, reject) => {
+        const timeout = setTimeout(() => {
+          reject(new Error('Base64 conversion timeout — image may be too large'));
+        }, 15000);
+
+        const reader = new FileReader();
+        reader.onloadend = () => { clearTimeout(timeout); resolve(reader.result); };
+        reader.onerror = () => { clearTimeout(timeout); reject(new Error('FileReader error')); };
+        reader.readAsDataURL(blob);
+      });
+
+      updateQRScannerStatus(prefix + 'Saving to gallery...', '');
+
+      const imageData = {
+        id: Date.now().toString() + '-' + Math.random().toString(36).substr(2, 9),
+        imageBase64: base64Data,
+        timestamp: Date.now(),
+        resolution: (importedWidth && importedHeight) ? importedWidth + 'x' + importedHeight : null
+      };
+
+      // Save to IndexedDB FIRST — only add to memory if save succeeds
+      await saveImageToDB(imageData);
+      galleryImages.unshift(imageData);
+      imported++;
+
+    } catch (error) {
+      console.error('Import failed for', imageUrl, error);
+      lastError = error.message;
+      // Keep going with the next photo
     }
+  }
 
-    if (!blob) {
-      throw new Error('All download methods failed — the link may be expired, or the download services are unavailable. [' + verdicts.join(' ') + ']');
-    }
+  closeQRScannerModal();
 
-    updateQRScannerStatus('Reading image data...', '');
-
-    const originalSize = Math.round(blob.size / 1024);
-    updateQRScannerStatus('Original size: ' + originalSize + 'KB', '');
-
-    updateQRScannerStatus('Optimizing image...', '');
-    const importRes = IMPORT_RESOLUTION_OPTIONS[currentImportResolutionIndex];
-    const importResizeResult = await resizeAndCompressImage(blob, importRes.width, importRes.height, 0.85);
-    blob = importResizeResult.blob;
-    const importedWidth = importResizeResult.width;
-    const importedHeight = importResizeResult.height;
-
-    const newSize = Math.round(blob.size / 1024);
-    updateQRScannerStatus('Compressed: ' + originalSize + 'KB → ' + newSize + 'KB', '');
-
-    updateQRScannerStatus('Converting to base64...', '');
-    const base64Data = await new Promise((resolve, reject) => {
-      const timeout = setTimeout(() => {
-        reject(new Error('Base64 conversion timeout — image may be too large'));
-      }, 15000);
-
-      const reader = new FileReader();
-      reader.onloadend = () => { clearTimeout(timeout); resolve(reader.result); };
-      reader.onerror = () => { clearTimeout(timeout); reject(new Error('FileReader error')); };
-      reader.readAsDataURL(blob);
-    });
-
-    updateQRScannerStatus('Saving to gallery...', '');
-
-    const imageData = {
-      id: Date.now().toString() + '-' + Math.random().toString(36).substr(2, 9),
-      imageBase64: base64Data,
-      timestamp: Date.now(),
-      resolution: (importedWidth && importedHeight) ? importedWidth + 'x' + importedHeight : null
-    };
-
-    // Save to IndexedDB FIRST — only add to memory if save succeeds
-    await saveImageToDB(imageData);
-    galleryImages.unshift(imageData);
-
-    updateQRScannerStatus('✅ Import successful!', 'success');
-    lastDetectedQR = null;
-
-    closeQRScannerModal();
+  if (imported > 0) {
     await showGallery();
-    showGalleryStatusMessage('Image imported successfully!', 'success', 3000);
+  }
 
-  } catch (error) {
-    lastDetectedQR = null;
-    closeQRScannerModal();
-    showGalleryStatusMessage('Import failed: ' + error.message, 'error', 4000);
+  if (total === 1) {
+    if (imported === 1) {
+      showGalleryStatusMessage('Image imported successfully!', 'success', 3000);
+    } else {
+      showGalleryStatusMessage('Import failed: ' + lastError, 'error', 4000);
+    }
+  } else if (imported === total) {
+    showGalleryStatusMessage(`All ${total} photos imported!`, 'success', 4000);
+  } else if (imported > 0) {
+    showGalleryStatusMessage(`Imported ${imported} of ${total} photos — ${total - imported} failed`, 'error', 6000);
+  } else {
+    showGalleryStatusMessage(`Import failed for all ${total} photos: ` + lastError, 'error', 6000);
   }
 }
 
