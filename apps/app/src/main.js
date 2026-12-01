@@ -4060,6 +4060,10 @@ function updateBatchSelection() {
   if (combineButton) {
     combineButton.disabled = selectedBatchImages.size !== 2;
   }
+  const exportButton = document.getElementById('batch-export');
+  if (exportButton) {
+    exportButton.disabled = selectedBatchImages.size === 0;
+  }
 }
 
 function selectAllBatchImages() {
@@ -9249,6 +9253,7 @@ const TUTORIAL_SHOW_ME = [
   { label: 'How to Access',     section: 'edit-image',       target: 'edit-viewer-image',   go: _goGallery, needsPhoto: true },
   { label: 'Sort',              section: 'gallery-features', target: 'gallery-sort-btn',      go: _goGallery },
   { label: 'Batch Operations-Combine', section: 'gallery-features', target: 'batch-combine',  go: _goGalleryBatch },
+  { label: 'Batch Operations-Export', section: 'gallery-features', target: 'batch-export',  go: _goGalleryBatch },
   { label: 'Batch Operations',  section: 'gallery-features', target: 'batch-mode-toggle',     go: _goGallery },
   { label: 'New Folder',        section: 'gallery-features', target: 'batch-new-folder',      go: _goGalleryBatch },
   { label: 'Edit and Export Images', section: 'gallery-features',
@@ -9948,7 +9953,7 @@ const TOUR_STEPS = [
   { section: 'Uploading Images', title: '📥 Importing External Images', body: 'In the gallery, you may also bring any image from the web into the gallery using a QR code. Upload the image to catbox.moe, copy the direct link, and generate a QR code at qr-code-generator.com.' },
   { section: 'Uploading Images', title: '📷 Scanning the QR Code', body: 'In the gallery, press Import then Scan QR Code. Point your R1 camera at the QR code and wait. The image will be automatically saved to your gallery.' },
   { section: 'Uploading Images', title: '⚠️ Verify Your Link First ⚠️', body: 'Before making the QR code, paste the link into a browser. If it shows only the image with nothing around it, it will work. If it shows a blank page or a webpage with the image embedded, it will not work.' },
-  { section: 'Gallery', title: '☑️ Batch Operations', body: 'Tap the Select button to enter batch mode. Select multiple images, then apply one preset to all of them or delete them in bulk. If only two are selected, you may also combine them. Always tap DONE when finished.' },
+  { section: 'Gallery', title: '☑️ Batch Operations', body: 'Tap the Select button to enter batch mode. Select multiple images, then apply one preset to all of them, export them, or delete them in bulk. If only two are selected, you may also combine them. Always tap DONE when finished.' },
   { section: 'Gallery', title: '📁+ New Folder', body: 'Create a new folder to organize your saved images. Name the folder and save. Long press edits name. Images may be moved by selecting image(s) then long pressing the last image.' },
   { section: 'Gallery', title: '🖼️🖼️ Combine Images', body: 'Tap the Select button to enter batch mode. Select two images, then click Combine to create one image. You can apply presets to create combined subjects into one final image using existing presets.' }, 
   { section: 'Gallery', title: '🔀 Sort and Filter', body: 'Use the SORT button — to the right of Start and End — to sort images by Newest First or Oldest First. Filter by date range using the Start and End buttons.' },
@@ -9963,6 +9968,7 @@ const TOUR_STEPS = [
   { section: 'Gallery', title: '🎲 Making a Preset into a Game', body: 'To turn one of your own presets into a game, two things are needed. First, add the word GAME to the preset categories. That is what makes it appear in the ADD list. Second, the preset must tell the program which kind of game it is. There are four kinds. A matching game where you guess options. A named answer game where the program picks from a roster of characters. A word game like Wordle. And a beats game like rock paper scissors, where you win by beating the program rather than by matching it. The exact wording you need for each kind is written out in the tutorial under the Gallery section.' },
   { section: 'Gallery', title: '⬇️ Bottom Bar Buttons', body: 'Four buttons on the bottom of image viewer. PROMPT opens editor. LOAD opens preset selector. MULTI opens multi-preset selector. MAGIC transforms image using the loaded preset, or randomly if nothing is loaded.' },
   { section: 'Gallery', title: '📤 Export to gofile.io', body: 'Tapping EXPORT in the right carousel. You get a QR code with a link that expires after 24 hours. Most useful in No Magic Mode.' },
+  { section: 'Gallery', title: '📤 Export Several Photos', body: 'Tap the Select button, select the photos you want, then tap the blue Export button. Selecting a folder includes every photo inside it. All the photos upload to one gofile.io folder and one QR code appears. Scan it with your phone camera to download them all. Download them soon, because the link does not last forever.' },
   { section: 'Image Editor', title: '✏️ Opening the Editor', body: 'While viewing any photo, the image viewer contains the EDIT button. Tap it. The editor opens the image with a right-side carousel containing the crop, rotate, sharpen, auto-correct, color filters (vivid, warm, cool, Black and White (B&W) and Fade), and brightness and contrast control sliders.' },
   { section: 'Image Editor', title: '✏️ Draw Tool', body: 'Tap the Draw button, on top of Crop in the right carousel. It lights up orange when active. The brightness and contrast sliders are replaced by three draw buttons: Blank, Color, and Tip. Tap Draw again to turn it off and bring the sliders back. You can still undo and save as normal.' },
   { section: 'Image Editor', title: '⬛ Blank Canvas Button', body: 'The Blank button replaces the photo with a solid black canvas to draw on from scratch. Your original photo is not deleted, it is only set aside. If you skip Blank, you draw directly on the photo instead.' },
@@ -20446,6 +20452,11 @@ const result = await presetImporter.import();
     batchCombine.addEventListener('click', combineTwoImages);
   }
 
+  const batchExport = document.getElementById('batch-export');
+  if (batchExport) {
+    batchExport.addEventListener('click', batchExportImages);
+  }
+
   const batchDelete = document.getElementById('batch-delete');
   if (batchDelete) {
     batchDelete.addEventListener('click', batchDeleteImages);
@@ -20578,6 +20589,83 @@ async function uploadViewerImage() {
     // Re-enable button
     uploadBtn.disabled = false;
       uploadBtn.innerHTML = '📤<br><span class="viewer-carousel-label">Export</span>';
+  }
+}
+
+// Upload all selected gallery photos into ONE gofile.io folder,
+// then show ONE QR code that opens that folder on your phone
+async function batchExportImages() {
+  if (typeof QRCode !== 'function') {
+    showGalleryStatusMessage('QR library failed to load — cannot create export code', 'error', 4000);
+    return;
+  }
+  if (selectedBatchImages.size === 0) return;
+
+  // Photos picked one by one, plus every photo inside any folder that was picked
+  const photos = galleryImages.filter(img => img.imageBase64 &&
+    (selectedBatchImages.has(img.id) || (img.folderId && selectedBatchImages.has(img.folderId))));
+  if (photos.length === 0) {
+    showGalleryStatusMessage('No photos selected to export', 'error', 3000);
+    return;
+  }
+
+  const exportBtn = document.getElementById('batch-export');
+  if (exportBtn) exportBtn.disabled = true;
+
+  let guestToken = null;
+  let folderId = null;
+  let pageUrl = null;
+  let uploaded = 0;
+
+  try {
+    for (const img of photos) {
+      showGalleryStatusMessage(`Uploading ${uploaded + 1} of ${photos.length}...`, 'info', 15000);
+
+      // Turn the saved photo into a file
+      const parts = img.imageBase64.split(',');
+      const mime = (parts[0].match(/data:([^;]+)/) || [])[1] || 'image/png';
+      const bytes = atob(parts[1]);
+      const byteArray = new Uint8Array(bytes.length);
+      for (let i = 0; i < bytes.length; i++) byteArray[i] = bytes.charCodeAt(i);
+      const blob = new Blob([byteArray], { type: mime });
+      const ext = mime === 'image/jpeg' ? 'jpg' : 'png';
+
+      const formData = new FormData();
+      formData.append('file', blob, `magic-kamera-${uploaded + 1}-${Date.now()}.${ext}`);
+      // After the first photo, put the rest into the same folder
+      if (guestToken && folderId) {
+        formData.append('token', guestToken);
+        formData.append('folderId', folderId);
+      }
+
+      const response = await fetch('https://upload.gofile.io/uploadfile', {
+        method: 'POST',
+        body: formData
+      });
+      if (!response.ok) throw new Error('status ' + response.status);
+      const result = await response.json();
+      if (result.status !== 'ok' || !result.data) throw new Error(result.status || 'unknown error');
+
+      if (!guestToken) guestToken = result.data.guestToken;
+      if (!folderId) folderId = result.data.parentFolder;
+      if (!pageUrl) pageUrl = result.data.downloadPage;
+      uploaded++;
+    }
+  } catch (error) {
+    console.error('Batch export error:', error);
+  } finally {
+    if (exportBtn) exportBtn.disabled = selectedBatchImages.size === 0;
+  }
+
+  if (pageUrl) {
+    if (uploaded === photos.length) {
+      showGalleryStatusMessage(`Uploaded ${uploaded} photo${uploaded === 1 ? '' : 's'}!`, 'success', 4000);
+    } else {
+      showGalleryStatusMessage(`Only ${uploaded} of ${photos.length} uploaded — the QR code has those`, 'error', 6000);
+    }
+    showQrCode(pageUrl.trim());
+  } else {
+    showGalleryStatusMessage('Upload failed — check your connection and try again', 'error', 5000);
   }
 }
 

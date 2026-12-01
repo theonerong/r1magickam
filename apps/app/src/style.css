@@ -7558,3 +7558,15 @@ button, .touchable {
 .queue-actions .sync-button:active {
     transform: scale(0.98);
 }
+
+
+/* Gallery multi-select: Export button */
+.batch-action-button.export {
+    border-color: #2196F3;
+    color: #ffffff;
+}
+
+.batch-action-button.export:active {
+    background-color: #2196F3;
+    color: #000;
+}
