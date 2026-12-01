@@ -9953,7 +9953,7 @@ const TOUR_STEPS = [
   { section: 'Uploading Images', title: '📥 Importing External Images', body: 'In the gallery, you may also bring any image from the web into the gallery using a QR code. Upload the image to catbox.moe, copy the direct link, and generate a QR code at qr-code-generator.com.' },
   { section: 'Uploading Images', title: '📷 Scanning the QR Code', body: 'In the gallery, press Import then Scan QR Code. Point your R1 camera at the QR code and wait. The image will be automatically saved to your gallery.' },
   { section: 'Uploading Images', title: '⚠️ Verify Your Link First ⚠️', body: 'Before making the QR code, paste the link into a browser. If it shows only the image with nothing around it, it will work. If it shows a blank page or a webpage with the image embedded, it will not work.' },
-  { section: 'Uploading Images', title: '📥 Importing Several Photos', body: 'One QR code can hold several image links. Put each direct link on its own line in the QR code generator, using the Text type. Scan it once and every photo is saved to your gallery. Keep it to about 10 links per QR code so the R1 camera can read it.' },
+  { section: 'Uploading Images', title: '📥 Importing Several Photos', body: 'One QR code can hold several image links. Paste all the direct links into the QR code generator on one line with a space between each, using the Text type. Scan it once and every photo is saved to your gallery. Keep it to about 10 links per QR code so the R1 camera can read it.' },
   { section: 'Gallery', title: '☑️ Batch Operations', body: 'Tap the Select button to enter batch mode. Select multiple images, then apply one preset to all of them, export them, or delete them in bulk. If only two are selected, you may also combine them. Always tap DONE when finished.' },
   { section: 'Gallery', title: '📁+ New Folder', body: 'Create a new folder to organize your saved images. Name the folder and save. Long press edits name. Images may be moved by selecting image(s) then long pressing the last image.' },
   { section: 'Gallery', title: '🖼️🖼️ Combine Images', body: 'Tap the Select button to enter batch mode. Select two images, then click Combine to create one image. You can apply presets to create combined subjects into one final image using existing presets.' }, 
@@ -21169,6 +21169,13 @@ function showGalleryStatusMessage(message, type = 'info', duration = 3000) {
   }, duration);
 }
 
+function startQRDetection() {
+  if (qrDetectionActive) return;
+  
+  qrDetectionActive = true;
+  qrDetectionInterval = setInterval(detectQRCode, QR_DETECTION_INTERVAL);
+}
+
 // Stop QR code detection
 function stopQRDetection() {
   qrDetectionActive = false;
@@ -21346,7 +21353,7 @@ async function importFromQRCode() {
   }
 
   // Pull every web link out of the scanned text (duplicates removed)
-  const imageUrls = [...new Set(lastDetectedQR.match(/https?:\/\/[^\s,;"'<>]+/g) || [])];
+  const imageUrls = [...new Set(lastDetectedQR.match(/https?:\/\/.+?(?=https?:\/\/|[\s,;"'<>]|$)/g) || [])];
   lastDetectedQR = null;
 
   if (imageUrls.length === 0) {
