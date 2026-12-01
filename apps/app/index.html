@@ -1210,9 +1210,11 @@
                         <p class="tutorial-text">
                             <strong>Import Photos:</strong> Click the Import button in the gallery list view (full instructions under Uploading Images below).<br><br>
 
-                            <strong>Batch Operations:</strong> Select multiple images to apply one preset or delete in bulk. Click the Select button to enable. You may also combine images if you choose two images. Make sure to click DONE when finished.<br><br>
+                            <strong>Batch Operations:</strong> Select multiple images to apply one preset, export them, or delete in bulk. Click the Select button to enable. You may also combine images if you choose two images. Make sure to click DONE when finished.<br><br>
 
                             <strong>Batch Operations-Combine:</strong> Select two images to combine them to feed to r1 thereby creating AI generated images from two of your gallery saved images. Click the Select button. Select the two images and click Combine. It will open up the Combined Image Viewer to prompt them and edit them. If you do not edit the combined picture and then save, it will be deleted after you exit the Combined Image Viewer. Saving an edited combined picture saves it to your gallery as a new image.<br><br>
+
+                            <strong>Batch Operations-Export:</strong> Download several photos to your phone at once. Click the Select button, select the photos you want (or Select All), and click the blue Export button. Selecting a folder includes every photo inside it. The photos upload together to one gofile.io folder, and one QR code appears. Scan it with your phone's camera to open the folder and download the photos. Download them soon, because the link does not last forever.<br><br>
 
                             <strong>🔀 Sort &amp; Filter (SORT button):</strong> Tap the SORT button (to the right of the Start and End buttons) to choose whether images are sorted by Newest First or Oldest First. Filter by date range using the Start and End buttons. <br><br>
 
@@ -1258,7 +1260,7 @@
 
                             <strong>Write the result into the image:</strong> In game mode the program appends a section headed <code>=== GAME RESULT ===</code> to your prompt, containing the verdict, the player's guess and the correct answer. Add a line to your preset's <code>additionalInstructions</code> telling the AI to display that section, so the finished picture actually shows whether you won.<br><br>
 
-                            <strong>Upload to gofile.io:</strong> Use the Export button in the carousel inside the image viewer. Link expires after 24 hours. Mainly useful in No Magic Mode (because in No Magic Mode, images are not sent to the rabbit hole).<br><br>
+                            <strong>Upload to gofile.io:</strong> Use the Export button in the carousel inside the image viewer. Link expires after 24 hours. Mainly useful in No Magic Mode (because in No Magic Mode, images are not sent to the rabbit hole). To export several photos at once, use Batch Operations-Export instead.<br><br>
 
                             <strong>Bottom Bar — Four Buttons:</strong><br>
                             • <strong>PROMPT:</strong> Opens an editor based on whether a preset is loaded. If no preset is loaded, opens the Preset Builder so you can create a new preset.<br>
@@ -1653,6 +1655,7 @@ All of the presets are optimized to avoid "camera ran dry" or "content filter" i
                     <div class="batch-actions-group">
                         <button id="batch-apply-preset" class="batch-action-button" disabled>Preset</button>
                         <button id="batch-combine" class="batch-action-button combine" disabled title="Select exactly 2 images to combine">Combine</button>
+                        <button id="batch-export" class="batch-action-button export" disabled>Export</button>
                         <button id="batch-delete" class="batch-action-button delete" disabled>Delete</button>
                     </div>
                 </div>
