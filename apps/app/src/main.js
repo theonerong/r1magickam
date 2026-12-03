@@ -2208,6 +2208,7 @@ function closeImageViewer() {
     const tempId = window.pendingCombinedImageId;
     window.isCombinedMode = false;
     window.pendingCombinedImageId = null;
+    window.combinedPreambleOverride = null;
     const tempIndex = galleryImages.findIndex(img => img.id === tempId);
     if (tempIndex >= 0) galleryImages.splice(tempIndex, 1);
     deleteImageFromDB(tempId).catch(err => console.error('Failed to delete temp combined image:', err));
@@ -4056,9 +4057,10 @@ function updateBatchSelection() {
   if (deleteButton) {
     deleteButton.disabled = selectedBatchImages.size === 0;
   }
-  // Combine only active when exactly 2 images selected
+  // Combine active when 2 to MAX_GALLERY_COMBINE photos are selected
   if (combineButton) {
-    combineButton.disabled = selectedBatchImages.size !== 2;
+    const photoCount = getSelectedCombinePhotos().length;
+    combineButton.disabled = photoCount < 2 || photoCount > MAX_GALLERY_COMBINE;
   }
   const exportButton = document.getElementById('batch-export');
   if (exportButton) {
@@ -4777,15 +4779,175 @@ async function deleteFolderAndContents(folderId) {
 
 // END GALLERY FOLDER FUNCTIONS
 
+// Most photos the gallery can combine at once. Change this number to allow
+// more (each photo gets smaller in the combined picture as this goes up).
+const MAX_GALLERY_COMBINE = 6;
+
+// Selected gallery PHOTOS (folders ignored), in the order they were tapped
+function getSelectedCombinePhotos() {
+  return Array.from(selectedBatchImages)
+    .map(id => galleryImages.find(img => img.id === id))
+    .filter(Boolean);
+}
+
+// GALLERY ONLY — combines 3 or more photos into one grid picture.
+// Two photos still use combineTwoImages below, unchanged.
+async function combineManyImages(photos) {
+  try {
+    showGalleryStatusMessage('Combining images...', 'info', 0);
+
+    const loadImage = (src) => new Promise((resolve, reject) => {
+      const image = new Image();
+      image.onload = () => resolve(image);
+      image.onerror = () => reject(new Error('Failed to load image'));
+      image.src = src;
+    });
+    const images = await Promise.all(photos.map(p => loadImage(p.imageBase64)));
+    const count = images.length;
+
+    // Same 3:4 portrait canvas as the two-photo combine
+    const RATIO_W = 3, RATIO_H = 4;
+    const avgAspect = images.reduce((s, im) => s + im.width / im.height, 0) / count;
+
+    // Pick the rows x columns layout that shows the photos biggest
+    let cols = 1, bestArea = -1;
+    for (let c = 1; c <= count; c++) {
+      const r = Math.ceil(count / c);
+      const cellAspect = (RATIO_W / c) / (RATIO_H / r);
+      const fill = Math.min(avgAspect / cellAspect, cellAspect / avgAspect);
+      const area = fill / (c * r);
+      if (area > bestArea + 1e-9) { bestArea = area; cols = c; }
+    }
+    const rows = Math.ceil(count / cols);
+
+    // Canvas size: wide enough for the photos, capped at 2048px each way
+    const maxW = Math.max(...images.map(im => im.width));
+    let canvasWidth = cols * maxW;
+    let canvasHeight = Math.round(canvasWidth * RATIO_H / RATIO_W);
+    const LIMIT = 2048;
+    if (canvasWidth > LIMIT || canvasHeight > LIMIT) {
+      const s = Math.min(LIMIT / canvasWidth, LIMIT / canvasHeight);
+      canvasWidth = Math.round(canvasWidth * s);
+      canvasHeight = Math.round(canvasHeight * s);
+    }
+
+    const cellW = Math.floor(canvasWidth / cols);
+    const cellH = Math.floor(canvasHeight / rows);
+
+    const canvas = document.createElement('canvas');
+    canvas.width = canvasWidth;
+    canvas.height = canvasHeight;
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#000000';
+    ctx.fillRect(0, 0, canvasWidth, canvasHeight);
+
+    ctx.strokeStyle = 'rgba(255,255,255,0.3)';
+    ctx.lineWidth = 2;
+
+    images.forEach((im, i) => {
+      const row = Math.floor(i / cols);
+      const col = i % cols;
+      // A short last row is centred instead of leaving a gap on the right
+      const inThisRow = Math.min(cols, count - row * cols);
+      const rowOffsetX = Math.floor((cols - inThisRow) * cellW / 2);
+      const cellX = rowOffsetX + col * cellW;
+      const cellY = row * cellH;
+
+      // Fit the whole photo in its cell — no cropping
+      const s = Math.min(cellW / im.width, cellH / im.height);
+      const w = Math.round(im.width * s);
+      const h = Math.round(im.height * s);
+      ctx.drawImage(im, cellX + Math.floor((cellW - w) / 2), cellY + Math.floor((cellH - h) / 2), w, h);
+
+      // Thin dividing lines between photos, like the two-photo combine
+      if (col > 0) {
+        ctx.beginPath(); ctx.moveTo(cellX, cellY); ctx.lineTo(cellX, cellY + cellH); ctx.stroke();
+      }
+      if (row > 0 && col === 0) {
+        ctx.beginPath(); ctx.moveTo(0, cellY); ctx.lineTo(canvasWidth, cellY); ctx.stroke();
+      }
+    });
+
+    const combinedBase64 = canvas.toDataURL('image/jpeg', 0.92);
+
+    // Tell the AI how many photos there are and where each one sits
+    const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    const names = images.map((_, i) => 'Subject ' + letters[i]);
+    const nameList = names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1];
+    let layoutText;
+    if (rows === 1) {
+      layoutText = `${count} photos placed side by side in a row — from left to right they are ${nameList}`;
+    } else if (cols === 1) {
+      layoutText = `${count} photos stacked from top to bottom — from top to bottom they are ${nameList}`;
+    } else {
+      layoutText = `${count} photos arranged in a grid of ${rows} rows — reading left to right, top row first, they are ${nameList}`;
+    }
+    window.combinedPreambleOverride =
+      `Take a picture of this image containing ${layoutText}. Take all ${count} subjects and transform them together into a single unified image —`;
+
+    // Save as temporary combined image — flagged for deletion after use
+    const tempId = Date.now().toString() + '-combined-' + Math.random().toString(36).substr(2, 9);
+    const newImageData = {
+      id: tempId,
+      imageBase64: combinedBase64,
+      timestamp: Date.now(),
+      isCombinedTemp: true
+    };
+
+    galleryImages.unshift(newImageData);
+    await saveImageToDB(newImageData);
+
+    window.pendingCombinedImageId = tempId;
+    window.isCombinedMode = true;
+
+    // Exit batch mode silently
+    isBatchMode = false;
+    selectedBatchImages.clear();
+    const toggleBtn = document.getElementById('batch-mode-toggle');
+    const batchControls = document.getElementById('batch-controls');
+    const batchActionBar = document.getElementById('batch-action-bar');
+    if (toggleBtn) { toggleBtn.textContent = 'Select'; toggleBtn.classList.remove('active'); }
+    if (batchControls) batchControls.style.display = 'none';
+    if (batchActionBar) batchActionBar.style.display = 'none';
+
+    // Open the combined image in the viewer immediately
+    await showGallery();
+    const newIndex = galleryImages.findIndex(img => img.id === tempId);
+    if (newIndex >= 0) {
+      document.getElementById('gallery-modal').style.display = 'none';
+      openImageViewer(newIndex);
+    }
+
+    showGalleryStatusMessage(
+      `✅ ${count} images combined! Now select a preset and tap ✨ MAGIC to transform all subjects.`,
+      'success',
+      5000
+    );
+
+  } catch (err) {
+    window.isCombinedMode = false;
+    window.pendingCombinedImageId = null;
+    window.combinedPreambleOverride = null;
+    console.error('Combine failed:', err);
+    showGalleryStatusMessage('Failed to combine images: ' + err.message, 'error', 4000);
+  }
+}
+
 async function combineTwoImages() {
-  if (selectedBatchImages.size !== 2) {
-    alert('Please select exactly 2 images to combine.');
+  // Two-photo combine always uses the original two-photo AI wording
+  window.combinedPreambleOverride = null;
+
+  const pickedPhotos = getSelectedCombinePhotos();
+  if (pickedPhotos.length > 2 && pickedPhotos.length <= MAX_GALLERY_COMBINE) {
+    return combineManyImages(pickedPhotos);
+  }
+  if (pickedPhotos.length !== 2) {
+    alert(`Please select 2 to ${MAX_GALLERY_COMBINE} images to combine.`);
     return;
   }
 
-  const ids = Array.from(selectedBatchImages);
-  const imgA = galleryImages.find(img => img.id === ids[0]);
-  const imgB = galleryImages.find(img => img.id === ids[1]);
+  const imgA = pickedPhotos[0];
+  const imgB = pickedPhotos[1];
 
   if (!imgA || !imgB) {
     alert('Could not find selected images.');
@@ -9954,9 +10116,9 @@ const TOUR_STEPS = [
   { section: 'Uploading Images', title: '📷 Scanning the QR Code', body: 'In the gallery, press Import then Scan QR Code. Point your R1 camera at the QR code and wait. The image will be automatically saved to your gallery.' },
   { section: 'Uploading Images', title: '⚠️ Verify Your Link First ⚠️', body: 'Before making the QR code, paste the link into a browser. If it shows only the image with nothing around it, it will work. If it shows a blank page or a webpage with the image embedded, it will not work.' },
   { section: 'Uploading Images', title: '📥 Importing Several Photos', body: 'One QR code can hold several image links. Paste all the direct links into the QR code generator on one line with a space between each, using the Text type. Scan it once and every photo is saved to your gallery. Keep it to about 10 links per QR code so the R1 camera can read it.' },
-  { section: 'Gallery', title: '☑️ Batch Operations', body: 'Tap the Select button to enter batch mode. Select multiple images, then apply one preset to all of them, export them, or delete them in bulk. If only two are selected, you may also combine them. Always tap DONE when finished.' },
+  { section: 'Gallery', title: '☑️ Batch Operations', body: 'Tap the Select button to enter batch mode. Select multiple images, then apply one preset to all of them, export them, or delete them in bulk. If two to six are selected, you may also combine them. Always tap DONE when finished.' },
   { section: 'Gallery', title: '📁+ New Folder', body: 'Create a new folder to organize your saved images. Name the folder and save. Long press edits name. Images may be moved by selecting image(s) then long pressing the last image.' },
-  { section: 'Gallery', title: '🖼️🖼️ Combine Images', body: 'Tap the Select button to enter batch mode. Select two images, then click Combine to create one image. You can apply presets to create combined subjects into one final image using existing presets.' }, 
+  { section: 'Gallery', title: '🖼️🖼️ Combine Images', body: 'Tap the Select button to enter batch mode. Select two to six images, then click Combine to create one image. You can apply presets to create combined subjects into one final image using existing presets.' }, 
   { section: 'Gallery', title: '🔀 Sort and Filter', body: 'Use the SORT button — to the right of Start and End — to sort images by Newest First or Oldest First. Filter by date range using the Start and End buttons.' },
   { section: 'Gallery', title: '🖼️ Image Viewer', body: 'Tap a thumbnail image in the gallery to view it full-screen. The viewer is redesigned to give your photo maximum screen space. Pinch to zoom in and out. Touch swipe up or down to cycle through other images within the gallery root directory or user folder.' },
   { section: 'Gallery', title: '🎨 Applying Presets to Single Image', body: 'After clicking on a single image, Tap LOAD or MULTI to transform a saved image. Click twice on a preset to apply to the image. You can stack multiple transformations. You may also layer up to five presets.' },
@@ -10382,6 +10544,19 @@ function loadQueue() {
 // Save queue to localStorage
 function saveQueue() {
   try {
+    // Save the combine description WITH each gallery photo the first time it
+    // is queued. It then sends correctly even if the viewer was closed before
+    // it went out (offline, or other photos still sending ahead of it).
+    // Only photos queued from the image viewer ("-gal-", not "-gal-batch").
+    const _combinedOpenedAt = parseInt(window.pendingCombinedImageId, 10) || 0;
+    for (const it of photoQueue) {
+      if (!it || 'galleryCombined' in it) continue;
+      if (typeof it.id !== 'string' || !it.id.includes('-gal-') || it.id.includes('-gal-batch')) continue;
+      const fromCombined = !!(window.isCombinedMode && window.pendingCombinedImageId &&
+        (it.timestamp || 0) >= _combinedOpenedAt);
+      it.galleryCombined = fromCombined;
+      it.combinePreamble = fromCombined ? (window.combinedPreambleOverride || null) : null;
+    }
     // MULTI and LAYER queue the SAME photo once per preset. Writing N copies
     // of the same multi-megabyte base64 string to localStorage — on every
     // save, and the sync loop saves once per item — was the single biggest
@@ -12052,7 +12227,19 @@ async function syncQueuedPhotos(fromAutoRetry) {
       statusElement.textContent = `Syncing ${successCount + 1}/${successCount + photoQueue.length}...`;
       
       if (typeof PluginMessageHandler !== 'undefined' && !noMagicMode) {
-        if (item.isCombined) window.isCombinedMode = true;
+        // Use the combine description saved with THIS photo, not whatever
+        // happens to be on screen right now.
+        const _savedCombinedMode = window.isCombinedMode;
+        const _savedCombineOverride = window.combinedPreambleOverride;
+        if ('galleryCombined' in item) {
+          window.isCombinedMode = item.galleryCombined;
+          window.combinedPreambleOverride = item.combinePreamble || null;
+        } else if (item.isCombined) {
+          window.isCombinedMode = true;
+          window.combinedPreambleOverride = null;
+        } else {
+          window.isCombinedMode = false;
+        }
         // NEVER let a bad prompt build block the queue head. Degrade instead:
         // manual selection -> random selection -> bare message. The photo goes out.
         let syncedPrompt;
@@ -12067,7 +12254,8 @@ async function syncQueuedPhotos(fromAutoRetry) {
             syncedPrompt = (item.preset && item.preset.message) || null;
           }
         }
-        if (item.isCombined) window.isCombinedMode = false;
+        window.isCombinedMode = _savedCombinedMode;
+        window.combinedPreambleOverride = _savedCombineOverride;
         const syncPayload = {
           pluginId: 'com.r1.pixelart',
           imageBase64: item.imageBase64
@@ -15224,7 +15412,9 @@ function getFinalPrompt(preset, manualSelection = null) {
   // If this is a combined image, replace the opening "Take a picture" with the combine preamble
 
   if (window.isCombinedMode) {
-    const combinePreamble = 'Take a picture of this image containing two photos placed side by side — the left half is Subject A and the right half is Subject B. Take both subjects and transform them together into a single unified image —';
+    // A gallery combine of 3+ photos sets its own wording; everything else
+    // (camera combine, 2-photo gallery combine) uses the original text.
+    const combinePreamble = window.combinedPreambleOverride || 'Take a picture of this image containing two photos placed side by side — the left half is Subject A and the right half is Subject B. Take both subjects and transform them together into a single unified image —';
     // Replace ONLY the words "Take a picture" at the very start, preserving the rest of the sentence
     finalPrompt = finalPrompt.replace(/^Take a picture/i, combinePreamble);
   }
