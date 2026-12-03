@@ -4139,6 +4139,10 @@ async function applyPresetToBatch() {
   updatePresetSelection();
 }
 
+// How many times each gallery photo has been sent with the Preset button,
+// so a repeat send can be re-encoded slightly (see processBatchImages)
+const _batchSendCounts = new Map();
+
 async function processBatchImages(preset, imagesToProcess) {
   // Clear batch selection flag
   isBatchPresetSelectionActive = false;
@@ -4162,9 +4166,15 @@ async function processBatchImages(preset, imagesToProcess) {
     const image = galleryImages.find(img => img.id === imageId);
     if (!image) continue;
     const resizedImageBase64 = await resizeImageForSubmission(image.imageBase64);
+    // Each time the SAME photo is sent again, re-encode it very slightly so
+    // r1 doesn't ignore it as a duplicate. The first send is unchanged.
+    const sendNumber = _batchSendCounts.get(imageId) || 0;
+    _batchSendCounts.set(imageId, sendNumber + 1);
+    // (x5 so each repeat lands on a different whole-percent JPEG quality)
+    const photoToSend = await reencodeImageVariant(resizedImageBase64, sendNumber * 5);
     const queueItem = {
       id: Date.now().toString() + '-gal-batch' + i,
-      imageBase64: resizedImageBase64,
+      imageBase64: photoToSend,
       preset: preset,
       manualSelection: batchManualSelection,
       timestamp: Date.now()
@@ -4173,9 +4183,11 @@ async function processBatchImages(preset, imagesToProcess) {
   }
   saveQueue();
   updateQueueDisplay();
-  isBatchMode = false;
-  selectedBatchImages.clear();
-  toggleBatchMode();
+  // Stay in Select mode with the SAME photos still selected, so tapping
+  // Preset again repeats the send (same or a different preset).
+  // Tap Done, Cancel or Deselect All when finished.
+  updateBatchSelection();
+  showGallery(true);
 
   if (isOnline) {
     if (!isSyncing) syncQueuedPhotos();
@@ -10116,7 +10128,7 @@ const TOUR_STEPS = [
   { section: 'Uploading Images', title: '📷 Scanning the QR Code', body: 'In the gallery, press Import then Scan QR Code. Point your R1 camera at the QR code and wait. The image will be automatically saved to your gallery.' },
   { section: 'Uploading Images', title: '⚠️ Verify Your Link First ⚠️', body: 'Before making the QR code, paste the link into a browser. If it shows only the image with nothing around it, it will work. If it shows a blank page or a webpage with the image embedded, it will not work.' },
   { section: 'Uploading Images', title: '📥 Importing Several Photos', body: 'One QR code can hold several image links. Paste all the direct links into the QR code generator on one line with a space between each, using the Text type. Scan it once and every photo is saved to your gallery. Keep it to about 10 links per QR code so the R1 camera can read it.' },
-  { section: 'Gallery', title: '☑️ Batch Operations', body: 'Tap the Select button to enter batch mode. Select multiple images, then apply one preset to all of them, export them, or delete them in bulk. If two to six are selected, you may also combine them. Always tap DONE when finished.' },
+  { section: 'Gallery', title: '☑️ Batch Operations', body: 'Tap the Select button to enter batch mode. Select multiple images, then apply one preset to all of them, export them, or delete them in bulk. After sending with Preset, the photos stay selected, so you can tap Preset again to send them again with the same or a different preset. Tap Done when you are finished. If two to six are selected, you may also combine them. Always tap DONE when finished.' },
   { section: 'Gallery', title: '📁+ New Folder', body: 'Create a new folder to organize your saved images. Name the folder and save. Long press edits name. Images may be moved by selecting image(s) then long pressing the last image.' },
   { section: 'Gallery', title: '🖼️🖼️ Combine Images', body: 'Tap the Select button to enter batch mode. Select two to six images, then click Combine to create one image. You can apply presets to create combined subjects into one final image using existing presets.' }, 
   { section: 'Gallery', title: '🔀 Sort and Filter', body: 'Use the SORT button — to the right of Start and End — to sort images by Newest First or Oldest First. Filter by date range using the Start and End buttons.' },
