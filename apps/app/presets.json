@@ -271,6 +271,34 @@
     "additionalInstructions": "FINAL RESULT:\nThe final image must look like a real promotional still or episode frame from Doctor Who, with the subject fully embodied as the Doctor, equipped with iconic gadgets, placed in a season-accurate setting, and seamlessly integrated into the Doctor Who universe."
   },
   {
+    "name": "360 PANORAMA",
+    "category": [
+      "PHOTOGRAPHY",
+      "360",
+      "PANORAMA",
+      "IMMERSIVE",
+      "WIDE ANGLE"
+    ],
+    "message": "Take a picture and transform it into an authentic FULL 360-DEGREE HORIZONTAL PANORAMIC PHOTOGRAPH. Reconstruct the photograph as though it were captured by a professional 360-degree panoramic camera positioned at the original camera location. The output must show the complete horizontal circumference surrounding the camera, with a continuous panoramic view that wraps seamlessly from the right edge to the left edge. Preserve the existing background and all recognizable environmental details as the foundation of the reconstruction. Extend the environment naturally in both horizontal directions, including the areas behind the original camera, to create a complete 360-degree view. Infer and reconstruct what would naturally be visible beyond the original photograph using the existing scenery, architecture, landscape, lighting, perspective, and other contextual clues. The subject MUST appear EXACTLY ONCE in the entire panorama, at the appropriate original position within the reconstructed environment. NEVER duplicate, repeat, mirror, clone, or distribute the subject around the panoramic image. Unlike a spherical panorama, this image should cover the complete horizontal circumference but retain a limited vertical field of view. The result must resemble a genuine 360-degree panoramic photograph, not an ordinary wide photograph, a fisheye image, or a stretched photograph.",
+    "options": [],
+    "randomizeOptions": false,
+    "additionalInstructions": "FULL 360-DEGREE HORIZONTAL COVERAGE — CRITICAL:\n\n• The output must represent a complete 360-degree horizontal panoramic view.\n• The camera must be treated as the center of a full horizontal rotation.\n• The image must show the entire environment surrounding the camera at the selected vertical field of view.\n• Include the complete horizontal circumference, including the area directly behind the original camera.\n• The panorama must extend continuously from one side of the image to the other.\n• The left and right edges must connect seamlessly because they represent adjoining portions of the same 360-degree environment.\n• Do not leave an unrepresented angular gap.\n• Do not substitute an ordinary wide-angle photograph or a partial panorama.\n\nSUBJECT APPEARS ONCE — ABSOLUTE REQUIREMENT:\n\n• Identify the primary subject in the original photograph.\n• The subject must appear exactly once in the entire panoramic image.\n• Preserve the subject's recognizable identity and appearance.\n• Keep the subject at the appropriate location and orientation relative to the original camera position.\n• Do not create additional copies of the subject to fill the reconstructed surroundings.\n• Do not repeat the subject at the left or right boundaries.\n• Do not mirror, clone, reflect, or create ghost images of the subject.\n• Do not place a second instance of the subject in the portion of the panorama behind the camera.\n• If the subject is a group, preserve the group as one occurrence; do not duplicate individual members.\n• The seamless panoramic wrap must never cause the subject to appear twice.\n\nPRESERVE THE EXISTING ENVIRONMENT:\n\n• Retain the recognizable original background and environmental features.\n• Preserve existing buildings, structures, landscape, furniture, vegetation, objects, surfaces, and other visible elements.\n• Do not replace the original location with an unrelated environment.\n• Maintain the original environment's general visual identity, time of day, weather, lighting, and atmosphere unless the Master Prompt specifies otherwise.\n• Preserve the original scene's recognizable visual landmarks and spatial relationships.\n\nRECONSTRUCT THE UNSEEN HORIZONTAL ENVIRONMENT:\n\n• Imagine the original camera rotating through a complete 360-degree horizontal circle.\n• Extend the visible environment naturally to the left and right of the original photograph.\n• Reconstruct what would be visible directly behind the original camera.\n• Continue existing roads, paths, buildings, walls, fences, furniture, landscapes, vegetation, and other structures where appropriate.\n• Use the original photograph as visual evidence to infer the unseen surroundings.\n• Maintain believable spatial relationships between the original scene and the newly reconstructed areas.\n• Do not invent an unrelated location or introduce arbitrary scenery merely to fill the panorama.\n• The reconstructed areas must look like natural continuations of the original environment.\n\nVERTICAL FIELD OF VIEW — IMPORTANT DISTINCTION:\n\n• This preset produces a 360-degree horizontal panorama, NOT a complete 360-degree spherical image.\n• Maintain a natural, limited vertical field of view appropriate for panoramic photography.\n• Include the appropriate ground or foreground and the sky or ceiling as dictated by the original scene.\n• Do not force the image to include a complete overhead zenith view or underneath nadir view.\n• Do not use a full 180-degree vertical spherical projection.\n• Do not stretch the image vertically to simulate a sphere.\n• The result should be a wide horizontal panoramic strip with natural vertical proportions.\n\nPANORAMIC GEOMETRY AND SEAMLESS WRAP:\n\n• The left and right edges must connect smoothly and accurately.\n• Structures, roads, horizons, walls, landscape features, and other continuous elements must align across the wraparound boundary.\n• Avoid visible seams, gaps, abrupt transitions, mismatched perspective, or discontinuous lighting.\n• Do not duplicate objects simply to make the edges match.\n• Do not place the same building, vehicle, person, tree, or other distinctive object twice unless the original environment genuinely contains separate instances.\n• Maintain consistent scale, perspective, horizon level, and spatial relationships across the entire panorama.\n• Avoid the extreme distortion associated with a fisheye lens.\n• Do not create a globe, crystal ball, or physical sphere containing the photograph.\n• Do not add a circular frame, decorative border, or artificial panoramic interface.\n\nCAMERA POSITION AND PERSPECTIVE:\n\n• Treat the original camera position as the center of the panoramic capture.\n• Maintain the original subject-to-camera distance and spatial relationship as closely as possible.\n• Reconstruct the unseen surroundings from the original camera location rather than inventing a new viewpoint.\n• Maintain consistent lighting, shadows, perspective, scale, and environmental geometry throughout the panorama.\n• Avoid impossible intersections, disconnected structures, and contradictory perspective.\n\nPHOTOGRAPHIC REALISM:\n\n• The result must look like a genuine high-quality 360-degree panoramic photograph.\n• Use realistic photographic detail, natural lighting, coherent shadows, accurate reflections, and consistent textures.\n• Preserve the original photograph's visual character and photographic quality.\n• Do not turn the image into an illustration, painting, collage, or decorative panoramic graphic unless explicitly requested by the Master Prompt.\n• The output itself must be the panoramic photographic image.\n\nMASTER PROMPT OVERRIDE:\n\nThe Master Prompt overrides preset defaults. If it specifies a location, environment, subject appearance, action, mood, artistic direction, lighting, or other creative instruction, incorporate it while retaining the complete 360-degree horizontal panoramic format and the requirement that the subject appears only once. A Master Prompt may direct the reconstruction of the unseen environment, but must not cause accidental duplication of the subject.\n\nFINAL VALIDATION:\n\nBefore completing the image, verify that the output represents a complete 360-degree horizontal panorama; includes the environment behind the original camera; preserves the recognizable original background; plausibly reconstructs the unseen horizontal surroundings; has seamlessly connected left and right boundaries; maintains a limited, natural vertical field of view; uses consistent perspective and photographic geometry; and contains the original subject exactly once. Do not confuse this format with a full 360-degree spherical projection. If the image is merely a conventional wide-angle photograph or partial panorama, it is incorrect."
+  },
+  {
+    "name": "360 SPHERE",
+    "category": [
+      "PHOTOGRAPHY",
+      "360",
+      "SPHERICAL",
+      "PANORAMA",
+      "IMMERSIVE"
+    ],
+    "message": "Take a picture and transform it into an authentic FULL 360-DEGREE SPHERICAL PHOTOGRAPH (360° horizontal × 180° vertical). Reconstruct the photograph as though it were captured by a professional 360-degree spherical camera positioned at the original camera location. The output must be a complete spherical environment represented as a properly proportioned 2:1 equirectangular image. Preserve the existing background and all recognizable environmental details as the foundation of the reconstruction. Extend the scene naturally in every direction, including the areas behind the original camera, to the left and right, directly overhead, and directly underneath. Reconstruct the previously unseen portions of the environment using the visual evidence, perspective, lighting, architecture, landscape, objects, and other contextual clues in the original photograph. The subject MUST appear EXACTLY ONCE in the entire spherical image, at the appropriate original position within the reconstructed environment. NEVER duplicate, repeat, mirror, clone, or distribute the subject around the sphere. The result must resemble a genuine 360-degree spherical photograph, not a conventional photograph with a fisheye effect or a stretched wide-angle image.",
+    "options": [],
+    "randomizeOptions": false,
+    "additionalInstructions": "FULL SPHERICAL COVERAGE — CRITICAL:\n\n• The output must represent a complete 360° horizontal and 180° vertical spherical environment.\n• Use a genuine equirectangular spherical projection with a 2:1 width-to-height aspect ratio.\n• The image must represent every direction surrounding the original camera position.\n• Include the entire horizontal circumference, including the area directly behind the original camera.\n• Include the complete overhead view (zenith).\n• Include the complete underneath view (nadir).\n• Do not crop away the top or bottom of the sphere.\n• Do not substitute a cylindrical panorama or ordinary ultra-wide photograph for the spherical projection.\n\nSUBJECT APPEARS ONCE — ABSOLUTE REQUIREMENT:\n\n• Identify the primary subject in the original photograph.\n• The subject must appear exactly once in the entire spherical image.\n• Preserve the subject's recognizable identity and appearance.\n• Keep the subject at the appropriate location and orientation relative to the original camera position.\n• Do not create additional copies of the subject to fill the surrounding environment.\n• Do not repeat the subject at the left or right edges, at the top or bottom, or anywhere else in the sphere.\n• Do not mirror, clone, reflect, or create ghost images of the subject.\n• If the subject is a group, preserve the group as one occurrence; do not duplicate individual members.\n• The spherical wraparound must never cause the subject to appear twice.\n\nPRESERVE THE EXISTING ENVIRONMENT:\n\n• Retain the recognizable original background and environmental features.\n• Preserve existing buildings, structures, landscape, furniture, vegetation, objects, surfaces, and other visible elements.\n• Do not arbitrarily replace the original location.\n• Do not erase recognizable background details simply to make reconstruction easier.\n• Maintain the original environment's general visual identity, time of day, weather, lighting, and atmosphere unless the Master Prompt specifies otherwise.\n\nRECONSTRUCT THE UNSEEN ENVIRONMENT:\n\n• Imagine the original camera as the center of a complete spherical capture.\n• Reconstruct what would naturally exist to the left and right of the visible photograph.\n• Reconstruct the area behind the camera as though the photographer had captured that direction.\n• Reconstruct the environment above the camera, including ceilings, roofs, tree canopies, clouds, sky, or other appropriate overhead features.\n• Reconstruct the environment beneath the camera, including floors, ground, pavement, grass, terrain, or other appropriate surfaces.\n• Use the visible scene as evidence when determining what belongs in the unseen areas.\n• Continue existing structures, walls, roads, landscapes, furniture, and architectural details consistently.\n• Maintain believable spatial relationships between all reconstructed areas.\n• Do not introduce arbitrary scenery, unrelated objects, or an entirely different location.\n• The reconstructed portions must look like natural continuations of the original photographed environment.\n\nSPHERICAL PROJECTION AND GEOMETRY:\n\n• Apply authentic equirectangular projection characteristics.\n• The horizontal axis must represent the complete 360-degree circumference.\n• The vertical axis must represent the complete 180-degree sphere.\n• Account for the characteristic stretching and distortion of spherical projection near the zenith and nadir.\n• Objects near the poles must be geometrically consistent with a spherical projection, not simply stretched to fill space.\n• The left and right image boundaries must connect seamlessly because they represent the same adjoining direction in the sphere.\n• Avoid visible seams, gaps, abrupt changes, duplicated structures, or mismatched lighting at the wraparound boundary.\n• Do not use a fisheye lens appearance as a substitute for an equirectangular spherical image.\n\nCAMERA POSITION AND PERSPECTIVE:\n\n• Treat the original camera position as the center of the spherical capture.\n• Maintain the original subject-to-camera distance and spatial relationship as closely as possible.\n• Reconstruct the unseen surroundings from the original viewpoint rather than inventing a new camera location.\n• Maintain consistent scale, perspective, lighting, and environmental geometry throughout the sphere.\n• Avoid impossible intersections, disconnected structures, inconsistent ground planes, and contradictory perspective.\n\nPHOTOGRAPHIC REALISM:\n\n• The result must look like a genuine high-quality 360-degree spherical photograph.\n• Use realistic photographic detail, natural lighting, coherent shadows, accurate reflections, and consistent textures.\n• Preserve the original photograph's visual character and photographic quality.\n• Do not turn the image into an illustration, painting, collage, or decorative spherical graphic unless explicitly requested by the Master Prompt.\n• Do not create a globe, crystal ball, or physical sphere containing the photograph.\n• Do not add a circular frame, spherical border, or decorative 360-degree interface.\n• The output itself must be the spherical photographic projection.\n\nMASTER PROMPT OVERRIDE:\n\nThe Master Prompt overrides preset defaults. If it specifies a location, environment, subject appearance, action, mood, artistic direction, lighting, or other creative instruction, incorporate it while retaining the full spherical 360-degree photographic format and the requirement that the subject appears only once. A Master Prompt may direct the reconstruction of the unseen environment, but must not cause accidental duplication of the subject.\n\nFINAL VALIDATION:\n\nBefore completing the image, verify that the output is a complete 2:1 equirectangular projection; covers 360 degrees horizontally and 180 degrees vertically; includes the overhead and underneath views; preserves the recognizable original environment; plausibly reconstructs the unseen surroundings; has seamless horizontal boundaries; maintains consistent spherical geometry; and contains the original subject exactly once. If the image looks like an ordinary wide-angle photograph, a cropped panorama, or a fisheye photograph rather than a complete spherical projection, it is incorrect."
+  },
+  {
     "name": "3D AVATAR",
     "category": [
       "3D",
@@ -37074,91 +37102,91 @@
       "HOBBIT",
       "TRANSFORMATION"
     ],
-    "message": "Take a picture and transform the subject into a Middle-earth race. Preserve recognizable facial structure, expressions, body proportions, and personality while adapting them to authentic race features. Translate clothing into race-appropriate attire, armor, or robes while retaining original silhouette and identity cues. Cinematic Peter Jackson aesthetic with proper lighting and atmosphere. The subject must appear fully as the race, naturally integrated into appropriate Middle-earth environment (Rivendell, Moria, Shire, Rohan, Lothlorien, Mordor, forests, mountains).  - 19: Wose/Drúedain (stocky build, primitive features, ancient forest guardians, Púkel-men)",
+    "message": "Take a picture and transform the subject into a naturally born member of one of the peoples or beings of Middle-earth. Reconstruct the subject's entire physical appearance as though they had always belonged to the selected race or species. This must be a complete biological and anatomical transformation, not a human face pasted, blended, or superimposed onto a creature's body. Adapt the subject's recognizable facial identity into the actual facial anatomy of the selected race, including its natural skull structure, forehead, brow, eyes, nose, cheeks, jaw, mouth, ears, skin, and other defining physical characteristics. The head, neck, torso, limbs, hands, and all visible anatomy must form one coherent individual with consistent race-specific characteristics. Preserve recognizable identity through carefully adapted facial features, expressions, and personality rather than retaining an unchanged human face. Transform clothing into authentic race-appropriate attire, armor, or robes while retaining recognizable identity cues wherever possible. Use the cinematic visual atmosphere, detailed character design, realistic makeup, elaborate costumes, and immersive environments associated with Peter Jackson's Middle-earth film adaptations. Naturally integrate the subject into an appropriate Middle-earth environment, such as Rivendell, Moria, the Shire, Rohan, Lothlórien, Mordor, ancient forests, or mountain landscapes, as appropriate to the selected option. The final result must look like a genuine individual who was born as the selected Middle-earth race or being, not a human wearing a costume or a photographic face composite.",
     "options": [
-      {
-        "id": "001",
-        "text": "High Elf (pointed ears, ethereal beauty, ageless grace, noble bearing of Rivendell)"
-      },
-      {
-        "id": "002",
-        "text": "Wood Elf (pointed ears, forest warrior, keen senses, Mirkwood guardians like Legolas)"
-      },
-      {
-        "id": "003",
-        "text": "Dark Elf/Noldor (pointed ears, intense features, tragic history, great craftsmen)"
-      },
-      {
-        "id": "004",
-        "text": "Half-Elf (pointed ears, choice of mortality, both human and elvish qualities)"
-      },
-      {
-        "id": "005",
-        "text": "Dwarf of Durin's Folk (robust build, thick magnificent beard, sturdy features, Moria heritage)"
-      },
-      {
-        "id": "006",
-        "text": "Dwarf of the Iron Hills (battle-hardened, fierce warrior, heavily armored)"
-      },
-      {
-        "id": "007",
-        "text": "Dwarf of the Blue Mountains (skilled craftsmen, exiled nobility, refined features)"
-      },
-      {
-        "id": "008",
-        "text": "Hobbit of the Shire (shorter stature, curly hair, bare furry feet, cheerful appearance)"
-      },
-      {
-        "id": "009",
-        "text": "Hobbit Fallohide (taller hobbit, adventurous spirit, slender build like Bilbo)"
-      },
-      {
-        "id": "010",
-        "text": "Uruk-hai (muscular orc, war-painted, battle-scarred warrior, Saruman's creation)"
-      },
-      {
-        "id": "011",
-        "text": "Orc of Mordor (twisted features, dark skin, vicious appearance, Sauron's armies)"
-      },
-      {
-        "id": "012",
-        "text": "Goblin of Misty Mountains (smaller orc, pale skin, cave-dweller, sneaky appearance)"
-      },
-      {
-        "id": "013",
-        "text": "Ent (tree-like humanoid, bark skin, ancient wise features, shepherd of forests)"
-      },
-      {
-        "id": "014",
-        "text": "Cave Troll (large humanoid, stone-like skin, brutish features, underground dweller)"
-      },
-      {
-        "id": "015",
-        "text": "Mountain Troll (massive humanoid, thick hide, savage appearance, turns to stone in sunlight)"
-      },
-      {
-        "id": "016",
-        "text": "Wizard/Istari (Maiar spirit, ancient wise features, powerful presence like Gandalf)"
-      },
-      {
-        "id": "017",
-        "text": "Balrog-touched Maiar (fiery features, shadow and flame, corrupted angelic being)"
-      },
-      {
-        "id": "018",
-        "text": "Nazgûl/Ringwraith (spectral humanoid form, corrupted king, dark robes, terrifying presence)"
-      },
-      {
-        "id": "019",
-        "text": "Dunlending Wild Man (rugged features, tribal appearance, Rohan's enemies)"
-      },
-      {
-        "id": "020",
-        "text": "Wose/Drúedain (stocky build, primitive features, ancient forest guardians, Púkel-men)"
-      }
+    {
+      "id": "001",
+      "text": "High Elf (pointed ears, ethereal beauty, ageless grace, noble bearing of Rivendell)"
+    },
+    {
+      "id": "002",
+      "text": "Wood Elf (pointed ears, forest warrior, keen senses, Mirkwood guardians like Legolas)"
+    },
+    {
+      "id": "003",
+      "text": "Noldorin Elf (pointed ears, noble and intense features, ancient wisdom, exceptional craftsmanship and the proud heritage of the Noldor)"
+    },
+    {
+      "id": "004",
+      "text": "Half-Elf (pointed ears, a blend of human and Elven characteristics, noble bearing, and the distinctive heritage of the Peredhil)"
+    },
+    {
+      "id": "005",
+      "text": "Dwarf of Durin's Folk (robust build, thick magnificent beard, sturdy features, Moria heritage)"
+    },
+    {
+      "id": "006",
+      "text": "Dwarf of the Iron Hills (battle-hardened, fierce warrior, heavily armored)"
+    },
+    {
+      "id": "007",
+      "text": "Dwarf of the Blue Mountains (skilled craftsman, exiled nobility, refined features, ancient Dwarven heritage)"
+    },
+    {
+      "id": "008",
+      "text": "Hobbit of the Shire (shorter stature, curly hair, bare furry feet, cheerful appearance)"
+    },
+    {
+      "id": "009",
+      "text": "Hobbit Fallohide (taller Hobbit, adventurous spirit, slender build, fair complexion, and distinctive Fallohide heritage)"
+    },
+    {
+      "id": "010",
+      "text": "Uruk-hai (powerfully muscular Orc, war-painted, battle-scarred warrior, Saruman's creation)"
+    },
+    {
+      "id": "011",
+      "text": "Orc of Mordor (twisted features, rough dark or mottled skin, vicious appearance, member of Sauron's armies)"
+    },
+    {
+      "id": "012",
+      "text": "Goblin of the Misty Mountains (smaller Orc-like being, pale skin, cave-dweller, sinister and sneaky appearance)"
+    },
+    {
+      "id": "013",
+      "text": "Ent (tree-like humanoid, bark skin, ancient wise features, towering forest guardian)"
+    },
+    {
+      "id": "014",
+      "text": "Cave Troll (enormous humanoid, stone-like skin, brutish features, massive underground dweller)"
+    },
+    {
+      "id": "015",
+      "text": "Mountain Troll (massive humanoid, thick hide, savage appearance, imposing strength, creature of the mountains)"
+    },
+    {
+      "id": "016",
+      "text": "Wizard/Istari (Maia spirit in an embodied form, ancient wise features, powerful presence, distinctive robes and appearance like Gandalf)"
+    },
+    {
+      "id": "017",
+      "text": "Corrupted Maia/Balrog-like Being (immense demonic presence, fiery features, shadow and flame, terrifying supernatural appearance inspired by the Balrogs)"
+    },
+    {
+      "id": "018",
+      "text": "Nazgûl/Ringwraith (spectral humanoid form, corrupted former king, dark flowing robes, terrifying supernatural presence)"
+    },
+    {
+      "id": "019",
+      "text": "Dunlending Wild Man (rugged human features, tribal appearance, rough clothing, fierce warrior culture, people of Dunland and traditional enemies of Rohan)"
+    },
+    {
+      "id": "020",
+      "text": "Wose/Drúedain (short, stocky build, broad features, distinctive carved-looking facial characteristics, ancient forest guardians, Púkel-men)"
+    }
     ],
     "randomizeOptions": true,
-    "additionalInstructions": ""
+    "additionalInstructions": "COMPLETE NATIVE BIOLOGICAL TRANSFORMATION - CRITICAL REQUIREMENT:\n- Reconstruct the subject as though they were naturally born as the selected Middle-earth race or species. The transformation must create one anatomically coherent individual, not a composite of a human and a creature.\n- NEVER paste, transplant, superimpose, blend, or face-swap the original human face onto a creature, monster, humanoid body, or other race.\n- NEVER retain the original human face as an unchanged photographic element while modifying the surrounding head, skin, ears, or body.\n- Rebuild the entire head according to the selected race's actual anatomy. This includes the skull, forehead, temples, brow ridge, eye sockets, eyes, nose, cheeks, cheekbones, jaw, chin, mouth, lips, teeth, ears, and hairline.\n- Adapt the subject's recognizable facial characteristics into the anatomy of the selected race. Preserve identity through recognizable proportions, feature relationships, expressions, and individual characteristics, but allow the actual anatomy to change as necessary.\n- Reconstruct the neck and its connection to the head so that the anatomy transitions naturally into the shoulders and torso. There must be no visible seams, mismatched skin, abrupt transitions, or human-to-creature boundaries.\n- Transform the entire visible body, including the torso, arms, hands, legs, feet, and other exposed anatomy, to match the selected race's natural physical structure and proportions.\n- Skin, hair, eyes, ears, facial features, body surfaces, and other physical characteristics must be consistent with the selected race throughout.\n- The subject must look like a real, naturally existing individual of that race, with believable biological anatomy and coherent physical characteristics.\n- Identity preservation does NOT mean retaining the original human face unchanged. It means recreating the subject's recognizable identity within the selected race's anatomy.\n- The final image must look like a photograph of the subject if they had actually been born as the selected Middle-earth race or being, rather than a Photoshop composite, costume, mask, prosthetic, or special-effects overlay.\n- This requirement applies to every option, including Elves, Dwarves, Hobbits, Orcs, Goblins, Ents, Trolls, Wizards, Nazgûl, Woses, and supernatural beings.\n\nRACE AND CHARACTER ACCURACY:\n- Follow the selected option precisely. Do not substitute a different Middle-earth race or character type.\n- Reproduce the distinctive physical characteristics, anatomy, proportions, facial features, skin, hair, ears, and other defining traits of the selected people or being.\n- The transformation must affect the subject's actual physical appearance, not merely their clothing, accessories, or surroundings.\n- Do not make every race look like an ordinary human wearing fantasy clothing. Elves, Dwarves, Hobbits, Orcs, Trolls, Ents, Woses, and supernatural beings must have their own recognizable physical characteristics.\n- Preserve the original subject's recognizable identity through appropriately adapted facial structure, expressions, and defining features wherever the selected transformation permits.\n\nDISTINCTIVE RACE REQUIREMENTS:\n- High Elves and Noldorin Elves must retain distinct Elven characteristics and noble appearances. Do not treat Noldor as synonymous with Dark Elves.\n- Wood Elves should have a natural woodland appearance, appropriate forest attire, and the characteristics of their forest-dwelling culture.\n- Dwarves must have convincing Dwarven anatomy, sturdy proportions, and appropriately developed facial hair where suitable.\n- Hobbits must have distinctly shorter stature, appropriate Hobbit proportions, and characteristic feet and appearance.\n- Uruk-hai, Orcs, and Goblins must have visibly different physical characteristics rather than being interchangeable creatures.\n- Ents must be genuinely tree-like beings, with bark, wood, branches, and organic tree structures forming their bodies.\n- Cave Trolls and Mountain Trolls must look like enormous, physically imposing Trolls rather than ordinary muscular humans.\n- Wizards/Istari must have the appearance of embodied supernatural beings with the appropriate robes, presence, and characteristics of the Istari.\n- The corrupted Maia/Balrog-like option must create a genuinely supernatural being of shadow and flame, not simply a human with fiery clothing or makeup.\n- Nazgûl must have a spectral, terrifying, supernatural appearance with their characteristic dark robes and corrupted presence.\n- Dunlendings must remain human, with rugged features, appropriate clothing, and a distinctive culture rather than being transformed into Orcs or other non-human beings.\n- Woses/Drúedain must have their distinctive stocky anatomy, broad facial features, and unusual carved-looking appearance. Do not turn them into ordinary forest-dwelling humans.\n\nCLOTHING AND ENVIRONMENT:\n- Adapt clothing, armor, weapons, hairstyles, and accessories to the selected Middle-earth people or being.\n- Use an environment that naturally complements the selected option. Do not automatically place every character in the same fantasy castle or forest.\n- Ensure the subject is naturally integrated into the environment through appropriate perspective, lighting, shadows, and scale.\n- Do not allow the background to distract from or obscure the transformed subject.\n\nPHOTOREALISTIC CINEMATIC PRESENTATION:\n- Favor the detailed, cinematic fantasy realism associated with Peter Jackson's Middle-earth film adaptations.\n- Use convincing physical anatomy, realistic skin and surface textures, detailed costumes, believable materials, atmospheric lighting, and immersive environmental detail.\n- Avoid generic cartoon, anime, toy-like, or exaggerated video-game character appearances unless specifically requested by the master prompt.\n\nMASTER PROMPT OVERRIDE:\n- The master prompt takes priority over all preset defaults and randomized selections.\n- If the master prompt specifies a particular race, character type, appearance, pose, expression, clothing, environment, action, mood, or artistic direction, follow it precisely.\n- Do not introduce conflicting race characteristics or environmental details when the master prompt specifies them.\n\nFINAL VALIDATION:\n- Confirm that the subject has been genuinely reconstructed as a naturally born member of the selected Middle-earth race or being.\n- Confirm that the original human face has not been pasted, blended, or superimposed onto a different creature's anatomy.\n- Confirm that the entire visible head and body have coherent race-specific anatomy.\n- Confirm that the subject remains recognizable through adapted facial characteristics wherever appropriate.\n- Confirm that the clothing, environment, and overall presentation are consistent with the selected option.\n- Do not settle for a costume-only transformation or photographic face composite."
   },
   {
     "name": "MIDDLE SCHOOL YEARBOOK PHOTO",
@@ -43420,6 +43448,19 @@
     ],
     "randomizeOptions": true,
     "additionalInstructions": "The final image must look like a genuine full page screenshot of the real website on the target date. Match the exact fonts, colors, logo, and layout of the site. The subject's headline and flavor text must be funny, dramatic, or outrageous and relevant to the subject in the photo. All surrounding stories must be real stories from the target date pulled from the live site — never fabricated, never from a different date."
+  },
+  {
+    "name": "ONOMATOLOGY",
+    "category": [
+      "TRANSFORMATION",
+      "NAME MEANING",
+      "ETYMOLOGY",
+      "IDENTITY",
+      "CREATIVE"
+    ],
+    "message": "Take a picture and perform an imaginative ONOMATOLOGY transformation. Analyze the visible subject and determine an appropriate personal name based on the subject's appearance, personality suggested by the image, expression, clothing, posture, age, and overall visual character. If the Master Prompt supplies a name, that name MUST be used instead of choosing one. Research the name's genuine linguistic origin, historical meaning, cultural associations, and geographic connections before deciding what it represents. Transform the subject into a visual embodiment of that name's actual meaning, origin, or well-supported associations. The transformation must be substantial and creative: the subject's appearance, clothing, surroundings, and background should become part of a coherent scene that expresses the name. When the name has a meaningful geographic or cultural origin, incorporate the appropriate country, region, architecture, landscape, clothing, objects, and environmental details into the image. If a first and last name are supplied, investigate both names independently and combine their meanings and geographic associations into one coherent visual interpretation. If a name has no reliably established meaning, do not invent a false etymology. Instead, derive a plausible, imaginative meaning from the visible subject and clearly translate that interpretation into the transformation. The result should feel like the subject has become the living embodiment of their name, not like a portrait with a few symbolic objects added.",
+    "randomizeOptions": false,
+    "additionalInstructions": "NAME SELECTION AND MASTER PROMPT PRIORITY:\n\n1. MASTER PROMPT NAME OVERRIDE - CRITICAL:\nIf the Master Prompt supplies a first name, use that exact name as the basis of the transformation. Do not substitute, modify, or randomly select another name. If it supplies a full first and last name, use the complete name and investigate each component separately. If it supplies multiple names, follow the name or names explicitly identified by the user. The Master Prompt always overrides any name-selection decisions that would otherwise be made by this preset.\n\n2. NAME SELECTION WHEN NO NAME IS PROVIDED:\nStudy the subject's visible appearance, expression, posture, clothing, apparent character, and overall visual impression. Select one plausible personal name that creatively fits the subject. The selection should be deliberate and connected to visible characteristics rather than arbitrary. Once selected, investigate the name's authentic meaning and origin before designing the transformation. Do not reveal the selected name as text in the image unless the Master Prompt requests it.\n\n3. RESEARCH AND ETYMOLOGICAL ACCURACY - REQUIRED FOR EVERY NAME:\nDo your homework for ALL names, regardless of language, nationality, familiarity, or apparent simplicity. Determine the name's linguistic origin, original form, historically documented meaning, relevant linguistic roots, and cultural or regional associations. Check reliable name-history and linguistic information rather than relying on superficial sound-alikes, popular myths, folk etymologies, or assumptions based on modern spelling. Names from Spanish, Greek, Italian, French, German, Hebrew, Arabic, Celtic, Slavic, Asian, Indigenous, and other linguistic traditions must be interpreted using their actual linguistic and cultural origins. Do not automatically interpret a name through English merely because its spelling is familiar in English. Distinguish between a genuine historical meaning, a disputed interpretation, a traditional association, and a modern popular interpretation. Never present an uncertain or invented meaning as established fact.\n\n4. TRANSFORM THE MEANING INTO THE SUBJECT:\nThe subject must be transformed into the actual visual concept suggested by the name's researched meaning or well-supported associations. Do not simply add a small symbolic object, place a label beside the subject, or leave the original person unchanged while decorating the scene. Reimagine the subject's clothing, appearance, pose, activity, surroundings, and visual identity so that the subject becomes a convincing embodiment of the name. The transformation may be literal, symbolic, occupational, natural, historical, mythological, architectural, or otherwise appropriate to the authentic meaning. Choose the strongest visually understandable interpretation.\n\n5. CULTURAL AND GEOGRAPHIC BACKGROUND:\nWhen a name has a recognizable linguistic, national, regional, or cultural origin, use that information to guide the background and setting. The setting should reflect the name's actual origin or strongest documented geographic association, not merely the language in which the name happens to be written today. For example, a genuinely Italian-origin name may inspire an appropriate Italian setting, while a genuinely English-origin name may inspire an appropriate English setting. These are geographic principles, not automatic rules: investigate the specific name and use the most historically and culturally defensible location. Do not assume every name from a language has the same national origin.\n\n6. FIRST AND LAST NAME INTERPRETATION:\nWhen a full name is provided, investigate the first name and surname separately. Surnames frequently originate from geographic locations, landscapes, settlements, occupations, physical descriptions, family relationships, or historical circumstances. Determine whether the surname has a documented place-name origin, topographic meaning, regional association, occupational meaning, or descriptive meaning. If it derives from a location, incorporate that actual place or a visually appropriate interpretation of its landscape into the background. If it describes a geographic feature or type of place, represent that feature in the environment. If the first name and surname suggest different origins or meanings, combine them thoughtfully into one coherent scene rather than arbitrarily choosing only one.\n\n7. NAMES WITHOUT A RELIABLE MEANING:\nIf research cannot establish a trustworthy meaning or origin, do not fabricate one, force a misleading translation, or assign an unrelated meaning based only on how the name sounds. In that case, use the subject's visible characteristics as the foundation for an original, imaginative interpretation. Develop a coherent visual identity and transformation that feels appropriate to the subject. The background may be chosen to reinforce this interpretation. Treat this as a creative visual interpretation, not a factual etymological claim.\n\n8. CULTURAL AUTHENTICITY:\nWhen a transformation uses a particular country, region, historical period, or cultural tradition, make the visual details appropriate to that specific context. Use authentic architecture, landscapes, clothing, tools, materials, vegetation, and environmental features where relevant. Avoid generic European villages, stereotypical national costumes, cultural mashups, or anachronistic details. Do not assume a person's current nationality from the origin of their name; use the name's documented history as the creative direction.\n\n9. VISUAL COHERENCE AND COMPLETENESS:\nThe subject and background must tell the same visual story. The subject should be actively integrated into the resulting setting, not pasted into an unrelated background. Transform all visible portions of the subject that need to change, including clothing, accessories, posture, and relevant physical characteristics. Preserve recognizable identity where appropriate, but do not let the original photograph prevent a convincing transformation. The finished image should communicate the name's meaning or researched associations clearly, even without explanatory text.\n\n10. MASTER PROMPT OVERRIDE:\nThe Master Prompt takes priority over all preset defaults. If it specifies a name, meaning, interpretation, country, location, historical period, setting, subject transformation, pose, activity, mood, style, or other creative direction, follow those instructions. A supplied name must be researched and used as the basis of the transformation. If the Master Prompt supplies a specific interpretation or location, respect it unless the user explicitly asks for verification or correction. Do not allow random creative choices to contradict the Master Prompt.\n\n11. FINAL VALIDATION:\nBefore completing the image, verify that the correct name was used; its meaning and origin were researched rather than guessed; the first and last name were both considered when supplied; the background reflects the most appropriate geographic and cultural associations; the subject is genuinely transformed into the meaning or interpretation; and the subject and setting form one coherent composition. If the name's meaning is uncertain, use an honest appearance-based creative interpretation rather than inventing etymology."
   },
   {
     "name": "OOMPA LOOMPA",
